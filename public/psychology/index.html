@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en" data-boom-doc="visual_v1" data-embed-mode="linked">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src data: https://fonts.gstatic.com; img-src data: blob:; frame-src 'self' about: blob:; child-src 'self' about: blob:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Maternal Relational Patterns to Adult Male Narcissistic Presentations — Visual Exploration</title>
+<style id="boom-doc-style">
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@300..700&family=Google+Sans+Code:ital,wght@0,400..650;1,400&display=swap');
+:root {
+  color-scheme: light;
+  --ff-sans: 'Google Sans Flex', 'Google Sans Text', 'Google Sans', system-ui, -apple-system, 'Inter', 'Noto Sans', sans-serif;
+  --ff-mono: 'Google Sans Code', 'Google Sans Mono', 'JetBrains Mono', 'Noto Sans Mono', ui-monospace, monospace;
+  --surface: #fdfcfc;
+  --surface-dim: #f2f0f0;
+  --surface-bright: #ffffff;
+  --surface-container: #f2f0f0;
+  --surface-container-high: #e6e6e6;
+  --surface-translucent: rgba(253, 252, 252, 0.88);
+  --on-surface: #111318;
+  --on-surface-variant: rgba(17, 19, 24, 0.66);
+  --on-surface-low: rgba(17, 19, 24, 0.08);
+  --primary: #3186ff;
+  --accent-container: #dcf1ff;
+  --error: #de2d29;
+  --outline: #727676;
+  --stroke-default: #e3e3e3;
+  --chart-1: #2575fc;
+  --chart-3: #228a49;
+  --chart-9: #705ec2;
+  --chart-10: #c84288;
+  --spacing-xs: 4px;
+  --spacing-s: 8px;
+  --spacing-m: 12px;
+  --spacing-l: 16px;
+  --spacing-xl: 24px;
+  --r-m: 16px;
+  --r-l: 24px;
+  --r-container: 32px;
+  --r-full: 999px;
+  --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.04);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #0f0f0f;
+  --surface-dim: #141414;
+  --surface-bright: #1c1c1c;
+  --surface-container: #141414;
+  --surface-container-high: #22242a;
+  --surface-translucent: rgba(15, 15, 15, 0.88);
+  --on-surface: #e6e6e6;
+  --on-surface-variant: rgba(255, 255, 255, 0.66);
+  --on-surface-low: rgba(255, 255, 255, 0.12);
+  --primary: #9dd2ff;
+  --accent-container: #192967;
+  --error: #ff4c45;
+  --outline: #9a9b9c;
+  --stroke-default: #2d2f38;
+  --chart-1: #9dd2ff;
+  --chart-3: #50e389;
+  --chart-9: #d9ceff;
+  --chart-10: #ffa6d7;
+  --shadow-card: 0 2px 18px rgba(0, 0, 0, 0.34);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  color-scheme: dark;
+  --surface: #0f0f0f;
+  --surface-dim: #141414;
+  --surface-bright: #1c1c1c;
+  --surface-container: #141414;
+  --surface-container-high: #22242a;
+  --surface-translucent: rgba(15, 15, 15, 0.88);
+  --on-surface: #e6e6e6;
+  --on-surface-variant: rgba(255, 255, 255, 0.66);
+  --on-surface-low: rgba(255, 255, 255, 0.12);
+  --primary: #9dd2ff;
+  --accent-container: #192967;
+  --error: #ff4c45;
+  --outline: #9a9b9c;
+  --stroke-default: #2d2f38;
+  --chart-1: #9dd2ff;
+  --chart-3: #50e389;
+  --chart-9: #d9ceff;
+  --chart-10: #ffa6d7;
+  --shadow-card: 0 2px 18px rgba(0, 0, 0, 0.34);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--ff-sans);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--primary); }
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 200;
+  padding: 8px 14px;
+  border-radius: var(--r-full);
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.skip-link:focus { left: 12px; }
+
+/* Sticky Topbar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--surface-translucent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--stroke-default);
+}
+.topbar-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  color: var(--on-surface-variant);
+}
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: inline-block;
+}
+.brand strong { color: var(--on-surface); font-weight: 600; }
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: var(--r-full);
+  border: 1px solid var(--stroke-default);
+  background: var(--surface-bright);
+  color: var(--on-surface);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+.nav-link:hover,
+.nav-link.is-active {
+  background: var(--accent-container);
+  border-color: var(--primary);
+  color: var(--on-surface);
+}
+.nav-num {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  color: var(--primary);
+  font-weight: 700;
+}
+.topbar-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.lumi-segmented-group {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--r-full);
+  background: var(--surface-container);
+  border: 1px solid var(--stroke-default);
+  gap: 3px;
+}
+.lumi-segmented-btn {
+  padding: 5px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--r-full);
+  background: transparent;
+  color: var(--on-surface-variant);
+  font-family: var(--ff-sans);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+.lumi-segmented-btn.is-active,
+.lumi-segmented-btn[aria-selected="true"] {
+  background: var(--surface-bright);
+  color: var(--on-surface);
+  border-color: var(--stroke-default);
+  font-weight: 600;
+}
+.lumi-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 14px;
+  border-radius: var(--r-full);
+  border: 1px solid var(--stroke-default);
+  background: var(--surface-bright);
+  color: var(--on-surface);
+  font-family: var(--ff-sans);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+.lumi-btn:hover { background: var(--surface-container-high); border-color: var(--primary); }
+.lumi-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: var(--r-full);
+  border: 1px solid var(--stroke-default);
+  background: var(--surface-dim);
+  color: var(--on-surface);
+  font-family: var(--ff-sans);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+.lumi-chip:hover { background: var(--surface-container-high); }
+.lumi-chip.is-active,
+.lumi-chip[aria-pressed="true"] {
+  background: var(--accent-container);
+  border-color: var(--primary);
+  font-weight: 600;
+}
+.lumi-btn:focus-visible,
+.lumi-chip:focus-visible,
+.lumi-segmented-btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Main Container & Hero */
+.doc-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 20px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.doc-hero {
+  padding: 28px 30px;
+  border-radius: var(--r-container);
+  background: var(--surface-bright);
+  border: 1px solid var(--stroke-default);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.eyebrow-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--r-full);
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  background: var(--surface-dim);
+  color: var(--on-surface-variant);
+  border: 1px solid var(--stroke-default);
+}
+.pill--primary {
+  background: var(--accent-container);
+  color: var(--on-surface);
+  border-color: var(--primary);
+}
+.pill--chart3 {
+  border-color: var(--chart-3);
+  color: var(--chart-3);
+  background: transparent;
+}
+.pill--chart9 {
+  border-color: var(--chart-9);
+  color: var(--chart-9);
+  background: transparent;
+}
+.doc-title {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.2;
+  font-weight: 450;
+  letter-spacing: -0.01em;
+}
+.doc-subtitle {
+  margin: 0;
+  font-size: 15px;
+  color: var(--on-surface-variant);
+  max-width: 72ch;
+}
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 4px;
+}
+.stat-badge {
+  padding: 6px 14px;
+  border-radius: var(--r-m);
+  background: var(--surface-dim);
+  font-size: 13px;
+  color: var(--on-surface-variant);
+}
+.stat-badge strong {
+  color: var(--on-surface);
+  font-variant-numeric: tabular-nums;
+}
+.topic-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--stroke-default);
+}
+.filter-label {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--on-surface-variant);
+  margin-right: 4px;
+}
+
+/* Numbered Visual Sections */
+.doc-section {
+  scroll-margin-top: 76px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.doc-section[hidden] { display: none; }
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--stroke-default);
+}
+.section-heading-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 12px;
+  background: var(--accent-container);
+  border: 1px solid var(--primary);
+  color: var(--on-surface);
+  font-family: var(--ff-mono);
+  font-size: 14px;
+  font-weight: 700;
+}
+.section-title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 500;
+}
+.section-desc {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--on-surface-variant);
+}
+
+/* Section 1: Topic Atlas Tree */
+.topic-tree {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.topic-node {
+  position: relative;
+  padding: 20px 22px;
+  border-radius: var(--r-l);
+  background: var(--surface-bright);
+  border: 1px solid var(--stroke-default);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 140ms ease;
+}
+.topic-node.is-focused {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--accent-container);
+}
+.topic-node--depth-1 { margin-left: 34px; }
+.topic-node--depth-2 { margin-left: 68px; }
+.topic-node--depth-3 { margin-left: 96px; }
+.topic-node--depth-4 { margin-left: 120px; }
+.topic-node--child::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: -16px;
+  width: 20px;
+  height: 44px;
+  border-left: 2px solid var(--primary);
+  border-bottom: 2px solid var(--primary);
+  border-bottom-left-radius: 10px;
+  opacity: 0.7;
+}
+.topic-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.topic-heading {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 550;
+}
+.lineage-note {
+  font-size: 13px;
+  color: var(--on-surface-variant);
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--surface-dim);
+  border-left: 3px solid var(--primary);
+}
+.lineage-note strong { color: var(--on-surface); }
+.topic-prompt-preview {
+  margin: 0;
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+.jump-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+/* Section 2: Prompts */
+.card-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.prompt-card,
+.answer-card,
+.diagram-card {
+  scroll-margin-top: 76px;
+  padding: 24px 26px;
+  border-radius: var(--r-l);
+  background: var(--surface-bright);
+  border: 1px solid var(--stroke-default);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.prompt-card[hidden],
+.answer-card[hidden],
+.diagram-card[hidden] { display: none; }
+.card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.card-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.card-heading {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 550;
+}
+.prompt-quote {
+  margin: 0;
+  padding: 16px 20px;
+  border-radius: var(--r-m);
+  background: var(--surface-dim);
+  border-left: 4px solid var(--primary);
+  font-size: 17px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--on-surface);
+}
+.bridge-box {
+  padding: 12px 16px;
+  border-radius: var(--r-m);
+  background: var(--accent-container);
+  border: 1px solid var(--primary);
+  font-size: 13px;
+}
+.bridge-box-label {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+.bridge-box p { margin: 0; }
+
+/* Section 3: Answers */
+.outline-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.outline-chip {
+  padding: 3px 10px;
+  border-radius: var(--r-full);
+  background: var(--surface-dim);
+  font-size: 12px;
+  color: var(--on-surface-variant);
+}
+.answer-prose {
+  max-width: 76ch;
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--on-surface);
+}
+.answer-prose > :first-child { margin-top: 0; }
+.answer-prose > :last-child { margin-bottom: 0; }
+.answer-prose h2 {
+  margin: 26px 0 10px;
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 550;
+}
+.answer-prose h3 {
+  margin: 20px 0 8px;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.answer-prose ul,
+.answer-prose ol {
+  padding-left: 22px;
+  margin: 10px 0 14px;
+}
+.answer-prose li { margin-bottom: 6px; }
+.answer-prose code {
+  font-family: var(--ff-mono);
+  font-size: 0.9em;
+  padding: 1px 5px;
+  border-radius: 6px;
+  background: var(--surface-dim);
+}
+.answer-prose pre {
+  padding: 14px 16px;
+  border-radius: var(--r-m);
+  background: var(--surface-dim);
+  overflow-x: auto;
+}
+.answer-prose pre code { padding: 0; background: transparent; }
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0;
+  border-radius: var(--r-m);
+  border: 1px solid var(--stroke-default);
+}
+.answer-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 520px;
+}
+.answer-prose th,
+.answer-prose td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--stroke-default);
+  border-right: 1px solid var(--stroke-default);
+  text-align: left;
+  vertical-align: top;
+}
+.answer-prose th:last-child,
+.answer-prose td:last-child { border-right: 0; }
+.answer-prose tr:last-child td { border-bottom: 0; }
+.answer-prose th {
+  background: var(--surface-dim);
+  font-weight: 600;
+}
+.answer-bridge {
+  padding: 14px 18px;
+  border-radius: var(--r-m);
+  background: var(--surface-dim);
+  color: var(--on-surface-variant);
+  font-size: 14px;
+}
+.answer-bridge > :first-child { margin-top: 0; }
+.answer-bridge > :last-child { margin-bottom: 0; }
+.answer-callout {
+  padding: 16px 20px;
+  border-radius: var(--r-m);
+  background: var(--surface-dim);
+  border-left: 4px solid var(--primary);
+  font-size: 14px;
+}
+.callout-label {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+.answer-callout p:first-of-type { margin-top: 0; }
+.answer-callout p:last-of-type { margin-bottom: 0; }
+.answer-followups {
+  padding: 16px 18px;
+  border-radius: var(--r-m);
+  background: var(--surface-dim);
+  border: 1px solid var(--stroke-default);
+}
+.answer-followups h4 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-family: var(--ff-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--on-surface-variant);
+}
+.followup-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.followup-item {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--surface-bright);
+  border: 1px solid var(--stroke-default);
+  font-size: 13px;
+}
+.followup-item p { margin: 4px 0 0; color: var(--on-surface-variant); }
+
+/* Section 4: Diagrams */
+.diagram-stage {
+  padding: 16px;
+  border-radius: var(--r-container);
+  background: var(--surface);
+  border: 1px solid var(--stroke-default);
+}
+.diagram-frame {
+  width: 100%;
+  max-width: 740px;
+  min-height: 540px;
+  display: block;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+}
+.diagram-caption {
+  margin: 0;
+  font-size: 13px;
+  color: var(--on-surface-variant);
+}
+.empty-state {
+  padding: 28px;
+  border-radius: var(--r-l);
+  background: var(--surface-dim);
+  border: 1px dashed var(--outline);
+  color: var(--on-surface-variant);
+  text-align: center;
+}
+.doc-footer {
+  margin-top: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--stroke-default);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  color: var(--on-surface-variant);
+}
+
+@media (max-width: 700px) {
+  .doc-hero,
+  .prompt-card,
+  .answer-card,
+  .diagram-card { padding: 18px 16px; }
+  .topic-node--depth-1 { margin-left: 16px; }
+  .topic-node--depth-2 { margin-left: 28px; }
+  .topic-node--depth-3,
+  .topic-node--depth-4 { margin-left: 36px; }
+  .topic-node--child::before { left: -12px; width: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+@media (forced-colors: active) {
+  .lumi-btn,
+  .lumi-chip,
+  .nav-link,
+  .lumi-segmented-btn {
+    border: 1px solid ButtonBorder;
+    background: Canvas;
+    color: CanvasText;
+  }
+  .is-active {
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+}
+@media print {
+  .topbar,
+  .topic-filter-bar { display: none; }
+  .doc-section[hidden],
+  .prompt-card[hidden],
+  .answer-card[hidden],
+  .diagram-card[hidden] { display: flex !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <strong>boom-drill</strong> &middot; <span>Developmental &amp; Clinical Psychology</span>
+    </div>
+    <nav class="section-nav" aria-label="Document sections">
+      <a class="nav-link" href="#section-topics" data-target-section="topics">
+        <span class="nav-num">1</span> Topics
+      </a>
+      <a class="nav-link" href="#section-prompts" data-target-section="prompts">
+        <span class="nav-num">2</span> Prompts
+      </a>
+      <a class="nav-link" href="#section-answers" data-target-section="answers">
+        <span class="nav-num">3</span> Answers
+      </a>
+      <a class="nav-link" href="#section-diagrams" data-target-section="diagrams">
+        <span class="nav-num">4</span> Diagrams
+      </a>
+    </nav>
+    <div class="topbar-controls">
+      <div class="lumi-segmented-group" role="tablist" aria-label="View mode">
+        <button type="button" class="lumi-segmented-btn is-active" role="tab"
+                data-view-mode="all" aria-selected="true">All 4 Sections</button>
+        <button type="button" class="lumi-segmented-btn" role="tab"
+                data-view-mode="focused" aria-selected="false">Focused Section</button>
+      </div>
+      <button id="theme-toggle" class="lumi-btn" type="button"
+              aria-label="Toggle color theme" aria-pressed="false">
+        Dark Mode
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main-content" class="doc-shell">
+  <section class="doc-hero" aria-label="Exploration overview">
+    <div class="eyebrow-row">
+      <span class="pill pill--primary">Developmental &amp; Clinical Psychology</span>
+      
+      <span class="pill">Mode: Linked Diagram Parts</span>
+    </div>
+    <h1 class="doc-title">Maternal Relational Patterns to Adult Male Narcissistic Presentations — Visual Exploration</h1>
+    <p class="doc-subtitle">
+      Organized in four structured visual views: <strong>1. Topics of the Prompts</strong>,
+      <strong>2. Prompts</strong>, <strong>3. Answers</strong>, and <strong>4. Diagrams</strong>.
+    </p>
+    <div class="hero-stats">
+      <div class="stat-badge"><strong>3</strong> Topics</div>
+      <div class="stat-badge"><strong>3</strong> Prompts</div>
+      <div class="stat-badge"><strong>3</strong> Answers</div>
+      <div class="stat-badge"><strong>3</strong> Diagrams</div>
+      <div class="stat-badge">Max Depth <strong>1</strong></div>
+    </div>
+    <div class="topic-filter-bar" role="group" aria-label="Filter by topic"><span class="filter-label">Topic Filter</span><button type="button" class="lumi-chip is-active" data-filter-topic="all" aria-pressed="true">All Topics (3)</button><button type="button" class="lumi-chip" data-filter-topic="aaf30a58e9e55b7c" aria-pressed="false">1. Maternal Relational Patterns to Adult Male</button><button type="button" class="lumi-chip" data-filter-topic="c6a462a14546fbbd" aria-pressed="false">2. Family-Triad System</button><button type="button" class="lumi-chip" data-filter-topic="357e7709832db0ea" aria-pressed="false">3. Narcissistic Ego Threat Bifurcation</button></div>
+  </section>
+
+  <section id="section-topics" class="doc-section" data-section="topics" aria-labelledby="heading-topics"><div class="section-header"><div class="section-heading-group"><span class="section-badge" aria-hidden="true">01</span><div><h2 id="heading-topics" class="section-title">1. Topics of the Prompts</h2><p class="section-desc">Visual exploration tree mapping each topic, lineage branch, and causal bridge.</p></div></div></div><ol class="topic-tree"><li class="topic-node topic-node--depth-0" data-node-id="aaf30a58e9e55b7c" data-depth="0"><div class="topic-meta-row"><span class="pill pill--primary">Topic 1</span><span class="pill">ROOT</span><span class="pill">Weighted Causal DAG</span><span class="pill">aaf30a58e9e55b7c</span></div><h3 class="topic-heading">Maternal Relational Patterns to Adult Male Narcissistic Presentations</h3><p class="topic-prompt-preview">Extrapolate on the potential and/or known reasons narcissism is developed in men because of their mothers&#x27; characteristics.</p><div class="jump-row"><a class="lumi-chip" href="#prompt-aaf30a58e9e55b7c" data-jump-section="prompts" data-jump-node="aaf30a58e9e55b7c">Prompt &darr;</a><a class="lumi-chip" href="#answer-aaf30a58e9e55b7c" data-jump-section="answers" data-jump-node="aaf30a58e9e55b7c">Answer &darr;</a><a class="lumi-chip" href="#diagram-aaf30a58e9e55b7c" data-jump-section="diagrams" data-jump-node="aaf30a58e9e55b7c">Diagram &darr;</a><button type="button" class="lumi-chip" data-focus-node="aaf30a58e9e55b7c">Focus Topic</button></div></li><li class="topic-node topic-node--depth-1 topic-node--child" data-node-id="c6a462a14546fbbd" data-depth="1"><div class="topic-meta-row"><span class="pill pill--primary">Topic 2</span><span class="pill">DEPTH 1</span><span class="pill">Systemic Interaction Triad</span><span class="pill">c6a462a14546fbbd</span></div><h3 class="topic-heading">Family-Triad System</h3><div class="lineage-note"><strong>Follows from:</strong> Maternal Relational Patterns to Adult Male Narcissistic Presentations &middot; <span class="pill pill--chart9">Moderator Expansion</span> &middot; Expands the root&#x27;s paternal care buffer and absent-father vacuum caveats into an orthogonal Mother x Father systemic triad.</div><p class="topic-prompt-preview">How does a father&#x27;s presence, absence, passivity, or own narcissism interact with maternal parenting styles in shaping narcissism in sons?</p><div class="jump-row"><a class="lumi-chip" href="#prompt-c6a462a14546fbbd" data-jump-section="prompts" data-jump-node="c6a462a14546fbbd">Prompt &darr;</a><a class="lumi-chip" href="#answer-c6a462a14546fbbd" data-jump-section="answers" data-jump-node="c6a462a14546fbbd">Answer &darr;</a><a class="lumi-chip" href="#diagram-c6a462a14546fbbd" data-jump-section="diagrams" data-jump-node="c6a462a14546fbbd">Diagram &darr;</a><button type="button" class="lumi-chip" data-focus-node="c6a462a14546fbbd">Focus Topic</button></div></li><li class="topic-node topic-node--depth-1 topic-node--child" data-node-id="357e7709832db0ea" data-depth="1"><div class="topic-meta-row"><span class="pill pill--primary">Topic 3</span><span class="pill">DEPTH 1</span><span class="pill">Dual-Branch Bifurcation</span><span class="pill">357e7709832db0ea</span></div><h3 class="topic-heading">Narcissistic Ego Threat Bifurcation</h3><div class="lineage-note"><strong>Follows from:</strong> Maternal Relational Patterns to Adult Male Narcissistic Presentations &middot; <span class="pill pill--chart9">Phenotype Bifurcation</span> &middot; Forks the root&#x27;s grandiose vs. vulnerable adult masks across romantic and workplace arenas into a dual-branch ego-threat bifurcation diagram.</div><p class="topic-prompt-preview">Compare how grandiose narcissism and vulnerable (covert) narcissism show up differently in men&#x27;s romantic and workplace relationships.</p><div class="jump-row"><a class="lumi-chip" href="#prompt-357e7709832db0ea" data-jump-section="prompts" data-jump-node="357e7709832db0ea">Prompt &darr;</a><a class="lumi-chip" href="#answer-357e7709832db0ea" data-jump-section="answers" data-jump-node="357e7709832db0ea">Answer &darr;</a><a class="lumi-chip" href="#diagram-357e7709832db0ea" data-jump-section="diagrams" data-jump-node="357e7709832db0ea">Diagram &darr;</a><button type="button" class="lumi-chip" data-focus-node="357e7709832db0ea">Focus Topic</button></div></li></ol></section>
+
+  <section id="section-prompts" class="doc-section" data-section="prompts" aria-labelledby="heading-prompts"><div class="section-header"><div class="section-heading-group"><span class="section-badge" aria-hidden="true">02</span><div><h2 id="heading-prompts" class="section-title">2. Prompts</h2><p class="section-desc">Structured inquiry prompts with seed provenance and parent-to-child bridge context.</p></div></div></div><div class="card-stack"><article id="prompt-aaf30a58e9e55b7c" class="prompt-card" data-node-id="aaf30a58e9e55b7c"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 1</span><span class="pill">ROOT PROMPT</span><span class="pill">aaf30a58e9e55b7c</span></div><h3 class="card-heading">Maternal Relational Patterns to Adult Male Narcissistic Presentations</h3></div><div class="jump-row"><a class="lumi-chip" href="#answer-aaf30a58e9e55b7c" data-jump-section="answers" data-jump-node="aaf30a58e9e55b7c">Read Answer &darr;</a><a class="lumi-chip" href="#diagram-aaf30a58e9e55b7c" data-jump-section="diagrams" data-jump-node="aaf30a58e9e55b7c">View Diagram &darr;</a></div></div><blockquote class="prompt-quote">Extrapolate on the potential and/or known reasons narcissism is developed in men because of their mothers&#x27; characteristics.</blockquote></article><article id="prompt-c6a462a14546fbbd" class="prompt-card" data-node-id="c6a462a14546fbbd"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 2</span><span class="pill">FOLLOW-UP · DEPTH 1</span><span class="pill">c6a462a14546fbbd</span><span class="pill pill--chart9">Moderator Expansion</span></div><h3 class="card-heading">Family-Triad System</h3></div><div class="jump-row"><a class="lumi-chip" href="#answer-c6a462a14546fbbd" data-jump-section="answers" data-jump-node="c6a462a14546fbbd">Read Answer &darr;</a><a class="lumi-chip" href="#diagram-c6a462a14546fbbd" data-jump-section="diagrams" data-jump-node="c6a462a14546fbbd">View Diagram &darr;</a></div></div><div class="bridge-box" role="note"><div class="bridge-box-label">Causal Bridge &amp; Provenance</div><p><strong>Parent Topic:</strong> <a href="#prompt-aaf30a58e9e55b7c" data-jump-section="prompts" data-jump-node="aaf30a58e9e55b7c">Maternal Relational Patterns to Adult Male Narcissistic Presentations</a></p><p>Expands the root&#x27;s paternal care buffer and absent-father vacuum caveats into an orthogonal Mother x Father systemic triad.</p></div><blockquote class="prompt-quote">How does a father&#x27;s presence, absence, passivity, or own narcissism interact with maternal parenting styles in shaping narcissism in sons?</blockquote></article><article id="prompt-357e7709832db0ea" class="prompt-card" data-node-id="357e7709832db0ea"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 3</span><span class="pill">FOLLOW-UP · DEPTH 1</span><span class="pill">357e7709832db0ea</span><span class="pill pill--chart9">Phenotype Bifurcation</span></div><h3 class="card-heading">Narcissistic Ego Threat Bifurcation</h3></div><div class="jump-row"><a class="lumi-chip" href="#answer-357e7709832db0ea" data-jump-section="answers" data-jump-node="357e7709832db0ea">Read Answer &darr;</a><a class="lumi-chip" href="#diagram-357e7709832db0ea" data-jump-section="diagrams" data-jump-node="357e7709832db0ea">View Diagram &darr;</a></div></div><div class="bridge-box" role="note"><div class="bridge-box-label">Causal Bridge &amp; Provenance</div><p><strong>Parent Topic:</strong> <a href="#prompt-aaf30a58e9e55b7c" data-jump-section="prompts" data-jump-node="aaf30a58e9e55b7c">Maternal Relational Patterns to Adult Male Narcissistic Presentations</a></p><p>Forks the root&#x27;s grandiose vs. vulnerable adult masks across romantic and workplace arenas into a dual-branch ego-threat bifurcation diagram.</p></div><blockquote class="prompt-quote">Compare how grandiose narcissism and vulnerable (covert) narcissism show up differently in men&#x27;s romantic and workplace relationships.</blockquote></article></div></section>
+
+  <section id="section-answers" class="doc-section" data-section="answers" aria-labelledby="heading-answers"><div class="section-header"><div class="section-heading-group"><span class="section-badge" aria-hidden="true">03</span><div><h2 id="heading-answers" class="section-title">3. Answers</h2><p class="section-desc">Editorial Markdown explanations covering vignettes, causal mechanisms, tables, and guided callouts.</p></div></div></div><div class="card-stack"><article id="answer-aaf30a58e9e55b7c" class="answer-card" data-node-id="aaf30a58e9e55b7c"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 1</span><span class="pill">1294 words</span><span class="pill">aaf30a58e9e55b7c</span></div><h3 class="card-heading">Maternal Relational Patterns to Adult Male Narcissistic Presentations</h3></div><div class="jump-row"><a class="lumi-chip" href="#prompt-aaf30a58e9e55b7c" data-jump-section="prompts" data-jump-node="aaf30a58e9e55b7c">Prompt &uarr;</a><a class="lumi-chip" href="#diagram-aaf30a58e9e55b7c" data-jump-section="diagrams" data-jump-node="aaf30a58e9e55b7c">Interactive Diagram &darr;</a></div></div><div class="outline-strip" aria-label="Mechanism headings"><span class="outline-chip">The Five Maternal Pathways</span><span class="outline-chip">1. Overvaluation Detached from Reality (The Pedestal Trap)</span><span class="outline-chip">2. Emotional Coldness, Invalidation, and Conditional Regard (The &quot;False Self&quot;)</span><span class="outline-chip">3. Overprotection and Micromanaged Autonomy (Hollowed Competence)</span><span class="outline-chip">4. Enmeshment and Surrogate Partnering (Covert Role Reversal)</span><span class="outline-chip">5. Alternating Idealization and Devaluation (The Intermittent-Reward Home)</span></div><div class="answer-prose"><p>Picture a nine-year-old boy walking through the front door with a second-place medal hanging around his neck. Before he even decides whether he is proud of himself, his eyes lock onto his mother’s face. He reads the tightening at the corner of her jaw, the half-second pause before she speaks, the drop in warmth in her voice. In less than a breath, his nervous system runs a quiet calculation: <em>Am I still special to her right now, or did I just lose my place?</em></p>
+<p>That moment—repeated a thousand subtle ways across childhood—is where narcissism takes root. Contrary to popular shorthand, narcissism is not an excess of self-love. A narcissistic man rarely loves himself too much; he was trained early to treat his identity like a stage costume, inflated on the outside to guard an unanchored, easily bruised interior.</p>
+<p>No parent creates a personality structure in isolation, yet early attachment with a primary caregiver sets a child’s emotional operating system. Across both clinical psychology and empirical parenting research, five maternal relational patterns consistently push a boy’s developing psyche toward narcissistic defenses.</p>
+<h2>The Five Maternal Pathways</h2>
+<h3>1. Overvaluation Detached from Reality (The Pedestal Trap)</h3>
+<p>Imagine growing up hearing that you are brighter, more gifted, and more deserving than every other boy in the room—not because you worked through friction, but simply because you exist as <em>her</em> son. Empirical research identifies remembered <strong>maternal overvaluation</strong> as a direct, reliable predictor of elevated grandiose narcissism, and also links it to vulnerable narcissistic traits.</p>
+<p>When a mother showers a son with sweeping, reality-detached praise, two opposing wires get soldered together:</p>
+<ul>
+<li><strong>Inflated entitlement:</strong> He absorbs the baseline expectation that rules bend for him and admiration is owed upfront.</li>
+<li><strong>Terror of ordinary failure:</strong> When your worth rests on being inherently superior rather than on effort, hitting a wall or hearing honest critique does not register as useful feedback—it registers as exposure. Research shows children praised regardless of actual effort grow afraid of failing and lean on avoidance, defensiveness, or blame-shifting to protect their image.</li>
+</ul>
+<h3>2. Emotional Coldness, Invalidation, and Conditional Regard (The &quot;False Self&quot;)</h3>
+<p>Now turn down the warmth in the house. Picture a mother whose affection operates behind a paywall: she lights up when her son performs, achieves status, or reflects well on her, yet goes cold, dismissive, or withdrawn when he shows fear, weakness, or inconvenient needs.</p>
+<p>Psychodynamic theorists—Donald Winnicott, Heinz Kohut, and Otto Kernberg—mapped what happens when a mother cannot reliably mirror a child’s authentic inner life. The boy realizes his real self is bad currency. He locks it away and builds a polished <strong>false self</strong>—impressive, charismatic, bulletproof—engineered solely to earn approval. Empirical studies confirm that recollections of low maternal warmth, invalidation, and <strong>psychological control</strong> (such as guilt induction or love withdrawal) significantly correlate with both grandiose and vulnerable narcissism. Most tellingly, when <strong>overvaluation pairs with emotional coldness</strong>, it resolves the core paradox of narcissism: she tells him he is destined for greatness while ensuring he never feels safe simply being human.</p>
+<h3>3. Overprotection and Micromanaged Autonomy (Hollowed Competence)</h3>
+<p>A mother does not need to be harsh to fracture her son’s self-concept; she only needs to clear every obstacle before his boots hit the ground. Studies comparing multiple parenting dimensions point to <strong>overprotection</strong>—hovering, rescuing, controlling choices—as a striking common denominator linked to <em>both</em> grandiose and vulnerable narcissism, even after accounting for warmth and overvaluation.</p>
+<p>Real confidence is forged through friction and recovery. When a mother intercepts every consequence and overrides age-appropriate independence, she starves her son of earned self-efficacy. He walks into adulthood carrying an uneasy contradiction: he expects others to smooth his path, yet privately doubts his own ability to stand unaided—making him chronically dependent on external feedback and deeply brittle when his autonomy is tested.</p>
+<h3>4. Enmeshment and Surrogate Partnering (Covert Role Reversal)</h3>
+<p>This dynamic hits the mother-son relationship with a distinct weight. When a mother is emotionally lonely, unfulfilled in her adult relationships, or struggles with boundaries, she may unconsciously draft her son into the role of confidant, emotional regulator, or &quot;little man of the house.&quot;</p>
+<p>Clinicians describe this covert role reversal as <strong>parentification</strong> or <strong>emotional enmeshment</strong>. It locks the boy inside an exhausting double bind:</p>
+<ul>
+<li><strong>Inflated centrality:</strong> He feels uniquely chosen—more attuned to his mother than any other man, burdened with the sense that her emotional stability depends on him.</li>
+<li><strong>Suffocated individuation:</strong> Any step toward private boundaries, independent values, or outside romantic attachment triggers quiet guilt, martyrdom, or emotional frost.</li>
+</ul>
+<p>As an adult man, that blueprint fractures intimacy. He may expect romantic partners to orbit his ego the way he orbited his mother’s moods—yet the instant a partner gets genuinely close, his nervous system reads closeness as engulfment, prompting emotional withdrawal, stonewalling, or subtle control.</p>
+<h3>5. Alternating Idealization and Devaluation (The Intermittent-Reward Home)</h3>
+<p>When a mother herself struggles with strong narcissistic traits or severe emotional volatility, love behaves like a rigged slot machine. One evening, her son is the golden child—praised, paraded, fused with her pride. The next morning, a minor misstep triggers cold silence, shaming, or family scapegoating.</p>
+<p>Unpredictable reinforcement wires relentless hypervigilance. Research indicates that parenting practices often feed narcissism indirectly through heightened <strong>childhood anxiety</strong> and a compulsive <strong>need for positive approval</strong>. Raised on emotional whiplash, the boy stops asking <em>&quot;What do I genuinely feel?&quot;</em> and spends adulthood scanning every room asking <em>&quot;How am I landing?&quot;</em></p>
+<h2>Why It Takes a Distinct Shape in Men</h2>
+<p>None of these maternal dynamics happen exclusively to boys; empirical research shows coldness, overprotection, and psychological control foster narcissistic traits across both genders. So why does the resulting armor crystallize so visibly into overt narcissism in men?</p>
+<p>Watch what happens the moment the boy steps past the front porch. Cultural scripts for masculinity reward the exact defenses his childhood built. Boys are routinely discouraged from voicing grief, vulnerability, or longing for reassurance, while status-chasing, emotional detachment, dominance, and bravado draw applause. Where a daughter raised under identical conditions is often socialized to turn that shame inward—into hyper-empathy, people-pleasing, or vulnerable self-doubt—a son is handed a megaphone and told his swagger looks like strength. The survival habit he invented at the kitchen table gets reinforced in locker rooms, dating dynamics, and workplaces until the armor fuses to the bone.</p>
+<h2>Keeping the Causal Map Honest</h2>
+<p>Precision matters here. Pinning narcissism solely on mothers repeats an old clinical blind spot—the mid-century reflex to blame mothers for every developmental wound. Contemporary evidence shows a wider, multi-factor system:</p>
+<ul>
+<li><strong>The father’s role:</strong> Paternal overprotection, hostility, authoritarian control, and paternal overvaluation carry direct, measurable links to both grandiose and vulnerable narcissism in sons. Equally important, <strong>paternal care acts as a measurable protective buffer</strong> against the effects of overvaluation—whereas an absent, passive, or emotionally checked-out father leaves the exact relational vacuum that allows maternal enmeshment to take root.</li>
+<li><strong>Temperament and biology:</strong> Children enter the world with differing baselines of reward sensitivity, reactivity, and anxiety proneness, which continuously pull different reactions out of caregivers.</li>
+<li><strong>Peer and cultural amplification:</strong> Early family dynamics load the spring; adult incentives decide how hard it stays coiled.</li>
+</ul>
+</div><div class="answer-bridge"><p>Use the interactive pathway explorer below to combine different maternal dynamics and trace how they route through childhood psychological adaptations into grandiose, vulnerable, or relationally ambivalent narcissistic patterns in adult men.</p>
+</div><aside class="answer-callout" role="note"><div class="callout-label">Guided Diagram Exploration</div><p>Try toggling <strong>Overprotection</strong> alongside <strong>Coldness</strong>, then switch to <strong>The Pedestal &amp; The Ice</strong>. Notice how quickly the same underlying wound—never feeling safe simply being ordinary—splits into two very different adult masks: the loud, status-hungry man who cannot tolerate being questioned, and the quiet, hyper-defensive man who reads every neutral remark as an attack.</p>
+</aside></article><article id="answer-c6a462a14546fbbd" class="answer-card" data-node-id="c6a462a14546fbbd"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 2</span><span class="pill">1128 words</span><span class="pill">c6a462a14546fbbd</span></div><h3 class="card-heading">Family-Triad System</h3></div><div class="jump-row"><a class="lumi-chip" href="#prompt-c6a462a14546fbbd" data-jump-section="prompts" data-jump-node="c6a462a14546fbbd">Prompt &uarr;</a><a class="lumi-chip" href="#diagram-c6a462a14546fbbd" data-jump-section="diagrams" data-jump-node="c6a462a14546fbbd">Interactive Diagram &darr;</a></div></div><div class="outline-strip" aria-label="Mechanism headings"><span class="outline-chip">1. The Engaged, Grounded Father: The Protective Third</span><span class="outline-chip">2. The Absent or Passive Father: The Vacuum That Breeds Enmeshment</span><span class="outline-chip">3. The Narcissistic Father: Trophy Projection and Avoidant Armor</span><span class="outline-chip">4. When Mother and Father Collide: The Dual-Parent Traps</span></div><div class="answer-prose"><p>Picture a ten-year-old boy sitting at a kitchen table between two parents who barely look at each other. Across from him, his mother’s mood fills the room like humidity before a storm. To his left, his father stares quietly into a plate of food, already halfway out the door mentally.</p>
+<p>Every family operates as a triangle, not a straight line. If a mother often sets the emotional climate inside the house, a father sets the structural walls around it. His stance decides whether the boy has an exit toward independent adulthood, a steady reality check to balance maternal distortion, or a relational vacuum that traps him inside his mother’s orbit.</p>
+<p>Looking at mothers in isolation misses half the circuit. Depending on whether a father is grounded, absent, passive, or narcissistic himself, the exact same maternal style can produce a resilient young man—or lock in lifelong narcissistic armor.</p>
+<h2>1. The Engaged, Grounded Father: The Protective Third</h2>
+<p>Developmental clinicians often describe a healthy father’s role as the <strong>&quot;protective third.&quot;</strong> In early childhood, a boy is naturally fused with his mother; a present, emotionally steady father gently pulls the boy outward into the wider world. With an engaged father in the room, both mother and son learn that the boy is allowed to hold his own independent perspective—not simply mirror hers.</p>
+<p>Empirical research backs up this buffering effect:</p>
+<ul>
+<li><strong>Dampening maternal stress:</strong> Low-stress, sensitive fathering significantly buffers children from the behavioral and emotional fallout of maternal distress or chronic maternal depression.</li>
+<li><strong>Defusing overvaluation:</strong> Research shows that genuine <strong>paternal care</strong> acts as a protective buffer against overvaluation for both grandiose and vulnerable narcissistic traits. When a father pays real attention to who his son actually is—cheering effort while calmly enforcing reality and boundaries—maternal pedestals lose their toxic charge.</li>
+</ul>
+<p>A grounded father gives his son a quiet, priceless message: <em>You don't have to be extraordinary to belong here, and you don't have to manage your mother's feelings to stay safe.</em></p>
+<h2>2. The Absent or Passive Father: The Vacuum That Breeds Enmeshment</h2>
+<p>A father does not have to be cruel to accelerate narcissism in his son. Often, all it takes is disappearing—either physically through abandonment or emotionally through chronic workaholism, silence, and conflict avoidance.</p>
+<p>When a father steps out of the marriage emotionally or refuses to stand up to a controlling, volatile, or narcissistic mother, three cascading shifts hit the boy:</p>
+<ol>
+<li><strong>The empty chair gets filled by the son.</strong> Without an adult partner meeting her emotional needs or holding firm relational boundaries, a lonely or enmeshing mother naturally drafts her son into the open seat—turning him into her confidant, emotional regulator, or surrogate partner. When fathers fail to help sons separate from their mothers, enmeshment deepens across the entire family system.</li>
+<li><strong>Zero blueprint for boundaries.</strong> Watching a passive father placate, retreat, or freeze during a mother's jabs teaches the boy a corrosive lesson: men do not hold boundaries against women; they either submit quietly or sneak around them.</li>
+<li><strong>&quot;Father-hunger&quot; and overcompensation.</strong> Psychoanalyst James Herzog coined the term <strong>father-hunger</strong> for the deep, unarticulated ache a boy carries when paternal nurturing and guidance are missing. Left unaddressed, that hunger tends to split into one of two narcissistic compensations:</li>
+</ol>
+<ul>
+<li><strong>Grandiose overcompensation:</strong> Without a real model of quiet masculine competence, the boy invents a loud, theatrical caricature of dominance and superiority to hide the emptiness beneath.</li>
+<li><strong>Vulnerable resentment:</strong> Conditioned to suppress his own needs to keep his mother calm while feeling unprotected by his father, he enters adulthood chronically ashamed, hyper-sensitive to slights, and quietly resentful—expecting romantic partners to eventually drain or control him the way his mother did.</li>
+</ul>
+<h2>3. The Narcissistic Father: Trophy Projection and Avoidant Armor</h2>
+<p>When the father himself carries strong narcissistic traits, the mother-son dynamic stops being a vacuum and turns into a pressure cooker. Research highlights three distinct mechanisms through which paternal narcissism leaves its mark:</p>
+<ul>
+<li><strong>Overvaluation as legacy-building:</strong> Both maternal and paternal narcissism correlate with higher narcissism in children, yet fathers’ narcissism is frequently transmitted through <strong>paternal overvaluation</strong>. Rather than bonding with his son’s real temperament, the father treats the boy like a living brand extension—inflating him when he wins status, athletics, or prestige, and turning chilly the moment the boy looks ordinary.</li>
+<li><strong>The adolescent ambush:</strong> Studies comparing parenting across life stages reveal a telling shift. Narcissistic fathers often pull back with low warmth during infancy and toddlerhood—when a dependent child offers zero ego reward—only to become <strong>suddenly overinvolved and controlling during adolescence</strong>, precisely when the boy’s achievements can reflect glory back onto the father or when the boy’s emerging autonomy threatens him.</li>
+<li><strong>Avoidant emotional wiring:</strong> While maternal volatility tends to wire <strong>anxious attachment</strong> (compulsive mood-monitoring and desperate approval-seeking), paternal narcissism reliably pushes sons toward <strong>avoidant attachment</strong>. A boy who learns that bringing vulnerability to his father triggers mockery, impatience, or dismissal shuts down his own need for support and replaces intimacy with self-reliance and emotional detachment.</li>
+</ul>
+<h2>4. When Mother and Father Collide: The Dual-Parent Traps</h2>
+<p>The sharpest narcissistic trajectories rarely come from one parent acting alone; they emerge from the <strong>chemical reaction</strong> between both parents' styles.</p>
+<ul>
+<li><strong>The Pedestal &amp; The Hammer (Enmeshing/Overvaluing Mother + Critical/Grandiose Father):</strong> The boy gets whiplash between two opposite worlds. His father belittles his weaknesses or treats him as a rival; his mother compensates by idolizing him, sheltering him, and binding him tightly to her side. He walks into adulthood carrying an unstable split—secretly terrified of masculine inadequacy while simultaneously expecting women to soothe, adore, and protect his ego.</li>
+<li><strong>Dual Narcissism (No Safe Exit):</strong> When <em>both</em> parents operate from conditional love, shaming, or volatility, the son has no safe harbor anywhere in the house. Meta-analytic research finds that combined parental narcissism produces the single strongest link to <strong>disorganized attachment</strong>—a painful loop where the child desperately craves closeness from the exact caregivers who destabilize or humiliate him. In these households, family scapegoating often drives high anxiety, depression, and brittle <strong>vulnerable narcissism</strong>, leaving the adult man oscillating erratically between clinging for validation and coldly pushing people away.</li>
+</ul>
+</div><div class="answer-bridge"><p>Use this diagram to explore how different maternal patterns and paternal stances interact inside the family triangle—select a Mother style and a Father stance below to see how the relational forces either buffer the son toward grounded resilience or steer him toward grandiose, vulnerable, or disorganized narcissistic defenses.</p>
+</div><aside class="answer-callout" role="note"><div class="callout-label">Guided Diagram Exploration</div><p>Switch the Father stance from <strong>Absent / Passive Enabler</strong> to <strong>Engaged &amp; Grounded</strong> while keeping the Mother on <strong>Cold &amp; Conditional</strong> or <strong>Overvaluing</strong>. Notice how much weight one steady adult carries: a single grounded parent does not erase the wound of the other, yet he breaks the closed echo chamber—proving to the boy that his mother’s distorted mirror is not the only reflection of who he is.</p>
+</aside></article><article id="answer-357e7709832db0ea" class="answer-card" data-node-id="357e7709832db0ea"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 3</span><span class="pill">1327 words</span><span class="pill">357e7709832db0ea</span></div><h3 class="card-heading">Narcissistic Ego Threat Bifurcation</h3></div><div class="jump-row"><a class="lumi-chip" href="#prompt-357e7709832db0ea" data-jump-section="prompts" data-jump-node="357e7709832db0ea">Prompt &uarr;</a><a class="lumi-chip" href="#diagram-357e7709832db0ea" data-jump-section="diagrams" data-jump-node="357e7709832db0ea">Interactive Diagram &darr;</a></div></div><div class="outline-strip" aria-label="Mechanism headings"><span class="outline-chip">The Shared Core, Opposite Exhaust</span><span class="outline-chip">In Romantic Relationships</span><span class="outline-chip">The Opening Hook</span><span class="outline-chip">Day-to-Day Control</span><span class="outline-chip">When Held Accountable</span><span class="outline-chip">Response to a Partner&#x27;s Independence or Success</span></div><div class="answer-prose"><p>Watch two men walk out of the exact same performance review—both told they were passed over for a promotion they expected to win.</p>
+<p>The first man leaves the office with his chin lifted a fraction too high. His laugh rings out a half-beat louder than usual in the hallway. Within ten minutes, he is leaning over a colleague’s desk explaining why the leadership team lacks vision, why the person who got the job only won because of politics, and why he is already being courted by bigger competitors. Every micro-signal broadcasts dominance to mask the burn.</p>
+<p>The second man barely speaks. His shoulders drop half an inch, his voice thins, and he goes strangely polite. For the next three weeks, he stays late without being asked, sighs audibly when anyone walks past his desk, stops volunteering crucial context in meetings, and quietly leaks frustration to sympathetic coworkers. Nobody can point to a single outburst—yet the entire team starts walking on eggshells around his quiet heaviness.</p>
+<p>Those two men look like opposites on the surface, yet they run on the exact same engine. Both carry the core wiring of narcissism: <strong>a fragile sense of worth, quiet entitlement, and an overriding need for external validation to stay emotionally upright.</strong> What separates <strong>grandiose (overt)</strong> narcissism from <strong>vulnerable (covert)</strong> narcissism is not the wound—it is the direction the armor points. Grandiose narcissism fires shame outward as superiority; vulnerable narcissism folds shame inward and weaponizes fragility.</p>
+<h2>The Shared Core, Opposite Exhaust</h2>
+<p>In personality psychology, both presentations share an <strong>antagonistic core</strong>—entitlement, self-absorption, and low genuine empathy when their ego feels threatened. They diverge sharply on temperament and coping style:</p>
+<ul>
+<li><strong>Grandiose narcissism</strong> pairs entitlement with high extraversion, low baseline anxiety, and approach-driven bravado. The operating script is: <em>&quot;I am exceptional, and the room needs to recognize it.&quot;</em></li>
+<li><strong>Vulnerable (covert) narcissism</strong> pairs that exact same entitlement with high neuroticism, hypersensitivity, and chronic resentment. The operating script is: <em>&quot;I am uniquely overlooked, and the room owes me repair.&quot;</em></li>
+</ul>
+<p>One crucial reality often gets missed in pop psychology: these are not always two different men. Many narcissistic men <strong>oscillate</strong>—wearing grandiose armor while status, money, or admiration is flowing, then dropping rapidly into vulnerable martyrdom the moment they suffer a loss, an injury, or public exposure.</p>
+<h2>In Romantic Relationships</h2>
+<p>Intimate relationships strip away polished personas, which is where the divergence between these two styles becomes unmistakable.</p>
+<h3>The Opening Hook</h3>
+<ul>
+<li><strong>Grandiose men seduce through spectacle.</strong> Early courtship feels cinematic—bold certainty, grand gestures, intense flattery, and rapid acceleration. He treats a partner like a prized extension of his status. Being chosen by him feels exhilarating because he projects the aura of a man who walks straight through walls.</li>
+<li><strong>Vulnerable men seduce through depth and wounds.</strong> Instead of dazzling the room, he creates an instant feeling of sacred, hushed intimacy: <em>&quot;Nobody has ever really understood me until you.&quot;</em> He shares selective vulnerabilities early, inviting his partner into the role of savior, confidante, and emotional anchor.</li>
+</ul>
+<h3>Day-to-Day Control</h3>
+<ul>
+<li><strong>Grandiose control is overt and territorial.</strong> He sets the agenda, expects his schedule and preferences to come first, and subtly trains his partner to function as an appreciative audience. Warmth flows freely while she admires him; the air turns icy the moment she stops clapping or asks for unglamorous emotional labor.</li>
+<li><strong>Vulnerable control runs on guilt and invisible scorecards.</strong> He rarely barks orders. Instead, he governs the household through mood—sulking when plans don't revolve around him, withdrawing affection without explaining why, or keeping a silent ledger of every favor he ever did so he can cash it in later as proof of his unappreciated sacrifice.</li>
+</ul>
+<h3>When Held Accountable</h3>
+<ul>
+<li><strong>Grandiose men counterattack.</strong> Bring up a boundary or a hurt feeling and the conversation flips instantly into defense and offense—raising the volume, dissecting your tone instead of his behavior, rewriting the timeline, or dismissing you as overly dramatic.</li>
+<li><strong>Vulnerable men collapse.</strong> Bring up the exact same hurt feeling and he folds into wounded self-pity: <em>&quot;I guess I'm just a terrible partner and can't do anything right.&quot;</em> It looks like remorse, yet look closely at the behavioral result—within sixty seconds, his partner abandons her own grievance and scrambles to reassure <em>him</em>. Accountability vanishes behind a wall of fragility.</li>
+</ul>
+<h3>Response to a Partner's Independence or Success</h3>
+<ul>
+<li><strong>Grandiose men compete or co-opt.</strong> If his partner wins big, he either treats her triumph as a reflection of his own sharp eye (&quot;I taught her how to negotiate&quot;) or feels an immediate itch to top her story before the dinner check arrives.</li>
+<li><strong>Vulnerable men quietly deflate.</strong> Her independent joy, thriving friendships, or career breakthrough registers in his nervous system as impending abandonment. Rather than celebrating cleanly, he develops a sudden bad mood, brings up an unrelated crisis, or subtly dims the moment until the spotlight returns to his distress.</li>
+</ul>
+<h2>In the Workplace</h2>
+<p>Organizations reward visible confidence while struggling to diagnose quiet resentment, which lets both archetypes thrive in very different corners of the office.</p>
+<h3>How They Climb and Position Themselves</h3>
+<ul>
+<li><strong>Grandiose men shine in short bursts.</strong> They crush job interviews, high-stakes pitches, sales rooms, and crisis moments where bold certainty is easily mistaken for deep competence. They gravitate toward high-visibility projects, loudly attach their names to team victories, and quietly distance themselves the moment a bet sours.</li>
+<li><strong>Vulnerable men operate in the undercurrent.</strong> They rarely fight for the whiteboard. Instead, they often harbor a private conviction that they are the smartest, hardest-working person in the building—held back purely by unfair leadership or flashier peers. Rather than pitching aggressively, they cultivate 1-on-1 alliances where they position themselves as the beleaguered truth-teller surrounded by incompetence.</li>
+</ul>
+<h3>Under Feedback and Pressure</h3>
+<ul>
+<li><strong>Grandiose men deflect and intimidate.</strong> Routine critiques from a manager or peer trigger visible irritation, smug eye-rolls, or immediate blame-shifting onto upstream teams, bad tooling, or &quot;unrealistic specs.&quot; In leadership roles, they surround themselves with loyal flatterers and push out sharp operators who challenge their judgment.</li>
+<li><strong>Vulnerable men ruminate and passively stall.</strong> A neutral comment on a document or code review lands like a personal indictment. They may nod politely in the meeting, then spend days stewing—withholding helpful information, dragging their feet on handoffs, subtly undermining the reviewer in side chats, or working ostentatious overtime to broadcast how unfairly burdened they are.</li>
+</ul>
+<h2>Side-by-Side Behavioral Breakdown</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Grandiose (Overt) Narcissism</th>
+<th>Vulnerable (Covert) Narcissism</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Core Fuel</strong></td>
+<td>Entitlement + craving for admiration</td>
+<td>Entitlement + craving for rescue/validation</td>
+</tr>
+<tr>
+<td><strong>Emotional Baseline</strong></td>
+<td>Loud confidence, irritation, boredom</td>
+<td>Chronic shame, envy, quiet bitterness</td>
+</tr>
+<tr>
+<td><strong>Opening Hook</strong></td>
+<td>Charm, status, spectacle, bold certainty</td>
+<td>Shared wounds, &quot;misunderstood depth,&quot; flattery</td>
+</tr>
+<tr>
+<td><strong>Primary Control Lever</strong></td>
+<td>Dominance, charm-to-chill switches, intimidation</td>
+<td>Guilt induction, sulking, passive silence, martyrdom</td>
+</tr>
+<tr>
+<td><strong>Reaction to Criticism</strong></td>
+<td>Overt anger, condescension, blame-shifting</td>
+<td>Wounded collapse, defensiveness, hidden grudges</td>
+</tr>
+<tr>
+<td><strong>Romantic Trap</strong></td>
+<td>Partner becomes a trophy or audience</td>
+<td>Partner becomes a full-time therapist/caretaker</td>
+</tr>
+<tr>
+<td><strong>Workplace Signature</strong></td>
+<td>Credit-hogging, reckless overconfidence, empire-building</td>
+<td>Quiet sabotage, martyr overtime, back-channel resentment</td>
+</tr>
+<tr>
+<td><strong>Tell-Tale Stress Marker</strong></td>
+<td>Chest-puffing, volume spike, instant story-rewriting</td>
+<td>Heavy sighs, sudden cold politeness, helpless deflation</td>
+</tr>
+</tbody>
+</table></div>
+</div><div class="answer-bridge"><p>Explore how the exact same ego threat fractures into opposite behavioral loops across <strong>Romantic</strong> and <strong>Workplace</strong> arenas—switch contexts and select a trigger below to compare the hidden internal script, the observable move, and the relational trap each style sets:</p>
+</div><aside class="answer-callout" role="note"><div class="callout-label">Guided Diagram Exploration</div><p>Notice the asymmetry buried in that comparison. Grandiose narcissism usually announces itself with brass bands—people spot the arrogance early, even if charisma keeps them hooked for a while. Vulnerable narcissism wears the camouflage of humility and pain, which is precisely why it disarms empathetic partners and conscientious managers far longer: by the time you realize every conversation still revolves entirely around his comfort, you have already spent months apologizing for wounds you never caused.</p>
+</aside></article></div></section>
+
+  <section id="section-diagrams" class="doc-section" data-section="diagrams" aria-labelledby="heading-diagrams"><div class="section-header"><div class="section-heading-group"><span class="section-badge" aria-hidden="true">04</span><div><h2 id="heading-diagrams" class="section-title">4. Diagrams</h2><p class="section-desc">Interactive visual diagram parts with automatic height resizing and live light/dark theme sync.</p></div></div></div><div class="card-stack"><article id="diagram-aaf30a58e9e55b7c" class="diagram-card" data-node-id="aaf30a58e9e55b7c"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 1</span><span class="pill">Weighted Causal DAG</span><span class="pill">legacy_luminous</span><span class="pill">aaf30a58e9e55b7c</span></div><h3 class="card-heading">Maternal Relational Patterns to Adult Male Narcissistic Presentations</h3></div><div class="jump-row"><a class="lumi-btn" href="./interactive_visual_im_aaf30a58e9e55b7c.html" target="_blank" rel="noopener noreferrer">Open Diagram Part &nearr;</a><a class="lumi-chip" href="#prompt-aaf30a58e9e55b7c" data-jump-section="prompts" data-jump-node="aaf30a58e9e55b7c">Prompt &uarr;</a><a class="lumi-chip" href="#answer-aaf30a58e9e55b7c" data-jump-section="answers" data-jump-node="aaf30a58e9e55b7c">Answer &uarr;</a></div></div><div class="diagram-stage"><iframe class="diagram-frame" id="frame-aaf30a58e9e55b7c" data-node-id="aaf30a58e9e55b7c" data-flavor="legacy_luminous" title="Maternal Relational Patterns to Adult Male Narcissistic Presentations" src="./interactive_visual_im_aaf30a58e9e55b7c.html" sandbox="allow-scripts allow-same-origin" loading="eager"></iframe></div><p class="diagram-caption"><strong>Maternal Relational Patterns to Adult Male Narcissistic Presentations:</strong> Use the interactive pathway explorer below to combine different maternal dynamics and trace how they route through childhood psychological adaptations into grandiose, vulnerable, or relationally ambivalent narcissistic patterns in adult men.</p></article><article id="diagram-c6a462a14546fbbd" class="diagram-card" data-node-id="c6a462a14546fbbd"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 2</span><span class="pill">Systemic Interaction Triad</span><span class="pill">legacy_luminous</span><span class="pill">c6a462a14546fbbd</span></div><h3 class="card-heading">Family-Triad System Simulator</h3></div><div class="jump-row"><a class="lumi-btn" href="./interactive_visual_im_c6a462a14546fbbd.html" target="_blank" rel="noopener noreferrer">Open Diagram Part &nearr;</a><a class="lumi-chip" href="#prompt-c6a462a14546fbbd" data-jump-section="prompts" data-jump-node="c6a462a14546fbbd">Prompt &uarr;</a><a class="lumi-chip" href="#answer-c6a462a14546fbbd" data-jump-section="answers" data-jump-node="c6a462a14546fbbd">Answer &uarr;</a></div></div><div class="diagram-stage"><iframe class="diagram-frame" id="frame-c6a462a14546fbbd" data-node-id="c6a462a14546fbbd" data-flavor="legacy_luminous" title="Family-Triad System Simulator" src="./interactive_visual_im_c6a462a14546fbbd.html" sandbox="allow-scripts allow-same-origin" loading="eager"></iframe></div><p class="diagram-caption"><strong>Family-Triad System:</strong> Use this diagram to explore how different maternal patterns and paternal stances interact inside the family triangle—select a Mother style and a Father stance below to see how the relational forces either buffer the son toward grounded resilience or steer him toward grandiose, vulnerable, or disorganized narcissistic defenses.</p></article><article id="diagram-357e7709832db0ea" class="diagram-card" data-node-id="357e7709832db0ea"><div class="card-top"><div class="card-title-block"><div class="topic-meta-row"><span class="pill pill--primary">Topic 3</span><span class="pill">Dual-Branch Bifurcation</span><span class="pill">legacy_luminous</span><span class="pill">357e7709832db0ea</span></div><h3 class="card-heading">Narcissistic Ego Threat Bifurcation Diagram</h3></div><div class="jump-row"><a class="lumi-btn" href="./interactive_visual_im_357e7709832db0ea.html" target="_blank" rel="noopener noreferrer">Open Diagram Part &nearr;</a><a class="lumi-chip" href="#prompt-357e7709832db0ea" data-jump-section="prompts" data-jump-node="357e7709832db0ea">Prompt &uarr;</a><a class="lumi-chip" href="#answer-357e7709832db0ea" data-jump-section="answers" data-jump-node="357e7709832db0ea">Answer &uarr;</a></div></div><div class="diagram-stage"><iframe class="diagram-frame" id="frame-357e7709832db0ea" data-node-id="357e7709832db0ea" data-flavor="legacy_luminous" title="Narcissistic Ego Threat Bifurcation Diagram" src="./interactive_visual_im_357e7709832db0ea.html" sandbox="allow-scripts allow-same-origin" loading="eager"></iframe></div><p class="diagram-caption"><strong>Narcissistic Ego Threat Bifurcation:</strong> Explore how the exact same ego threat fractures into opposite behavioral loops across <strong>Romantic</strong> and <strong>Workplace</strong> arenas—switch contexts and select a trigger below to compare the hidden internal script, the observable move, and the relational trap each style sets:</p></article></div></section>
+
+  <footer class="doc-footer">
+    <span>Compiled by boom-drill &middot; Luminous Visual Document</span>
+    <span>3 diagram parts &middot; linked mode</span>
+  </footer>
+</main>
+
+<script id="boom-doc-runtime">
+(function () {
+  var THEME_KEY = 'boom:doc:theme';
+  var root = document.documentElement;
+  var toggleBtn = document.getElementById('theme-toggle');
+  var frames = Array.prototype.slice.call(document.querySelectorAll('iframe.diagram-frame'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('.doc-section'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.section-nav .nav-link'));
+  var modeButtons = Array.prototype.slice.call(document.querySelectorAll('[data-view-mode]'));
+  var topicChips = Array.prototype.slice.call(document.querySelectorAll('[data-filter-topic]'));
+  var focusButtons = Array.prototype.slice.call(document.querySelectorAll('[data-focus-node]'));
+  var topicNodes = Array.prototype.slice.call(
+    document.querySelectorAll('.topic-node[data-node-id]')
+  );
+  var topicCards = Array.prototype.slice.call(
+    document.querySelectorAll(
+      '.prompt-card[data-node-id], .answer-card[data-node-id], .diagram-card[data-node-id]'
+    )
+  );
+
+  var viewMode = 'all';
+  var activeSection = 'topics';
+  var activeTopic = 'all';
+  var userChoseTheme = false;
+
+  function getPreferredTheme() {
+    try {
+      var saved = window.localStorage.getItem(THEME_KEY);
+      if (saved === 'dark' || saved === 'light') {
+        userChoseTheme = true;
+        return saved;
+      }
+    } catch (_) {}
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      return 'dark';
+    }
+    return 'light';
+  }
+
+  function postThemeToFrame(frame, theme) {
+    if (!frame || !frame.contentWindow) return;
+    try {
+      frame.contentWindow.postMessage({ type: 'APPLY_THEME', theme: theme }, '*');
+      frame.contentWindow.postMessage({ type: 'set-theme', theme: theme }, '*');
+    } catch (_) {}
+  }
+
+  function broadcastTheme(theme) {
+    for (var i = 0; i < frames.length; i++) {
+      postThemeToFrame(frames[i], theme);
+    }
+  }
+
+  function applyTheme(theme, persist) {
+    if (theme !== 'dark' && theme !== 'light') return;
+    root.setAttribute('data-theme', theme);
+    if (toggleBtn) {
+      toggleBtn.textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+      toggleBtn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+    }
+    if (persist) {
+      userChoseTheme = true;
+      try { window.localStorage.setItem(THEME_KEY, theme); } catch (_) {}
+    }
+    broadcastTheme(theme);
+  }
+
+  function measureFallbackHeight(frame) {
+    try {
+      var doc = frame.contentDocument;
+      if (!doc || !doc.documentElement) return;
+      var target = doc.querySelector('.widget-container') || doc.body || doc.documentElement;
+      var rectH =
+        target && target.getBoundingClientRect ? target.getBoundingClientRect().bottom : 0;
+      var scrollH = Math.max(
+        doc.documentElement.scrollHeight || 0,
+        doc.body ? doc.body.scrollHeight || 0 : 0,
+        rectH || 0
+      );
+      if (scrollH > 220) {
+        var clamped = Math.max(320, Math.min(4000, Math.ceil(scrollH) + 24));
+        frame.style.height = clamped + 'px';
+      }
+    } catch (_) {}
+  }
+
+  function renderViewState() {
+    for (var m = 0; m < modeButtons.length; m++) {
+      var isSel = modeButtons[m].getAttribute('data-view-mode') === viewMode;
+      modeButtons[m].classList.toggle('is-active', isSel);
+      modeButtons[m].setAttribute('aria-selected', isSel ? 'true' : 'false');
+    }
+    for (var s = 0; s < sections.length; s++) {
+      var secName = sections[s].getAttribute('data-section');
+      sections[s].hidden = viewMode === 'focused' && secName !== activeSection;
+    }
+    for (var n = 0; n < navLinks.length; n++) {
+      var linkSec = navLinks[n].getAttribute('data-target-section');
+      var isSecActive = viewMode === 'focused' && linkSec === activeSection;
+      navLinks[n].classList.toggle('is-active', isSecActive);
+    }
+  }
+
+  function renderTopicFilter() {
+    for (var c = 0; c < topicChips.length; c++) {
+      var val = topicChips[c].getAttribute('data-filter-topic');
+      var active = val === activeTopic;
+      topicChips[c].classList.toggle('is-active', active);
+      topicChips[c].setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+    for (var t = 0; t < topicNodes.length; t++) {
+      var nid = topicNodes[t].getAttribute('data-node-id');
+      topicNodes[t].classList.toggle('is-focused', activeTopic !== 'all' && nid === activeTopic);
+    }
+    for (var fbi = 0; fbi < focusButtons.length; fbi++) {
+      var btnId = focusButtons[fbi].getAttribute('data-focus-node');
+      var isFocused = activeTopic !== 'all' && btnId === activeTopic;
+      focusButtons[fbi].classList.toggle('is-active', isFocused);
+      focusButtons[fbi].setAttribute('aria-pressed', isFocused ? 'true' : 'false');
+      focusButtons[fbi].textContent = isFocused ? 'Show All Topics' : 'Focus Topic';
+    }
+    for (var k = 0; k < topicCards.length; k++) {
+      var cardId = topicCards[k].getAttribute('data-node-id');
+      topicCards[k].hidden = activeTopic !== 'all' && cardId !== activeTopic;
+    }
+  }
+
+  var currentTheme = getPreferredTheme();
+  applyTheme(currentTheme, false);
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', function () {
+      currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      applyTheme(currentTheme, true);
+    });
+  }
+
+  try {
+    var mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+    if (mq && mq.addEventListener) {
+      mq.addEventListener('change', function (e) {
+        if (!userChoseTheme) {
+          currentTheme = e.matches ? 'dark' : 'light';
+          applyTheme(currentTheme, false);
+        }
+      });
+    }
+  } catch (_) {}
+
+  window.addEventListener('message', function (event) {
+    var data = event.data;
+    if (!data || typeof data !== 'object') return;
+    if (
+      data.type === 'widget-resize' &&
+      typeof data.height === 'number' &&
+      Number.isFinite(data.height)
+    ) {
+      for (var i = 0; i < frames.length; i++) {
+        if (frames[i].contentWindow === event.source) {
+          var clamped = Math.max(320, Math.min(4000, Math.ceil(data.height) + 24));
+          frames[i].style.height = clamped + 'px';
+          break;
+        }
+      }
+    }
+  });
+
+  for (var f = 0; f < frames.length; f++) {
+    (function (frame) {
+      frame.addEventListener('load', function () {
+        postThemeToFrame(frame, currentTheme);
+        setTimeout(function () { postThemeToFrame(frame, currentTheme); }, 150);
+        setTimeout(function () { measureFallbackHeight(frame); }, 180);
+      });
+    })(frames[f]);
+  }
+
+  for (var mb = 0; mb < modeButtons.length; mb++) {
+    modeButtons[mb].addEventListener('click', function () {
+      viewMode = this.getAttribute('data-view-mode') || 'all';
+      renderViewState();
+    });
+  }
+
+  for (var nl = 0; nl < navLinks.length; nl++) {
+    navLinks[nl].addEventListener('click', function () {
+      var targetSec = this.getAttribute('data-target-section');
+      if (targetSec) {
+        activeSection = targetSec;
+        renderViewState();
+      }
+    });
+  }
+
+  for (var tc = 0; tc < topicChips.length; tc++) {
+    topicChips[tc].addEventListener('click', function () {
+      activeTopic = this.getAttribute('data-filter-topic') || 'all';
+      renderTopicFilter();
+    });
+  }
+
+  for (var fb = 0; fb < focusButtons.length; fb++) {
+    focusButtons[fb].addEventListener('click', function () {
+      var targetId = this.getAttribute('data-focus-node') || 'all';
+      activeTopic = activeTopic === targetId ? 'all' : targetId;
+      renderTopicFilter();
+    });
+  }
+
+  var jumpLinks = Array.prototype.slice.call(document.querySelectorAll('[data-jump-section]'));
+  for (var jl = 0; jl < jumpLinks.length; jl++) {
+    jumpLinks[jl].addEventListener('click', function () {
+      var sec = this.getAttribute('data-jump-section');
+      var nid = this.getAttribute('data-jump-node');
+      if (sec && viewMode === 'focused') {
+        activeSection = sec;
+        renderViewState();
+      }
+      if (nid && activeTopic !== 'all' && activeTopic !== nid) {
+        activeTopic = 'all';
+        renderTopicFilter();
+      }
+    });
+  }
+
+  renderViewState();
+  renderTopicFilter();
+})();
+</script>
+</body>
+</html>
