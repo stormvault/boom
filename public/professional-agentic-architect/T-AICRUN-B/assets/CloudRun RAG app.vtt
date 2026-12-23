@@ -1,0 +1,318 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:02.080 --> 00:00:06.733
+Hi my name is Lisa Shen. I'm a product manager in&nbsp;Google Cloud.
+
+00:00:07.732 --> 00:00:14.598
+In this demo we're going to build a&nbsp;LangChain-based Gen AI app with Gemini and deploy&nbsp;it to Cloud Run. 
+
+00:00:15.597 --> 00:00:20.596
+This web-based application lets you query supported features on Cloud Run 
+
+00:00:20.596 --> 00:00:26.095
+using&nbsp;retrieval augmented generation to enhance&nbsp;Gemini for more accurate responses. 
+
+00:00:27.095 --> 00:00:35.394
+We're going&nbsp;to enhance the model with our public Cloud Run&nbsp;release notes and fit them into Gemini for&nbsp;grounding and fact tracking purpose. 
+
+00:00:35.394 --> 00:00:41.492
+LangChain is a framework designed to simplify the creation&nbsp;of gen AI apps with large language models.
+
+00:00:41.492 --> 00:00:48.891
+It&nbsp;provides a set of tools, components that makes&nbsp;my life easier to build those applications.&nbsp;
+
+00:00:48.891 --> 00:00:59.455
+And here is a example of what you can do with&nbsp;
+the application. You can ask questions like can I mount a Cloud Storage bucket on Cloud Run
+
+00:00:59.455 --> 00:01:10.153
+and&nbsp;then the app will find release notes that&nbsp;are relevant to the query, prompt Gemini with&nbsp;
+it, and it's going to give give you an answer back.
+
+00:01:13.153 --> 00:01:17.280
+We're going to break down the&nbsp;
+application into two building steps&nbsp;&nbsp;
+
+00:01:17.840 --> 00:01:24.240
+The first step is to use Cloud Run jobs to import&nbsp;
+a public release notes stored in BigQuery to a&nbsp;&nbsp;
+
+00:01:24.240 --> 00:01:31.216
+vector database like Cloud SQL. This is also called&nbsp;data ingestion. Why using vector database?
+
+00:01:31.216 --> 00:01:39.120
+Because it lets me do a similarity search. That means I can&nbsp;take the user query to find all the release notes&nbsp;&nbsp;
+
+00:01:39.120 --> 00:01:45.600
+that are similar to the query. Vector&nbsp;
+databases can handle massive amounts of data&nbsp;&nbsp;
+
+00:01:45.600 --> 00:01:54.944
+sets and optimized for high performance searches&nbsp;as well. So let's go to the Google Cloud console&nbsp;and inspect our code.&nbsp;
+
+00:01:54.944 --> 00:02:02.160
+The indexer.py Python file&nbsp;here basically retrieves the Cloud Run release&nbsp;&nbsp;
+
+00:02:02.160 --> 00:02:09.200
+notes from BigQuery, generates embeddings for&nbsp;
+them using a Vertex AI model, and stores them&nbsp;&nbsp;
+
+00:02:09.200 --> 00:02:16.720
+in a pgvector database hosted on Cloud SQL. This basically sets up a vector database that&nbsp;&nbsp;
+
+00:02:16.720 --> 00:02:24.640
+can be used for semantic search. First we're&nbsp;
+going to import some of the libraries, and then&nbsp;&nbsp;
+
+00:02:24.640 --> 00:02:30.080
+we will retrieve all the Cloud Run release&nbsp;
+nodes from BigQuery as you can see here,&nbsp;&nbsp;
+
+00:02:30.080 --> 00:02:36.160
+and we're going to print number of release&nbsp;
+notes retrieved. Next, we'll set up the pgvector&nbsp;&nbsp;
+
+00:02:36.160 --> 00:02:47.520
+instance here. And here we specify textembeddinggecko as our embeddings API&nbsp;&nbsp;
+
+00:02:47.520 --> 00:02:54.480
+from Vertex AI. And then last but not least&nbsp;is where we're going to save all the release&nbsp;&nbsp;
+
+00:02:54.480 --> 00:03:02.080
+notes into the Cloud SQL database. And this is the&nbsp;line where is the core operation.
+
+00:03:02.080 --> 00:03:08.240
+It adds the release nodes to the pgvector database, and handles generating embeddings, and storing&nbsp;&nbsp;
+
+00:03:08.240 --> 00:03:17.228
+the text and metadata in the database. And we're&nbsp;going to print out how many release notes we have saved.
+
+00:03:19.228 --> 00:03:25.280
+Now let's go to the terminal and&nbsp;
+we're going to build the container image&nbsp;&nbsp;
+
+00:03:25.280 --> 00:03:30.880
+and then deploy it to Cloud Run&nbsp;
+using a single gcloud command.
+
+00:03:35.040 --> 00:03:40.960
+The gcloud command here takes the code&nbsp;
+indexer.py Python file, packages it&nbsp;&nbsp;
+
+00:03:40.960 --> 00:03:47.760
+up and deploys it to the Cloud Run infrastructure. Google Cloud prepares the environment for&nbsp;&nbsp;
+
+00:03:47.760 --> 00:03:53.280
+the job setting up the database connection&nbsp;
+and environment variables, and then it will&nbsp;&nbsp;
+
+00:03:53.280 --> 00:04:00.640
+execute the job and performs the indexing&nbsp;
+tasks as what we've seen early on.
+
+00:04:00.640 --> 00:04:06.080
+This is going to take a minute&nbsp;
+to build so let's go to the
+
+00:04:06.080 --> 00:04:13.840
+Google Cloud console. I had the job&nbsp;
+executed earlier and then has retrieved the&nbsp;&nbsp;
+
+00:04:13.840 --> 00:04:21.915
+release notes and saved them in the vector&nbsp;
+database. So let's take a look at the logs,
+
+00:04:22.915 --> 00:04:29.120
+and as you can see the job was&nbsp;
+executed early on with the number of&nbsp;&nbsp;
+
+00:04:29.120 --> 00:04:34.640
+release notes retrieved, and then&nbsp;
+also those release nodes get&nbsp;&nbsp;
+
+00:04:34.640 --> 00:04:42.311
+saved into the vector database. There's a total of 235 Cloud Run release notes.
+
+00:04:44.311 --> 00:04:52.240
+Cloud Run has a great feature velocity&nbsp;
+and the release notes gets updated quite often,
+
+00:04:52.240 --> 00:04:58.800
+so in order to keep your vector database&nbsp;
+up to date, you may want to add a trigger to your&nbsp;&nbsp;
+
+00:04:58.800 --> 00:05:07.600
+Cloud Run job so that the vector database gets up to date.
+
+00:05:07.600 --> 00:05:14.160
+This is where you can set up a scheduler trigger, and&nbsp;you can set up for example a weekly&nbsp;&nbsp;
+
+00:05:14.160 --> 00:05:22.320
+trigger so that the indexer job can be&nbsp;
+run, and it will retrieve the latest and greatest&nbsp;&nbsp;
+
+00:05:22.320 --> 00:05:29.902
+release notes from BigQuery&nbsp;
+and then keep the vector database up to date.
+
+00:05:33.901 --> 00:05:37.440
+All right, so let's take a look at&nbsp;
+the second step, where we're going to&nbsp;&nbsp;
+
+00:05:37.440 --> 00:05:44.160
+build the main logic of the application. So in this&nbsp;
+main app we're going to create&nbsp;&nbsp;
+
+00:05:44.160 --> 00:05:51.840
+this question answering system. A user asks us&nbsp;
+a question about Cloud Run, and&nbsp;&nbsp;
+
+00:05:51.840 --> 00:05:58.880
+the system retrieves the relevant release notes&nbsp;
+from a vector database, and then the Gemini model&nbsp;&nbsp;
+
+00:05:58.880 --> 00:06:06.640
+uses those nodes to generate an answer.&nbsp;
+I have also used the LangChain CLI beforehand to&nbsp;&nbsp;
+
+00:06:06.640 --> 00:06:13.520
+create a base file folder called runrag&nbsp;
+for the LangServe application. It comes with
+
+00:06:13.520 --> 00:06:21.225
+a built-in playground that makes it easy to send&nbsp;
+prompts, and inspect the result including all the intermediate steps.
+
+00:06:21.225 --> 00:06:32.290
+We're going to take a look&nbsp;at that later on when we run the app. The LangChain&nbsp;CLI will automatically generate the necessary code files and configurations
+
+00:06:32.290 --> 00:06:40.320
+for a basic REST API. As you can see here, the&nbsp;
+starting point can be customized and extended to&nbsp;&nbsp;
+
+00:06:40.320 --> 00:06:47.120
+build a fully functional API that leverages the&nbsp;
+language models for various tasks. So this is the&nbsp;&nbsp;
+
+00:06:47.120 --> 00:06:54.880
+server.py that has the main logic of the code.
+Basically, here first we're going to
+
+00:06:54.880 --> 00:07:02.480
+import some of the libraries, and the code&nbsp;
+is going to set up a fast API server that uses the&nbsp;&nbsp;
+
+00:07:02.480 --> 00:07:07.116
+large language model to answer questions about&nbsp;Cloud Run.
+
+00:07:09.116 --> 00:07:17.920
+First, you're going to see&nbsp;we're going to initialize the vector store here&nbsp;and then pass in the database, Cloud SQL database&nbsp;&nbsp;
+
+00:07:17.920 --> 00:07:24.800
+user name and password, and the database instance name as the&nbsp;&nbsp;
+
+00:07:24.800 --> 00:07:34.000
+environment variable. So this is the kind of&nbsp;
+vector database initialization. Okay we also&nbsp;&nbsp;
+
+00:07:34.000 --> 00:07:42.320
+specify in the same Vertex AI embeddings model&nbsp;here. And then the second step of the function is&nbsp;&nbsp;
+
+00:07:42.320 --> 00:07:49.840
+the code is really to build the retriever.
+So this is where we're going to use the&nbsp;&nbsp;
+
+00:07:49.840 --> 00:07:55.440
+pgvector object to query the vector store and&nbsp;
+retrieve the relevant release notes based on the&nbsp;&nbsp;
+
+00:07:55.440 --> 00:08:03.840
+user's question. Okay, and then the third step is to&nbsp;create a prompt template. This is where we&nbsp;&nbsp;
+
+00:08:03.840 --> 00:08:10.480
+are prompting Gemini, and saying that&nbsp;
+hey you are a Cloud Run expert answering the&nbsp;&nbsp;
+
+00:08:10.480 --> 00:08:15.520
+questions.You're going to use this retrieve&nbsp;
+the release notes to answer those questions&nbsp;&nbsp;
+
+00:08:15.520 --> 00:08:24.320
+And we want the answer to be concise. Also&nbsp;
+just say no if you're unsure of the answer.&nbsp;
+
+00:08:24.320 --> 00:08:32.800
+Next step we're going to specify Gemini as&nbsp;
+our model. 1.0 pro is our model for this&nbsp;&nbsp;
+
+00:08:32.800 --> 00:08:41.200
+chatbot system And the maximum&nbsp;
+output token is set to be 100.&nbsp;
+
+00:08:41.200 --> 00:08:51.040
+Then step five we're going to chain everything together here, and the chain basically orchestrates the flow&nbsp;&nbsp;
+
+00:08:51.040 --> 00:08:58.080
+of data The user's query is passed through and&nbsp;
+the relevant release notes are retrieved, and the&nbsp;&nbsp;
+
+00:08:58.080 --> 00:09:04.480
+prompt is formatted and then the large language&nbsp;model generates a response, and the response is&nbsp;&nbsp;
+
+00:09:04.480 --> 00:09:12.320
+passed as a string. Then the last&nbsp;
+step is really about the fast API integration&nbsp;&nbsp;
+
+00:09:12.320 --> 00:09:20.320
+So this is basically the main logic of our application And then now let's go to the&nbsp;&nbsp;
+
+00:09:20.320 --> 00:09:28.222
+terminal, we're going to compile and build a container image and run the Cloud Run service.
+
+00:09:31.354 --> 00:09:43.760
+All right, so let's go ahead use the gcloud command build a container image and deploy&nbsp;&nbsp;
+
+00:09:43.760 --> 00:09:49.920
+the web application to Cloud Run. So what this&nbsp;
+command does is that it's going to upload the&nbsp;&nbsp;
+
+00:09:49.920 --> 00:09:54.720
+source code to Cloud Build and run the docker&nbsp;
+build push the resulting container image to&nbsp;&nbsp;
+
+00:09:54.720 --> 00:10:02.400
+Artifact Registry, and then create a Cloud Run&nbsp;
+service using the container image.&nbsp;
+
+00:10:02.400 --> 00:10:09.200
+So let's actually instead of waiting for this to get&nbsp;done, let's go ahead take a look at the&nbsp;&nbsp;
+
+00:10:09.200 --> 00:10:17.812
+image that the service that I have already&nbsp;
+deployed early on, and then let's go explore the playground.
+
+00:10:19.811 --> 00:10:26.480
+So this is the LangServe playground&nbsp;
+where we can actually interact with this&nbsp;&nbsp;
+
+00:10:26.480 --> 00:10:32.640
+application, with this input box and then &nbsp;
+let's say let's ask a question: Does Cloud
+
+00:10:32.640 --> 00:10:47.520
+Run support direct VPC egress and when?&nbsp;&nbsp;
+
+00:10:47.520 --> 00:10:52.720
+So we get the right answer and then&nbsp;
+the application retrieves the release&nbsp;&nbsp;
+
+00:10:52.720 --> 00:10:58.240
+notes from the vector database and gives us&nbsp;
+the right answer and you can also explore the&nbsp;&nbsp;
+
+00:10:58.240 --> 00:11:08.320
+intermediate steps here for this application. So&nbsp;
+that concludes my demo, thanks for watching.
+

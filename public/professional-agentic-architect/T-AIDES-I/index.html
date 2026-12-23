@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- DEVELOPERS: The EVOLVE Team (evolveauthoring.com) - Akram Ali, Sal Ali, Wesley Atkinson, Nairi Booloozian, Matt Cleghorn, Daryl Hedley, Malcolm Jukes, Brandon Karunakaran -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="format-detection" content="telephone=no"/>
+        <title></title>
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+
+            *:active {
+                outline: none;
+            }
+
+            html, body {
+                height: 100%;
+            }
+
+            html, body, div, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, pre, form, p, blockquote, th, td {
+                margin: 0;
+                padding: 0;
+            }
+
+            h1, h2, h3, h4, h5, h6 {
+                font-weight: normal;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+        </style>
+        <link href="player/css/player.css" type="text/css" rel="stylesheet"/>
+    </head>
+
+    <body>
+        <div id="ev-root">
+        </div>
+        <script src="libraries/modernizr.js" type="text/javascript"></script>
+        <script src="player/js/courseData.js" type="text/javascript"></script>
+        <script src="player/js/player.min.js" type="text/javascript"></script>
+
+<!-- ========================================================================= -->
+<!-- EVOLVE SIMULATION ENHANCEMENT (Keyboard Navigation & Command Validation by Saif Altalib LXD (altalib@google.com)  -->
+<!-- ========================================================================= -->
+<!-- Instructions: Paste this entire block directly before </body> in your    -->
+<!-- Evolve lesson's index.html file.                                          -->
+<!--                                                                           -->
+<!-- Key Features:                                                             -->
+<!-- 1. Strict Command Validation: Advances on Enter only after typing or     -->
+<!--    pasting the matching terminal command.                                 -->
+<!-- 2. Validation Error Modal: Centered left-aligned note (#FFDEEC) that      -->
+<!--    persists until dismissed by clicking anywhere or typing.               -->
+<!-- 3. Auto-Focus & Caret Positioning: Terminal input automatically focuses  -->
+<!--    with the blinking cursor positioned inside upon screen entry.          -->
+<!-- ========================================================================= -->
+<style>
+  /* Centered command validation error modal */
+  .ev-cmd-msg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #FFDEEC;
+    color: #212226;
+    padding: 18px 42px 18px 24px;
+    border-radius: 12px;
+    border: 1px solid rgba(33, 34, 38, 0.15);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+    z-index: 9999999;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    width: max-content;
+    max-width: 92%;
+    line-height: 1.4;
+    animation: evPopIn 0.2s ease-in-out;
+    pointer-events: auto;
+    box-sizing: border-box;
+  }
+  .ev-cmd-msg-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: #5f6368;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 0;
+    transition: background 0.15s ease, color 0.15s ease;
+    user-select: none;
+    -webkit-user-select: none;
+    pointer-events: auto;
+  }
+  .ev-cmd-msg-close:hover {
+    background: rgba(33, 34, 38, 0.12);
+    color: #212226;
+  }
+  .ev-cmd-msg-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #212226;
+  }
+  .ev-cmd-msg-body {
+    font-size: 15px;
+    font-weight: 400;
+    color: #212226;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  /* Instruction text highlighting, mouse pointer-events & selection styling */
+  .ev-simulation .ev-simulation-instruction,
+  .ev-simulation .ev-simulation-instruction *,
+  .ev-simulation .ev-simulation-instruction-inner,
+  .ev-simulation .ev-simulation-instruction-inner *,
+  .ev-simulation .ev-simulation-instruction-content,
+  .ev-simulation .ev-simulation-instruction-content *,
+  .ev-simulation .ev-simulation-instruction-text,
+  .ev-simulation .ev-simulation-instruction-text * {
+    pointer-events: auto !important;
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    cursor: text !important;
+  }
+  .ev-simulation .ev-simulation-instruction ::selection,
+  .ev-simulation .ev-simulation-instruction *::selection,
+  .ev-simulation .ev-simulation-instruction ::-moz-selection,
+  .ev-simulation .ev-simulation-instruction *::-moz-selection {
+    background: #303134 !important;
+    color: #ffffff !important;
+  }
+
+  /* Hand cursor on all arrow buttons and interactive icons */
+  .ev-simulation .ev-simulation-instruction-next-button,
+  .ev-simulation .ev-simulation-instruction-next-button *,
+  .ev-simulation .ev-simulation-next-button,
+  .ev-simulation .ev-simulation-next-button *,
+  .ev-simulation .ev-simulation-instruction button,
+  .ev-simulation .ev-simulation-instruction button *,
+  .ev-simulation .ev-simulation-instruction [role="button"],
+  .ev-simulation .ev-simulation-instruction .ev-icon {
+    cursor: pointer !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+  }
+
+  /* Screen reader only utility class */
+  .ev-sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+  }
+
+  /* Accessible keyboard focus ring for all instruction arrows and buttons */
+  .ev-simulation .ev-simulation-instruction-next-button:focus,
+  .ev-simulation .ev-simulation-instruction-next-button:focus-visible,
+  .ev-simulation .ev-simulation-next-button:focus,
+  .ev-simulation .ev-simulation-next-button:focus-visible,
+  .ev-simulation .ev-button:focus,
+  .ev-simulation .ev-button:focus-visible,
+  .ev-simulation .ev-simulation-instruction button:focus,
+  .ev-simulation .ev-simulation-instruction button:focus-visible,
+  .ev-simulation .ev-simulation-instruction [role="button"]:focus,
+  .ev-simulation .ev-simulation-instruction [role="button"]:focus-visible,
+  .ev-cmd-msg-close:focus,
+  .ev-cmd-msg-close:focus-visible {
+    outline: 3px solid #ffffff !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 5px rgba(66, 133, 244, 0.95) !important;
+    background-color: #1266f1 !important;
+  }
+  @keyframes evPopIn {
+    from { opacity: 0; transform: translate(-50%, -46%) scale(0.96); }
+    to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  }
+
+  /* Copy toast notification */
+  .ev-copy-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #202124;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 10000000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .ev-copy-toast.ev-show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-6px);
+  }
+</style>
+
+<script>
+  (function() {
+    if (window.__evNavInit) return;
+    window.__evNavInit = true;
+
+    // ARIA live region management for screen reader announcements
+    function getLiveRegion(type = 'polite') {
+      const id = 'ev-a11y-' + type;
+      let el = document.getElementById(id);
+      if (!el) {
+        el = document.createElement('div');
+        el.id = id;
+        el.className = 'ev-sr-only';
+        el.setAttribute('aria-live', type);
+        el.setAttribute('aria-atomic', 'true');
+        document.body.appendChild(el);
+      }
+      return el;
+    }
+
+    let lastAnnouncement = '';
+    let announceTimeout = null;
+    function announce(text, priority = 'polite') {
+      if (!text) return;
+      const clean = text.trim().replace(/\s+/g, ' ');
+      clearTimeout(announceTimeout);
+      const el = getLiveRegion(priority);
+      el.textContent = '';
+      announceTimeout = setTimeout(() => {
+        el.textContent = clean;
+        lastAnnouncement = clean;
+      }, 60);
+    }
+
+    // Toast notification and audio announcement for copied text
+    function showCopyToast(msg) {
+      const text = msg || 'Copied to clipboard!';
+      let toast = document.getElementById('ev-copy-toast');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'ev-copy-toast';
+        toast.className = 'ev-copy-toast';
+        toast.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(toast);
+      }
+      toast.textContent = text;
+      toast.classList.add('ev-show');
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => toast.classList.remove('ev-show'), 1600);
+      announce('Text copied to clipboard.', 'polite');
+    }
+
+    // Helper to copy text to clipboard
+    function copyText(text) {
+      if (!text) return;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => showCopyToast()).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showCopyToast();
+      } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    // Stop parent Evolve gestures/handlers from swallowing selection inside instruction box
+    ['selectstart', 'mousedown', 'mouseup'].forEach(evt => {
+      document.addEventListener(evt, e => {
+        if (e.target?.closest?.('.ev-simulation-instruction')) {
+          e.stopPropagation();
+        }
+      }, true);
+    });
+
+    // Track mouse down and hover state so text selection/copying in the blue box is never interrupted
+    let isMouseDown = false;
+    let isInstructionHovered = false;
+    document.addEventListener('mousedown', () => { isMouseDown = true; }, true);
+    document.addEventListener('mouseup', () => { isMouseDown = false; }, true);
+    document.addEventListener('mouseover', e => {
+      if (e.target?.closest?.('.ev-simulation-instruction')) {
+        isInstructionHovered = true;
+      }
+    }, true);
+    document.addEventListener('mouseout', e => {
+      if (!document.querySelector('.ev-simulation-instruction:hover')) {
+        isInstructionHovered = false;
+      }
+    }, true);
+
+    // Allow right-click context menu inside instruction box for easy copying
+    document.addEventListener('contextmenu', e => {
+      if (e.target?.closest?.('.ev-simulation-instruction')) {
+        e.stopPropagation();
+      }
+    }, true);
+
+    // Native copy event handler
+    document.addEventListener('copy', () => {
+      const sel = window.getSelection()?.toString();
+      if (sel && sel.trim().length > 0) {
+        showCopyToast();
+      }
+    }, true);
+
+    // Validation modal management with ARIA alert role
+    function showMessage(htmlContent) {
+      let el = document.getElementById('ev-cmd-msg');
+      const targetParent = document.querySelector('.ev-simulation-container') || document.querySelector('.ev-simulation') || document.body;
+      if (!el) {
+        el = document.createElement('div');
+        el.id = 'ev-cmd-msg';
+        el.className = 'ev-cmd-msg';
+        el.setAttribute('role', 'alert');
+        el.setAttribute('aria-live', 'assertive');
+        targetParent.appendChild(el);
+      } else if (el.parentNode !== targetParent) {
+        targetParent.appendChild(el);
+      }
+      if (targetParent !== document.body) {
+        targetParent.style.position = 'relative';
+      }
+      el.innerHTML = '<button class="ev-cmd-msg-close" aria-label="Close error message" tabindex="0">&times;</button>' + htmlContent;
+      const closeBtn = el.querySelector('.ev-cmd-msg-close');
+      if (closeBtn) {
+        closeBtn.onclick = e => {
+          e.stopPropagation();
+          hideMessage();
+          announce('Error message closed. Input focused.', 'polite');
+          focusInput();
+        };
+      }
+      el.style.display = 'flex';
+      announce('Incorrect entry. Please review the instructions and try again.', 'assertive');
+    }
+
+    function hideMessage() {
+      const el = document.getElementById('ev-cmd-msg');
+      if (el && el.style.display !== 'none') el.style.display = 'none';
+    }
+
+    // Dismiss message when user clicks anywhere outside instructions
+    document.addEventListener('pointerdown', e => {
+      if (!e.target?.closest?.('.ev-simulation-instruction')) {
+        hideMessage();
+      }
+    }, true);
+
+    // React Fiber traversal helper
+    const getFiber = n => n && Object.entries(n).find(([k]) => k.startsWith('__react'))?.[1];
+
+    function getCurrentScreenId() {
+      const sim = document.querySelector('.ev-simulation');
+      let curr = getFiber(sim);
+      while (curr) {
+        if (curr.memoizedProps?.component?.currentScreenId) {
+          return curr.memoizedProps.component.currentScreenId;
+        }
+        curr = curr.return;
+      }
+      return null;
+    }
+
+    // Synchronize input value directly to React Fiber to prevent state resets
+    function syncInputValue(input) {
+      if (!input) return;
+      const val = input.value;
+      input._evSavedValue = val;
+      input._evScreenId = getCurrentScreenId();
+
+      let curr = getFiber(input);
+      while (curr) {
+        if (curr.memoizedProps?.item) {
+          curr.memoizedProps.item.value = val;
+          curr.memoizedProps.item._hasInteracted = true;
+        }
+        if (curr.memoizedState && typeof curr.memoizedState === 'object') {
+          if ('value' in curr.memoizedState) curr.memoizedState.value = val;
+        }
+        curr = curr.return;
+      }
+    }
+
+    // Prevent React from re-rendering and clearing input on mouse hover / enter / leave
+    ['mouseenter', 'mouseleave', 'mouseover', 'mouseout', 'pointerenter', 'pointerleave', 'pointerover', 'pointerout'].forEach(evt => {
+      document.addEventListener(evt, e => {
+        if (e.target?.tagName === 'INPUT' && e.target.closest('.ev-simulation')) {
+          e.stopPropagation();
+          e.stopImmediatePropagation();
+        }
+      }, true);
+    });
+
+    // Buffer keystrokes during typing to prevent premature auto-advance before Enter
+    let isSubmitting = false;
+    ['input', 'change', 'keyup', 'paste'].forEach(evt => {
+      document.addEventListener(evt, e => {
+        if (e.target?.tagName === 'INPUT' && e.target.closest('.ev-simulation')) {
+          if (evt === 'input' || evt === 'change') {
+            if (!isSubmitting) {
+              e.stopPropagation();
+              hideMessage();
+            }
+          }
+          syncInputValue(e.target);
+        }
+      }, true);
+    });
+
+    // Guard against any external reset of the inputted text on the active screen
+    const preserveValue = () => {
+      const input = document.querySelector('.ev-simulation input:not([disabled])');
+      if (input && input.offsetParent && input._evSavedValue !== undefined && !isSubmitting) {
+        if (input._evScreenId === getCurrentScreenId() && input.value !== input._evSavedValue) {
+          input.value = input._evSavedValue;
+        }
+      }
+    };
+    document.addEventListener('mousemove', preserveValue, true);
+
+    // Track keyboard tabbing and navigation state
+    let isUserTabbing = false;
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Tab') isUserTabbing = true;
+    }, true);
+    document.addEventListener('mousedown', () => {
+      isUserTabbing = false;
+    }, true);
+
+    // Auto-focus input on input screens, or instruction arrow on non-input screens
+    function focusInput() {
+      if (isMouseDown || isInstructionHovered) return;
+      const act = document.activeElement;
+      // Never steal focus if user currently has keyboard focus on an interactive button or close icon
+      if (act && (act.tagName === 'BUTTON' || act.closest('button') || act.closest('.ev-simulation-instruction-next-button') || act.closest('.ev-cmd-msg-close') || act.getAttribute('role') === 'button')) {
+        return;
+      }
+      if (isUserTabbing) return;
+      const sel = window.getSelection();
+      if (sel && sel.toString().trim().length > 0) return;
+      if (document.querySelector('.ev-simulation-instruction:hover')) return;
+      if (act?.closest?.('.ev-simulation-instruction-text')) return;
+
+      const input = document.querySelector('.ev-simulation input:not([disabled]), .ev-simulation textarea:not([disabled])');
+      if (input && input.offsetParent) {
+        input.focus({ preventScroll: true });
+        try {
+          const len = input.value ? input.value.length : 0;
+          input.setSelectionRange(len, len);
+        } catch (e) {}
+      } else {
+        // Non-input screen (e.g. Start simulation, explanation slide) -> focus the arrow button directly
+        const nextBtn = document.querySelector('.ev-simulation-instruction-next-button, .ev-simulation .ev-button, .ev-simulation-next-button');
+        if (nextBtn && nextBtn.offsetParent && act !== nextBtn) {
+          nextBtn.focus({ preventScroll: true });
+        }
+      }
+    }
+    const triggerFocus = () => [0, 40, 100, 200, 350, 500, 750, 1000].forEach(d => setTimeout(focusInput, d));
+
+    // Extract expected command from active screen triggers
+    function getExpectedCommand() {
+      const sim = document.querySelector('.ev-simulation');
+      if (!sim) return '';
+      let curr = getFiber(sim);
+      while (curr) {
+        const mp = curr.memoizedProps, screens = mp?.component?.screens;
+        if (screens) {
+          const currentScreen = screens.find(s => s._id === mp.component.currentScreenId);
+          if (currentScreen) {
+            for (const t of (currentScreen.triggers || [])) {
+              for (const c of (t.conditions || [])) {
+                if (c.value && typeof c.value === 'string' && c.value.trim()) {
+                  return c.value.trim();
+                }
+              }
+            }
+          }
+        }
+        curr = curr.return;
+      }
+      const input = sim?.querySelector('input:not([disabled])');
+      if (input) {
+        let ip = getFiber(input);
+        while (ip) {
+          const p = ip.memoizedProps;
+          const val = p?.item?.conditions?.[0]?.value || p?.item?.defaultValue || p?.expectedValue || p?.condition?.value;
+          if (val && typeof val === 'string' && val.trim()) return val.trim();
+          ip = ip.return;
+        }
+      }
+      return '';
+    }
+
+    // Sequential screen navigation by exact array index to prevent skipping identical-titled screens
+    function advanceToNextScreen() {
+      const sim = document.querySelector('.ev-simulation');
+      let curr = getFiber(sim);
+      while (curr) {
+        const mp = curr.memoizedProps, screens = mp?.component?.screens;
+        if (screens && mp?.component?.currentScreenId) {
+          const currentIdx = screens.findIndex(s => s._id === mp.component.currentScreenId);
+          if (currentIdx !== -1 && currentIdx + 1 < screens.length) {
+            const nextScreen = screens[currentIdx + 1];
+            announce('Entry accepted. Moving to next step.', 'polite');
+            mp.onNavigateToScreen?.({
+              componentId: mp.component._id,
+              nextScreenId: nextScreen._id
+            });
+            triggerFocus();
+            return true;
+          }
+        }
+        curr = curr.return;
+      }
+      return false;
+    }
+
+    // Validate command input and advance exactly 1 screen without skipping
+    function handleEnter() {
+      const sim = document.querySelector('.ev-simulation');
+      const input = sim?.querySelector('input:not([disabled])');
+      if (input && input.offsetParent) {
+        const expected = getExpectedCommand();
+        const userVal = input.value.trim();
+        const norm = s => s.replace(/\s+/g, ' ').toLowerCase();
+
+        if (userVal && expected && norm(userVal) === norm(expected)) {
+          hideMessage();
+          isSubmitting = true;
+          advanceToNextScreen();
+          isSubmitting = false;
+          return true;
+        } else {
+          showMessage('<div class="ev-cmd-msg-title">Incorrect entry.</div><div class="ev-cmd-msg-body">Please review the instructions and try again.</div>');
+          focusInput();
+          return true;
+        }
+      }
+      return false;
+    }
+
+    // Global keyboard listener
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Tab') isUserTabbing = true;
+      if (e.key !== 'Enter') hideMessage();
+      const act = document.activeElement;
+
+      // If active element is a button (e.g. instruction arrow button, start button, close button, etc.)
+      if (act && (act.tagName === 'BUTTON' || act.closest('button') || act.closest('.ev-simulation-instruction-next-button') || act.getAttribute('role') === 'button')) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          const btn = act.closest('button') || act;
+          if (btn && btn.click) {
+            btn.click();
+            e.preventDefault();
+          }
+          return;
+        }
+        return;
+      }
+
+      if (act && (act.tagName === 'TEXTAREA' || act.isContentEditable) && !act.closest('.ev-simulation')) return;
+      if (e.key === 'Enter') {
+        if (handleEnter()) e.preventDefault();
+      }
+    });
+
+    // Announce the full screen content and expected interaction to screen readers
+    function announceCurrentScreen() {
+      const sim = document.querySelector('.ev-simulation');
+      let totalScreens = 0;
+      let currentIdx = 0;
+      let screenTitle = '';
+
+      if (sim) {
+        let curr = getFiber(sim);
+        while (curr) {
+          const mp = curr.memoizedProps, screens = mp?.component?.screens;
+          if (screens && mp?.component?.currentScreenId) {
+            totalScreens = screens.length;
+            currentIdx = screens.findIndex(s => s._id === mp.component.currentScreenId);
+            if (currentIdx !== -1) {
+              screenTitle = screens[currentIdx].title || screens[currentIdx].name || '';
+            }
+            break;
+          }
+          curr = curr.return;
+        }
+      }
+
+      const titleEl = document.querySelector('.ev-simulation-instruction-title');
+      const textEl = document.querySelector('.ev-simulation-instruction-text');
+      const input = document.querySelector('.ev-simulation input:not([disabled])');
+      const nextBtn = document.querySelector('.ev-simulation-instruction-next-button, .ev-simulation .ev-button, .ev-simulation-next-button');
+
+      const titleText = (titleEl?.textContent?.trim() || screenTitle || '').replace(/\s+/g, ' ');
+      const bodyText = (textEl?.textContent?.trim() || '').replace(/\s+/g, ' ');
+
+      let parts = [];
+      if (totalScreens > 0 && currentIdx >= 0) {
+        parts.push(`Step ${currentIdx + 1} of ${totalScreens}`);
+      }
+      if (titleText && (!parts[0] || !parts[0].includes(titleText))) {
+        parts.push(titleText);
+      }
+      if (bodyText) {
+        parts.push(`Instructions: ${bodyText}`);
+      }
+      if (input) {
+        parts.push('Input field is focused. Type your entry and press Enter.');
+      } else if (nextBtn) {
+        parts.push('Press the Next button (or press Tab to focus and Enter) to proceed.');
+      }
+
+      const announcement = parts.join('. ');
+      announce(announcement, 'polite');
+    }
+
+    // Dynamic ARIA attributes & semantic accessibility tree enhancement
+    function ensureAccessibility() {
+      const sim = document.querySelector('.ev-simulation');
+      if (sim && sim.getAttribute('role') !== 'region') {
+        sim.setAttribute('role', 'region');
+        sim.setAttribute('aria-label', 'Interactive Simulation');
+      }
+
+      const inst = document.querySelector('.ev-simulation-instruction');
+      if (inst && inst.getAttribute('role') !== 'region') {
+        inst.setAttribute('role', 'region');
+        inst.setAttribute('aria-label', 'Simulation instructions');
+      }
+
+      const titleEl = document.querySelector('.ev-simulation-instruction-title');
+      if (titleEl && !titleEl.id) {
+        titleEl.id = 'ev-instruction-title';
+        titleEl.setAttribute('role', 'heading');
+        titleEl.setAttribute('aria-level', '2');
+      }
+
+      const textEl = document.querySelector('.ev-simulation-instruction-text');
+      if (textEl && !textEl.id) {
+        textEl.id = 'ev-instruction-text';
+      }
+
+      // Enhance input accessibility
+      const input = document.querySelector('.ev-simulation input:not([disabled])');
+      if (input) {
+        if (!input.getAttribute('aria-label')) input.setAttribute('aria-label', 'Simulation input field');
+        if (textEl && !input.getAttribute('aria-describedby')) input.setAttribute('aria-describedby', 'ev-instruction-text');
+        if (!input.getAttribute('role')) input.setAttribute('role', 'textbox');
+        input.setAttribute('aria-multiline', 'false');
+        input.setAttribute('autocomplete', 'off');
+        input.setAttribute('autocorrect', 'off');
+        input.setAttribute('autocapitalize', 'off');
+        input.setAttribute('spellcheck', 'false');
+      }
+
+      // Enhance button accessibility
+      document.querySelectorAll('.ev-simulation-instruction-next-button, .ev-simulation-next-button, .ev-simulation .ev-button').forEach((btn, i) => {
+        if (btn.getAttribute('tabindex') !== '0') btn.setAttribute('tabindex', '0');
+        if (!btn.getAttribute('role')) btn.setAttribute('role', 'button');
+        if (!btn.getAttribute('aria-label')) {
+          const isStart = btn.closest('.ev-simulation-screen-start') || document.querySelector('.ev-simulation-screen-start');
+          btn.setAttribute('aria-label', isStart ? 'Start simulation' : 'Advance to next step');
+        }
+      });
+    }
+
+    // Lifecycle observer for screen transitions, accessibility attributes, and element mounting
+    const init = () => {
+      let lastScreen = null;
+      let lastInput = null;
+
+      const checkScreen = () => {
+        const currId = getCurrentScreenId();
+        if (currId && currId !== lastScreen) {
+          lastScreen = currId;
+          isUserTabbing = false;
+          ensureAccessibility();
+          triggerFocus();
+          setTimeout(announceCurrentScreen, 250);
+        }
+        const input = document.querySelector('.ev-simulation input:not([disabled])');
+        if (input && input !== lastInput && input.offsetParent) {
+          lastInput = input;
+          triggerFocus();
+        }
+        ensureAccessibility();
+      };
+
+      new MutationObserver(checkScreen).observe(document.body, { childList: true, subtree: true });
+      checkScreen();
+      ensureAccessibility();
+      triggerFocus();
+      setTimeout(announceCurrentScreen, 500);
+    };
+
+    document.readyState === 'loading' ? window.addEventListener('DOMContentLoaded', init) : init();
+  })();
+</script>
+
+
+
+
+    </body>
+</html>

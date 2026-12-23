@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="graphics" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1900">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #202124;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="0" y="0" width="1440" height="1900" rx="100" ry="100"/>
+</svg>

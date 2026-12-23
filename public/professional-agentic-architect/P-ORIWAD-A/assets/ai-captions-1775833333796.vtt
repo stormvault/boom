@@ -1,0 +1,69 @@
+WEBVTT
+
+0
+00:00:00.610 --> 00:00:04.110
+This video addresses the unsustainable compliance risk facing
+
+1
+00:00:04.110 --> 00:00:07.159
+symbol retail as its data footprint grows.
+
+2
+00:00:07.539 --> 00:00:10.050
+Manually auditing thousands of tables for sensitive
+
+3
+00:00:10.050 --> 00:00:12.390
+data is a massive security liability.
+
+4
+00:00:13.050 --> 00:00:16.600
+This lesson introduces the data governance agent and the concept of
+
+5
+00:00:16.600 --> 00:00:20.549
+policy as code to automate security and quality at enterprise scale.
+
+6
+00:00:20.969 --> 00:00:24.709
+You will move beyond manual audits to an automated governance model.
+
+7
+00:00:25.309 --> 00:00:25.610
+First,
+
+8
+00:00:25.909 --> 00:00:28.170
+you will deploy the agent to scan BigQuery,
+
+9
+00:00:28.389 --> 00:00:32.990
+where it uses data pattern analysis to correctly identify PII encryptically named
+
+10
+00:00:32.990 --> 00:00:37.610
+legacy columns and automatically apply Dataplex policy tags to restrict access.
+
+11
+00:00:38.189 --> 00:00:38.580
+Second,
+
+12
+00:00:38.709 --> 00:00:43.150
+you will learn to generate robust Dataplex data quality rules from simple,
+
+13
+00:00:43.349 --> 00:00:44.779
+natural language prompts,
+
+14
+00:00:44.950 --> 00:00:46.740
+automating data integrity checks,
+
+15
+00:00:46.909 --> 00:00:49.419
+and ensuring your data assets remain secure,
+
+16
+00:00:49.709 --> 00:00:51.470
+trusted and compliant over time.
