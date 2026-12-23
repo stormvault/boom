@@ -1,0 +1,262 @@
+﻿WEBVTT
+
+00:00:00.366 --> 00:00:01.560
+Now, let’s explore the
+
+00:00:01.561 --> 00:00:05.565
+process for building a taxonomy.
+
+00:00:05.565 --> 00:00:06.532
+At a high level,
+
+00:00:06.532 --> 00:00:10.470
+the process of building a taxonomy runs
+as follows.
+
+00:00:10.470 --> 00:00:14.474
+First, identify
+the key drivers for your use case.
+
+00:00:14.474 --> 00:00:18.544
+Second, identify head intents
+that fit into this driver.
+
+00:00:18.544 --> 00:00:22.548
+Third, identify contextual intents.
+
+00:00:22.548 --> 00:00:25.718
+Associate
+these with drivers as appropriate.
+
+00:00:25.718 --> 00:00:28.921
+You will deep dive
+into each of these steps next.
+
+00:00:28.921 --> 00:00:32.024
+However, it’s
+important to highlight two activities
+
+00:00:32.024 --> 00:00:35.228
+that are not strict requirements
+but are worth thinking about doing
+
+00:00:35.228 --> 00:00:39.065
+as you’re building out your taxonomy.
+
+00:00:39.065 --> 00:00:41.801
+One is to identify
+training phrases for your intents.
+
+00:00:41.801 --> 00:00:46.139
+The other is to identify entities
+to include (and
+
+00:00:46.139 --> 00:00:48.007
+what intents they’ll be associated with).
+
+00:00:48.007 --> 00:00:52.979
+These are not additional steps
+in the process, but rather activities
+
+00:00:52.979 --> 00:00:58.584
+that you may choose to complete
+as you build out your taxonomy.
+
+00:00:58.584 --> 00:00:59.452
+When it comes to
+
+00:00:59.452 --> 00:01:03.656
+identifying drivers,
+there are several options to choose from.
+
+00:01:03.656 --> 00:01:05.057
+You might consider asking
+
+00:01:05.057 --> 00:01:09.162
+subject matter experts or key stakeholders
+what drivers they expect.
+
+00:01:09.162 --> 00:01:11.697
+Often, in project planning,
+
+00:01:11.697 --> 00:01:16.035
+you may already have identified
+some of the key drivers to focus on.
+
+00:01:16.035 --> 00:01:20.840
+A second option is to read through
+transcripts and manually try to identify
+
+00:01:20.840 --> 00:01:26.412
+key use cases.
+Finally, you can use
+machine learning to identify drivers.
+
+00:01:26.412 --> 00:01:30.216
+Note that it’s possible to combine
+several of these approaches
+
+00:01:30.216 --> 00:01:34.520
+to maximise the outcome of this step.
+
+00:01:34.520 --> 00:01:36.322
+When it comes to identifying head
+
+00:01:36.322 --> 00:01:39.724
+intents,
+there are a similar set of options:
+
+00:01:39.724 --> 00:01:43.895
+Consider consulting with subject matter
+experts or key stakeholders.
+
+00:01:43.896 --> 00:01:49.635
+Manually identify key use cases.
+And identify drivers using machine
+
+00:01:49.635 --> 00:01:53.639
+learning.
+As with identifying drivers,
+you can combine
+
+00:01:53.639 --> 00:01:55.575
+several of these approaches.
+
+00:01:55.575 --> 00:01:58.478
+It is recommended to identify head intents
+driver-by-driver.
+
+00:01:58.478 --> 00:02:02.048
+For example,
+you might start with billing.
+
+00:02:02.048 --> 00:02:08.253
+Then once you’ve identified the head
+intents here, move on to order status.
+
+00:02:08.253 --> 00:02:08.687
+You should
+
+00:02:08.688 --> 00:02:11.858
+also identify key contextual intents.
+
+00:02:11.858 --> 00:02:14.460
+Here it’s
+less likely you’ll be able to rely
+
+00:02:14.460 --> 00:02:18.231
+on key
+stakeholders or SME’s for knowledge.
+
+00:02:18.231 --> 00:02:19.932
+So it’s likely you’ll have to use
+
+00:02:19.932 --> 00:02:24.136
+some review of transcripts, either
+manual or automated.
+
+00:02:24.136 --> 00:02:28.741
+Here are three common types
+of contextual intents to look out for:
+
+00:02:28.741 --> 00:02:33.212
+First, there are contextual intents
+that are used for moving the conversation
+
+00:02:33.212 --> 00:02:38.717
+along, such as when users
+say “yes”, “no”, or “repeat”.
+
+00:02:38.717 --> 00:02:42.921
+Second, there are side questions that
+come up in the middle of a conversation.
+
+00:02:42.922 --> 00:02:45.691
+For example,
+a user in the process of paying
+
+00:02:45.691 --> 00:02:48.828
+their bill
+asks for a reminder of the bill.
+
+00:02:48.828 --> 00:02:53.633
+Third are utterances, that assume
+previous context of the conversation.
+
+00:02:53.633 --> 00:02:57.436
+So, if a user is asked
+“What is your billing question?”
+
+00:02:57.436 --> 00:02:59.839
+they might respond “How much is it?”.
+
+00:02:59.839 --> 00:03:04.176
+Out of context, “How much is it?”
+could mean many things.
+
+00:03:04.176 --> 00:03:10.883
+However, in context,
+the user is asking how much their bill is.
+
+00:03:10.883 --> 00:03:12.551
+If a taxonomy is missing
+
+00:03:12.551 --> 00:03:16.755
+drivers or intents,
+it is deemed as incomplete.
+
+00:03:16.756 --> 00:03:19.392
+It is worth noting
+that incomplete taxonomies
+
+00:03:19.392 --> 00:03:23.095
+come with a number of risks.
+
+00:03:23.095 --> 00:03:26.632
+The first risk is that of Incorrect
+intent detection:
+
+00:03:26.632 --> 00:03:30.402
+If the taxonomy is incomplete,
+there’s a risk that the agent
+
+00:03:30.402 --> 00:03:34.005
+will misinterpret user queries
+and respond incorrectly.
+
+00:03:34.006 --> 00:03:39.178
+This can lead to frustration
+and confusion for users.
+
+00:03:39.178 --> 00:03:40.111
+The second risk
+
+00:03:40.111 --> 00:03:44.482
+is that of reduced user engagement:
+If the agent cannot understand
+
+00:03:44.483 --> 00:03:49.255
+user queries correctly,
+then users may be less likely to use it.
+
+00:03:49.255 --> 00:03:52.291
+This can lead to a decrease
+in customer satisfaction
+
+00:03:52.291 --> 00:03:55.328
+and loyalty.
+
+00:03:55.328 --> 00:03:58.064
+The final risk is Increased costs:
+
+00:03:58.064 --> 00:04:01.567
+If the agent can’t handle user queries
+correctly, then
+
+00:04:01.567 --> 00:04:05.104
+it may require more human intervention
+to resolve the issues.
+
+00:04:05.104 --> 00:04:07.640
+This can lead to increased
+costs for the company.

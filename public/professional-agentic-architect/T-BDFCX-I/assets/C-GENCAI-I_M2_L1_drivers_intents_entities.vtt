@@ -1,0 +1,373 @@
+﻿WEBVTT
+
+00:00:00.500 --> 00:00:01.201
+Let’s start with
+
+00:00:01.201 --> 00:00:05.272
+three key concepts in stateful
+Conversational Agent flows,
+
+00:00:05.272 --> 00:00:10.878
+namely, drivers, intents and entities.
+
+00:00:10.878 --> 00:00:15.015
+First, Drivers are topic-based
+categories of user goals.
+
+00:00:15.015 --> 00:00:18.152
+For example, in a telco use case, drivers
+
+00:00:18.152 --> 00:00:22.489
+might include things like “billing”,
+“order status”, and “troubleshooting”.
+
+00:00:22.489 --> 00:00:24.425
+Within a driver,
+
+00:00:24.425 --> 00:00:28.194
+there might be several different types
+of request.
+For instance,
+
+00:00:28.195 --> 00:00:31.932
+there are various requests
+that might apply to billing: such as pay
+
+00:00:31.932 --> 00:00:34.935
+a bill,
+get billing information, understand
+
+00:00:34.935 --> 00:00:38.505
+a charge, and many more.
+
+00:00:38.505 --> 00:00:40.541
+Next, intents are used to capture
+
+00:00:40.541 --> 00:00:44.044
+clusters of related user utterances
+that will be treated similarly.
+
+00:00:44.044 --> 00:00:49.917
+For example, user requests
+like “Pay bill”, “I want to pay my bill”,
+
+00:00:49.917 --> 00:00:55.589
+and “I’m ready to pay my bill now”,
+could all match the intent: “pay bill”.
+
+00:00:55.589 --> 00:00:58.959
+Note that intents concern user utterances
+in a single turn.
+
+00:00:58.959 --> 00:01:02.896
+In other words,
+if a user says “Pay bill”
+
+00:01:02.896 --> 00:01:06.900
+and then in a later turn, when asked
+when they want to pay their bill,
+
+00:01:06.900 --> 00:01:10.671
+they say “tomorrow”, you’ll
+have separate intents for “pay bill”
+
+00:01:10.671 --> 00:01:15.442
+and “tomorrow”.
+As a formal object
+in Conversational Agents,
+
+00:01:15.442 --> 00:01:19.279
+an intent is given a name (for
+example: payment:
+
+00:01:19.279 --> 00:01:22.483
+make a payment).
+And it contains training phrases
+
+00:01:22.483 --> 00:01:26.587
+that are representative user utterances
+that you expect to match the intent.
+
+00:01:26.587 --> 00:01:30.457
+Drivers may be associated
+with multiple intents.
+
+00:01:30.457 --> 00:01:31.392
+For instance,
+
+00:01:31.392 --> 00:01:37.630
+there might be separate intents
+for “Pay bill” and “Send me a new bill”
+
+00:01:37.631 --> 00:01:40.534
+Lastly,
+Entities are the pieces of information
+
+00:01:40.534 --> 00:01:45.906
+that you want to extract
+from user utterances.
+For example,
+
+00:01:45.906 --> 00:01:49.843
+when a user says “I
+want to pay my broadband bill”.
+
+00:01:49.843 --> 00:01:53.714
+One piece of information
+that you might want to extract is
+
+00:01:53.714 --> 00:01:59.753
+what sort of bill the user wants to pay,
+like their broadband bill.
+
+00:01:59.753 --> 00:02:02.956
+Intents and entities are often confused.
+
+00:02:02.956 --> 00:02:06.693
+Let’s explore an example to gain a better
+understanding of their differences.
+
+00:02:06.693 --> 00:02:12.032
+Suppose the user says “I
+want to schedule a payment of $100
+
+00:02:12.032 --> 00:02:16.136
+on July 5th”.
+This whole utterance may match an intent:
+
+00:02:16.136 --> 00:02:20.340
+such as, head intent schedule payment.
+Meanwhile,
+
+00:02:20.340 --> 00:02:24.411
+this utterance provides information
+that can be extracted as entities.
+
+00:02:24.411 --> 00:02:27.781
+Namely how much the user wants to pay
+(which is 100
+
+00:02:27.781 --> 00:02:33.487
+dollars) and,
+when they want to pay it, (on July 5th).
+
+00:02:33.487 --> 00:02:36.623
+To make the task of defining intents
+easier,
+
+00:02:36.623 --> 00:02:39.226
+there are some simple rules of thumb
+you can follow.
+
+00:02:39.226 --> 00:02:44.231
+One is to identify the verbs
+in the conversation, or dialog.
+
+00:02:44.231 --> 00:02:47.167
+This is not as simple as it might sound
+because people don’t
+
+00:02:47.167 --> 00:02:51.338
+always include a verb in their request.
+
+00:02:51.338 --> 00:02:54.975
+For instance, in the utterances,
+“2 mocha coffees
+
+00:02:54.975 --> 00:03:00.380
+please” and “How many calories
+in a slice of pizza?” there are no verbs.
+
+00:03:00.380 --> 00:03:03.250
+Another scenario is when there is a verb
+but it isn’t
+
+00:03:03.250 --> 00:03:06.787
+the one you defined for the intent.
+
+00:03:06.787 --> 00:03:11.091
+For example, in the utterance
+“Upgrade me!”, the verb is to upgrade.
+
+00:03:11.091 --> 00:03:15.128
+This is a natural way
+for a user to express that they want
+
+00:03:15.129 --> 00:03:19.099
+to upgrade from a lower tier of service
+to a higher tier.
+
+00:03:19.099 --> 00:03:20.400
+Like from silver to gold.
+
+00:03:20.400 --> 00:03:23.503
+The best way to identify
+the right intent
+
+00:03:23.504 --> 00:03:27.774
+is to try to understand your customer
+and what phrases they’ll use,
+
+00:03:27.774 --> 00:03:33.180
+and include them
+as training phrases for your intent.
+
+00:03:33.180 --> 00:03:37.050
+By contrast, entities
+are usually the nouns or quantifiers
+
+00:03:37.050 --> 00:03:40.721
+in your dialog that can help you get
+to the specifics of an interaction.
+
+00:03:40.721 --> 00:03:46.026
+They are things like a person's
+name, the playlist they want to play songs
+
+00:03:46.026 --> 00:03:52.399
+from, food in a review of a cruise,
+specific numbers, dates and so on.
+
+00:03:52.399 --> 00:03:55.602
+You’ll use entities
+to extract useful facts
+
+00:03:55.602 --> 00:04:00.507
+from things
+users say in their natural language.
+
+00:04:00.507 --> 00:04:04.378
+Imagine you have an intent called
+list-my-audio-files,
+
+00:04:04.378 --> 00:04:07.648
+which uses information about the user
+to provide a playlist
+
+00:04:07.648 --> 00:04:13.320
+of their favourite songs,
+the entities for this intent could be:
+
+00:04:13.320 --> 00:04:16.323
+Who: the subscriber’s user ID.
+
+00:04:16.323 --> 00:04:20.193
+If the person called
+in, you may be able to get caller-ID
+
+00:04:20.194 --> 00:04:23.730
+and do a database look-up
+to figure out who the caller is.
+
+00:04:23.730 --> 00:04:30.137
+If the person contacted you through chat,
+you may need to ask for the user ID.
+
+00:04:30.137 --> 00:04:32.272
+What: the playlist associated
+
+00:04:32.272 --> 00:04:36.777
+with the audio files
+the user wants listed.
+
+00:04:36.777 --> 00:04:38.544
+When: presumably,
+
+00:04:38.545 --> 00:04:42.216
+in this particular intent,
+the user wants them immediately.
+
+00:04:42.216 --> 00:04:48.121
+For other types of intents
+it could be a time or date in the future.
+
+00:04:48.121 --> 00:04:49.489
+And Where:
+
+00:04:49.489 --> 00:04:52.893
+This is not applicable for this intent,
+but for others
+
+00:04:52.893 --> 00:04:57.998
+it might include ZIP code, time zone,
+and so on.
+
+00:04:57.998 --> 00:05:02.035
+Entities are also a great way
+to add personalization to an agent.
+
+00:05:02.035 --> 00:05:06.240
+You can use an entity
+and data stored in a database
+
+00:05:06.240 --> 00:05:09.943
+to recall details about a user
+such as their name or favorite song.
+
+00:05:09.943 --> 00:05:13.847
+You can then echo those details back,
+turning a sterile
+
+00:05:13.847 --> 00:05:17.985
+conversation into casual dialog.
+
+00:05:17.985 --> 00:05:19.786
+There is one final distinction
+
+00:05:19.786 --> 00:05:23.223
+that is worth noting between intents
+and entities.
+
+00:05:23.223 --> 00:05:27.995
+Intents
+can be divided into two categories:
+
+00:05:27.995 --> 00:05:32.599
+Head intent and Contextual intent.
+
+00:05:32.599 --> 00:05:34.868
+Head intents identify a task
+
+00:05:34.868 --> 00:05:38.538
+a user wants to complete
+while interacting with an agent.
+
+00:05:38.538 --> 00:05:42.609
+A head intent is usually one of the
+first intents matched in a conversation.
+
+00:05:42.609 --> 00:05:46.280
+Examples include things like “pay
+
+00:05:46.280 --> 00:05:50.417
+bill” and “order status”.
+
+00:05:50.417 --> 00:05:52.919
+Contextual intents, on the other hand,
+
+00:05:52.919 --> 00:05:57.190
+capture additional utterances
+that users make within their journey.
+
+00:05:57.190 --> 00:06:01.295
+These can include side questions
+they have as they’re completing a task.
+
+00:06:01.295 --> 00:06:05.399
+For instance,
+perhaps in the course of paying a bill,
+
+00:06:05.399 --> 00:06:08.201
+a user asks “how much do I owe?”
+
+00:06:08.201 --> 00:06:11.338
+This could be captured
+by a contextual intent.
+
+00:06:11.338 --> 00:06:14.541
+Contextual intents can also capture
+utterances
+
+00:06:14.541 --> 00:06:18.378
+like “Yes”, “No”,
+and “Can you please repeat that?”

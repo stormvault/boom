@@ -1,0 +1,310 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:04.320
+Now that your playbook is created, it’s
+time to add goals and instructions.
+
+00:00:04.800 --> 00:00:08.680
+When you create a Generative agent, you’re
+put into the Playbooks view.
+
+00:00:09.400 --> 00:00:12.520
+In this example, we’ve created a playbook
+which is intended
+
+00:00:12.520 --> 00:00:15.520
+to book flights and hotels for end users.
+
+00:00:15.760 --> 00:00:17.960
+First let’s look at the goal.
+
+00:00:17.960 --> 00:00:20.960
+The goal describes
+the overall objective of the playbook -
+
+00:00:21.200 --> 00:00:24.720
+a plain language description
+of the overarching task at hand.
+
+00:00:25.320 --> 00:00:27.880
+Here, we’ve put a very simple goal, but
+
+00:00:27.880 --> 00:00:30.880
+goals can be significantly more complex
+than this.
+
+00:00:31.080 --> 00:00:34.960
+As a general rule, it is best to start
+with the simplest form of goal
+
+00:00:35.080 --> 00:00:36.880
+and adjust it as needed.
+
+00:00:36.880 --> 00:00:39.880
+Next, let’s
+explore the playbook instructions.
+
+00:00:39.920 --> 00:00:42.520
+Playbook instructions
+include the various steps
+
+00:00:42.520 --> 00:00:46.200
+that may or should be accomplished
+to fulfill the goal of the playbook.
+
+00:00:46.920 --> 00:00:49.720
+Each step
+contains a natural language instruction
+
+00:00:49.720 --> 00:00:52.720
+that may contain the following: Minimally,
+
+00:00:52.840 --> 00:00:56.760
+it must contain basic instruction
+that the LLM can understand.
+
+00:00:57.360 --> 00:01:01.320
+It may also contain an instruction
+to route the user to another playbook.
+
+00:01:01.800 --> 00:01:04.440
+Playbooks are referenced
+using the form: dollar
+
+00:01:04.440 --> 00:01:08.720
+sign open curly brace PLAYBOOK,
+which is in all caps,
+
+00:01:09.000 --> 00:01:13.440
+followed by colon space playbook
+name close curly brace.
+
+00:01:14.280 --> 00:01:17.520
+It can also contain an instruction
+to use a specific tool.
+
+00:01:18.000 --> 00:01:22.600
+Tools are referenced using the form:
+dollar sign open curly brace
+
+00:01:22.800 --> 00:01:25.640
+TOOL in all caps, colon
+
+00:01:25.640 --> 00:01:28.640
+tool name close curly brace.
+
+00:01:28.640 --> 00:01:33.240
+Lastly, it can contain instruction
+to route the user to a Dialogflow flow.
+
+00:01:33.840 --> 00:01:38.160
+Flows are referenced using the form:
+dollar sign open curly brace
+
+00:01:38.440 --> 00:01:43.280
+FLOW in all caps,
+then colon flow name close curly brace.
+
+00:01:44.120 --> 00:01:46.520
+Note that each step description starts
+
+00:01:46.520 --> 00:01:50.160
+with a hyphen, and you can define
+substeps using indentation.
+
+00:01:51.160 --> 00:01:54.000
+Also note
+that instructions can be conditional.
+
+00:01:54.000 --> 00:01:56.960
+This means that
+although the LLM will typically follow
+
+00:01:56.960 --> 00:02:00.840
+the instructions linearly, it may skip
+some steps if they’re conditional.
+
+00:02:01.400 --> 00:02:04.400
+Now, let us watch a video
+to see this in action.
+
+00:02:06.000 --> 00:02:06.800
+Hi everybody.
+
+00:02:06.800 --> 00:02:10.320
+My name is Julia and I'm showing you today
+how to build your first
+
+00:02:10.560 --> 00:02:13.560
+generative playbook in the cloud.
+
+00:02:14.000 --> 00:02:16.680
+So if you're an existing user
+of Dialogflow CX,
+
+00:02:16.680 --> 00:02:19.680
+you can simply navigate
+to an existing project.
+
+00:02:19.920 --> 00:02:21.960
+You can choose from the dropdown menu.
+
+00:02:21.960 --> 00:02:24.960
+Whatever project you have,
+or you can set up a new one.
+
+00:02:25.560 --> 00:02:29.360
+So once the project is created
+you can go and click on Create Agent.
+
+00:02:30.440 --> 00:02:32.920
+Make sure to build your own
+
+00:02:32.920 --> 00:02:36.320
+because auto generate is reserved
+for infobox.
+
+00:02:36.720 --> 00:02:38.040
+So click on Build your own.
+
+00:02:39.600 --> 00:02:42.040
+Choose a name.
+
+00:02:42.040 --> 00:02:45.040
+Let's say Test agent
+
+00:02:45.360 --> 00:02:48.360
+Generative Playbooks
+
+00:02:48.840 --> 00:02:50.400
+demo.
+
+00:02:50.400 --> 00:02:53.400
+Let's hit the create.
+
+00:02:58.280 --> 00:03:00.840
+So as you see,
+the agent was successfully created.
+
+00:03:00.840 --> 00:03:05.880
+So now you can navigate to the left,
+top corner and choose
+
+00:03:05.880 --> 00:03:09.840
+between the CX flow resources
+and generative resources.
+
+00:03:10.560 --> 00:03:12.920
+So under generative resources you can see
+
+00:03:12.920 --> 00:03:15.920
+playbooks tools and the test cases.
+
+00:03:15.920 --> 00:03:18.920
+So let's start by creating a new playbook.
+
+00:03:19.080 --> 00:03:21.960
+So we can create from here.
+
+00:03:21.960 --> 00:03:24.280
+Let's set up a new name
+
+00:03:24.280 --> 00:03:26.360
+appointment.
+
+00:03:26.360 --> 00:03:27.880
+Okay.
+
+00:03:27.880 --> 00:03:30.600
+And then you can add a goal.
+
+00:03:30.600 --> 00:03:33.560
+You are an appointment
+
+00:03:33.560 --> 00:03:36.560
+booking assistant.
+
+00:03:38.800 --> 00:03:40.240
+And we can add more data.
+
+00:03:40.240 --> 00:03:42.360
+And then you can also define steps.
+
+00:03:42.360 --> 00:03:46.200
+So as you click on the steps
+you will see that there are some
+
+00:03:46.200 --> 00:03:50.040
+pre-built examples over here
+that you can get inspiration from.
+
+00:03:50.640 --> 00:03:53.840
+So instead of building the agent
+from scratch, I'm going to switch
+
+00:03:53.840 --> 00:03:55.960
+to one of the agents that I already have.
+
+00:03:55.960 --> 00:03:58.160
+To continue the demonstration.
+
+00:03:58.160 --> 00:04:01.200
+So I'm going to leave this,
+particular agent
+
+00:04:01.200 --> 00:04:04.640
+and we're going to go to appointment
+booking that has already created.
+
+00:04:05.480 --> 00:04:08.160
+So from here I go back to my playbooks,
+
+00:04:08.160 --> 00:04:11.160
+and I already have the appointment
+booking playbook set up.
+
+00:04:11.400 --> 00:04:15.160
+So in the playbook name,
+I just defined the playbook name.
+
+00:04:15.360 --> 00:04:19.240
+And then I state the goal
+as clearly and concisely as possible.
+
+00:04:19.600 --> 00:04:21.400
+And then I switch the steps.
+
+00:04:21.400 --> 00:04:26.440
+So the goal of those playbooks is to
+interact with this large language model.
+
+00:04:26.800 --> 00:04:30.840
+So you pretty much summarize what you want
+the virtual agent to do
+
+00:04:30.880 --> 00:04:32.400
+using natural language.
+
+00:04:32.400 --> 00:04:36.720
+And then those natural language
+instructions get converted into a prompt
+
+00:04:36.760 --> 00:04:39.760
+that gets sent to a large language model.
+
+00:04:40.080 --> 00:04:43.080
+So once you set up your playbook name
+
+00:04:43.560 --> 00:04:46.640
+goal and step, you're pretty much all set.
+
+00:04:47.680 --> 00:04:50.640
+You can save all of this information
+
+00:04:50.640 --> 00:04:53.640
+and then click on Test
+Agent and start testing.
+
+00:04:54.640 --> 00:04:57.360
+See how to test
+the agent in the next video.

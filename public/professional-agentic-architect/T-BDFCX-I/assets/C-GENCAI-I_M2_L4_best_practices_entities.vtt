@@ -1,0 +1,175 @@
+﻿WEBVTT
+
+00:00:00.633 --> 00:00:06.348
+Now, let’s discuss some entity best practices.
+
+00:00:06.348 --> 00:00:08.250
+There are entity best practices
+
+00:00:08.250 --> 00:00:12.054
+based on the distinction between intents and entities.
+
+00:00:12.054 --> 00:00:16.858
+It is best practice to follow the rule of:
+
+00:00:16.858 --> 00:00:18.760
+intents map to actions,
+
+00:00:18.760 --> 00:00:21.930
+and entities map to objects.
+
+00:00:21.930 --> 00:00:26.335
+Although a tagged entity can help
+the NLU recognize an intent,
+
+00:00:26.335 --> 00:00:31.907
+you don’t normally want to differentiate intents through entities.
+
+00:00:31.907 --> 00:00:36.578
+Do NOT create an intent that is differentiated by entity values.
+
+00:00:36.578 --> 00:00:39.981
+For example, two intents like “sales_buy
+
+00:00:39.981 --> 00:00:44.486
+pixel” versus “sales_buy iphone”.
+
+00:00:44.486 --> 00:00:47.589
+This is because both share similar utterance structure,
+
+00:00:47.589 --> 00:00:52.461
+and both have the same entity tagged.
+
+00:00:52.461 --> 00:00:57.132
+Likewise, try not to differentiate actions with a parameter.
+
+00:00:57.132 --> 00:00:59.901
+For example, an intent called:
+
+00:00:59.901 --> 00:01:04.339
+sales_phone, and tagged entities called: buy phone,
+
+00:01:04.339 --> 00:01:08.310
+return phone, check phone status and check upgrade.
+
+00:01:08.310 --> 00:01:11.179
+You may encounter edge cases where you’re required
+
+00:01:11.179 --> 00:01:14.683
+to differentiate actions on entities, but this choice
+
+00:01:14.683 --> 00:01:18.887
+should always be data-driven.
+
+00:01:18.887 --> 00:01:19.988
+As mentioned,
+
+00:01:19.988 --> 00:01:24.059
+NLU models require variety and consistency.
+
+00:01:24.059 --> 00:01:28.363
+Entities are no exception.
+
+00:01:28.363 --> 00:01:32.901
+Variety in entities means: Sufficient synonyms are present
+
+00:01:32.901 --> 00:01:36.938
+for each entity value
+in the definition of the entity.
+
+00:01:36.938 --> 00:01:41.776
+Every occurrence of an entity within
+a training phrase must be set tagged.
+
+00:01:41.777 --> 00:01:44.146
+And there’s ample grammatical variety
+
+00:01:44.146 --> 00:01:50.085
+(at least 5 examples) for where the entity occurs.
+
+00:01:50.085 --> 00:01:51.019
+That said,
+
+00:01:51.019 --> 00:01:54.055
+variety does not mean ensuring each synonym,
+
+00:01:54.055 --> 00:01:58.693
+or value of an entity, is tagged in the intent which it is used.
+
+00:01:58.693 --> 00:02:01.530
+You can think of your training phrases as templates.
+
+00:02:01.530 --> 00:02:04.232
+It’s sufficient enough to add to a template,
+
+00:02:04.232 --> 00:02:09.104
+with a specific entity entry tagged.
+
+00:02:09.104 --> 00:02:09.905
+For instance,
+
+00:02:09.905 --> 00:02:14.276
+if you include the training phrase: “I want a senior discount”,
+
+00:02:14.276 --> 00:02:17.579
+then you don’t need to include the training phrase:
+
+00:02:17.579 --> 00:02:21.949
+“I want a military discount”.
+
+00:02:21.950 --> 00:02:23.785
+And if you include:
+
+00:02:23.785 --> 00:02:27.355
+“Can you tell me more about how the military discount works?”,
+
+00:02:27.355 --> 00:02:31.860
+then adding “Can you tell me more
+about how the student discount works?”
+
+00:02:31.860 --> 00:02:35.564
+will be redundant.
+
+00:02:35.564 --> 00:02:36.865
+As a general rule,
+
+00:02:36.865 --> 00:02:40.635
+always use system entities over your own creations.
+
+00:02:40.635 --> 00:02:44.840
+For instance, what if you need to capture the date or time?
+
+00:02:44.840 --> 00:02:47.209
+For example, a person specifies
+
+00:02:47.209 --> 00:02:50.412
+what time they’d like to pick up their repaired bike.
+
+00:02:50.412 --> 00:02:54.749
+In this case, when they say the time,
+the agent should be able to identify
+
+00:02:54.749 --> 00:03:00.288
+and extract the time as a standard format (ISO, for example).
+
+00:03:00.288 --> 00:03:03.658
+This is so it can communicate
+the time to the backend system
+
+00:03:03.658 --> 00:03:08.129
+responsible for appointments.
+
+00:03:08.129 --> 00:03:09.965
+Similarly, sometimes you
+
+00:03:09.965 --> 00:03:15.036
+need to identify common concepts such as: Dates, Addresses,
+
+00:03:15.036 --> 00:03:20.008
+Phone numbers, Given names, Days of the week, and so on.
+
+00:03:20.008 --> 00:03:20.909
+Avoid defining
+
+00:03:20.909 --> 00:03:25.112
+custom entities for these things when a system entity already exists.

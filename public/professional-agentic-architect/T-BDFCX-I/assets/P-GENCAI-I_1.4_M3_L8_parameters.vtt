@@ -1,0 +1,230 @@
+﻿WEBVTT
+
+00:00:00.567 --> 00:00:03.703
+Let’s begin with parameters and parameter collection.
+
+00:00:06.172 --> 00:00:09.442
+Parameters are used to capture and reference values
+
+00:00:09.442 --> 00:00:12.245
+that have been supplied by the end-user during a session.
+
+00:00:12.746 --> 00:00:15.782
+Each parameter has a name and an entity type.
+
+00:00:18.718 --> 00:00:23.523
+Unlike raw end-user input, parameters
+are structured data that can easily
+
+00:00:23.523 --> 00:00:26.760
+be used to perform some logic or generate responses.
+
+00:00:29.229 --> 00:00:30.463
+The most commonly used
+
+00:00:30.463 --> 00:00:33.199
+parameters are called “session parameters”.
+
+00:00:33.500 --> 00:00:36.002
+The syntax for these is dollar sign,
+
+00:00:36.102 --> 00:00:40.407
+period, param, period and the name of your parameter.
+
+00:00:41.107 --> 00:00:45.111
+If you capture a parameter through an intent, or by parameter
+
+00:00:45.111 --> 00:00:48.782
+matching on a page, it will be stored as a session parameter.
+
+00:00:51.484 --> 00:00:52.619
+It is worth noting
+
+00:00:52.619 --> 00:00:56.122
+that there are two different ways
+to capture parameters from users.
+
+00:00:56.589 --> 00:00:59.959
+First, you can match an intent which has tagged entities.
+
+00:01:00.160 --> 00:01:02.996
+For instance, suppose the user says
+
+00:01:02.996 --> 00:01:05.899
+“I want to pay my bill on November 3rd”.
+
+00:01:05.899 --> 00:01:09.669
+In this example, you match the intent “pay bill” and capture
+
+00:01:09.669 --> 00:01:13.173
+the date as “November 3rd”, which is stored as a parameter.
+
+00:01:14.040 --> 00:01:16.910
+The second way is by asking a user directly
+
+00:01:16.910 --> 00:01:19.345
+for a parameter and then capturing it.
+
+00:01:19.846 --> 00:01:24.384
+For instance, you can ask the user
+“What date do you want to pay your bill?”.
+
+00:01:25.118 --> 00:01:29.522
+When the user says “November 3rd”
+you can capture that as a parameter.
+
+00:01:29.823 --> 00:01:31.958
+Let’s explore some examples in action.
+
+00:01:34.427 --> 00:01:36.663
+Let’s revisit this previous example
+
+00:01:36.663 --> 00:01:39.666
+of an intent designed for capturing grocery items.
+
+00:01:42.235 --> 00:01:44.270
+You may recall that it had been tagged
+
+00:01:44.270 --> 00:01:47.740
+with several entities, such as produce and quantity.
+
+00:01:48.541 --> 00:01:52.479
+As you might notice, each of these
+is associated with a parameter.
+
+00:01:53.113 --> 00:01:57.550
+When you match this intent, it captures
+parameter values for the entities.
+
+00:01:59.919 --> 00:02:03.623
+For example, if the user says, “I want four carrots”,
+
+00:02:03.623 --> 00:02:07.560
+you will store: “carrot”, for the parameter “produce”.
+
+00:02:07.861 --> 00:02:10.597
+and “four”, for the parameter “number”.
+
+00:02:12.799 --> 00:02:14.234
+The second way of capturing
+
+00:02:14.234 --> 00:02:17.070
+parameters is directly during the conversation.
+
+00:02:17.737 --> 00:02:20.940
+Here is an example of a page for capturing a bill date.
+
+00:02:23.343 --> 00:02:26.613
+You can click the “Plus” sign
+to the right of the word “Parameters”
+
+00:02:26.613 --> 00:02:28.281
+to add a parameter capture.
+
+00:02:30.984 --> 00:02:34.154
+In the parameter window, you can specify your parameter.
+
+00:02:34.721 --> 00:02:36.723
+There are several fields to complete.
+
+00:02:39.325 --> 00:02:41.995
+First, you give the parameter a name.
+
+00:02:41.995 --> 00:02:44.664
+In this case, “payment_date”.
+
+00:02:47.233 --> 00:02:50.470
+Second, identify the associated entity type.
+
+00:02:50.770 --> 00:02:52.605
+In this case, “system date”.
+
+00:02:55.308 --> 00:02:57.143
+Next, add a brief description
+
+00:02:57.143 --> 00:02:58.878
+of the parameter you’re capturing.
+
+00:03:01.514 --> 00:03:03.950
+Finally, you have some checkboxes.
+
+00:03:06.352 --> 00:03:07.687
+The first, “Required”,
+
+00:03:08.454 --> 00:03:12.992
+specifies that you must capture the parameter
+before proceeding with the conversation.
+
+00:03:13.526 --> 00:03:15.228
+The second, “Is list”,
+
+00:03:15.628 --> 00:03:19.399
+specifies whether or not users can offer multiple answers.
+
+00:03:19.732 --> 00:03:22.302
+In this example, you wouldn’t select it
+
+00:03:22.302 --> 00:03:24.971
+because you only expect the user to give one date.
+
+00:03:25.505 --> 00:03:30.777
+The final checkbox “Redact in log”,
+specifies if the values of this parameter
+
+00:03:30.777 --> 00:03:35.748
+should be redacted in your logs, specially important for PII information.
+
+00:03:38.017 --> 00:03:40.653
+The rest of the window includes three components.
+
+00:03:41.421 --> 00:03:44.157
+First, there is “Initial prompt fulfillment”.
+
+00:03:44.824 --> 00:03:49.529
+As noted, there are various parts
+of a page where you can find fulfillments.
+
+00:03:49.996 --> 00:03:51.130
+This is one of them.
+
+00:03:51.798 --> 00:03:53.900
+Here, you can specify a message
+
+00:03:53.900 --> 00:03:57.370
+that should be played to the user
+to prompt them to provide your parameter.
+
+00:03:57.670 --> 00:04:00.707
+For example, “What date will you be starting your trip?”.
+
+00:04:02.842 --> 00:04:05.078
+Next, there are reprompt event handlers.
+
+00:04:05.545 --> 00:04:08.815
+These handle cases where the user’s responses to
+
+00:04:08.815 --> 00:04:12.619
+the initial prompt are insufficient,
+and you need to reprompt.
+
+00:04:15.255 --> 00:04:17.690
+Finally, there are D-T-M-F,
+
+00:04:17.690 --> 00:04:20.493
+or dual tone multi frequency settings.
+
+00:04:20.827 --> 00:04:24.464
+These allow you to collect information
+that is entered using the keypad
+
+00:04:24.464 --> 00:04:25.431
+during a phone call.
+
+00:04:26.132 --> 00:04:29.902
+Fulfillments, event handlers, and DTMF settings
+
+00:04:30.236 --> 00:04:33.239
+show up in lots of places in your Conversational Agents.
+
+00:04:33.806 --> 00:04:37.076
+You will learn more about fulfillments and event handlers later.

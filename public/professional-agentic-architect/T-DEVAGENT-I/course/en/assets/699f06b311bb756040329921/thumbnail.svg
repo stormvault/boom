@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: #202124;
+      }
+    </style>
+  </defs>
+  <rect id="b" class="cls-2" width="480" height="480" rx="8" ry="8" transform="translate(480 480) rotate(180)"/>
+  <g id="c">
+    <polygon class="cls-1" points="23.8500061 456.1499939 37.2799988 456.1499939 37.2799988 453.7799988 27.8999939 453.7799988 38.1199951 443.5599975 36.4400024 441.8800049 26.2200012 452.1000061 26.2200012 442.7200012 23.8500061 442.7200012 23.8500061 456.1499939"/>
+  </g>
+</svg>

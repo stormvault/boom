@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 720">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3, .cls-5, .cls-6 {
+        stroke: #262526;
+      }
+
+      .cls-2, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2, .cls-5, .cls-6 {
+        stroke-width: 3px;
+      }
+
+      .cls-3, .cls-4 {
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        stroke: #ff7043;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-7 {
+        fill: #ea4335;
+      }
+
+      .cls-13 {
+        fill: url(#New_Pattern_Swatch_2-3);
+      }
+
+      .cls-14 {
+        fill: url(#New_Pattern_Swatch_2-5);
+      }
+
+      .cls-8 {
+        fill: #ef99b9;
+      }
+
+      .cls-9 {
+        fill: url(#New_Pattern_Swatch_2-4);
+      }
+
+      .cls-10 {
+        fill: url(#New_Pattern_Swatch_2-2);
+      }
+
+      .cls-11 {
+        fill: url(#New_Pattern_Swatch_2);
+      }
+
+      .cls-15 {
+        fill: #e6e1e2;
+      }
+
+      .cls-12 {
+        fill: #ff7043;
+      }
+
+      .cls-16 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-17 {
+        fill: url(#New_Pattern_Swatch_1);
+      }
+
+      .cls-6 {
+        fill: #111112;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" x="-1013.65" y="-707.44" width="2400" height="340"/>
+    </clipPath>
+    <pattern id="New_Pattern_Swatch_2" data-name="New Pattern Swatch 2" x="0" y="0" width="78.67" height="81.33" patternTransform="translate(1118.78 -957.28)" patternUnits="userSpaceOnUse" viewBox="0 0 78.67 81.33">
+      <g>
+        <rect class="cls-1" x="0" width="78.67" height="81.33"/>
+        <path class="cls-8" d="M0,81.33h78.67V0H0v81.33Z"/>
+      </g>
+    </pattern>
+    <pattern id="New_Pattern_Swatch_2-2" data-name="New Pattern Swatch 2" patternTransform="translate(1118.78 -957.28)" xlink:href="#New_Pattern_Swatch_2"/>
+    <pattern id="New_Pattern_Swatch_2-3" data-name="New Pattern Swatch 2" patternTransform="translate(1118.78 -957.28)" xlink:href="#New_Pattern_Swatch_2"/>
+    <pattern id="New_Pattern_Swatch_2-4" data-name="New Pattern Swatch 2" patternTransform="translate(1145.27 -957.28)" xlink:href="#New_Pattern_Swatch_2"/>
+    <pattern id="New_Pattern_Swatch_2-5" data-name="New Pattern Swatch 2" patternTransform="translate(1145.27 -957.28)" xlink:href="#New_Pattern_Swatch_2"/>
+    <pattern id="New_Pattern_Swatch_1" data-name="New Pattern Swatch 1" x="0" y="0" width="78.67" height="81.33" patternTransform="translate(1118.78 -957.28)" patternUnits="userSpaceOnUse" viewBox="0 0 78.67 81.33">
+      <g>
+        <rect class="cls-1" x="0" width="78.67" height="81.33"/>
+        <path class="cls-7" d="M0,81.33h78.67V0H0v81.33Z"/>
+      </g>
+    </pattern>
+  </defs>
+  <g id="background">
+    <g class="cls-16">
+      <g>
+        <g>
+          <rect class="cls-3" x="-1481.65" y="-1185.44" width="1668" height="1296"/>
+          <line class="cls-3" x1="-1481.65" y1="17.99" x2="186.35" y2="17.99"/>
+          <line class="cls-3" x1="88.24" y1="-1185.44" x2="88.24" y2="110.56"/>
+        </g>
+        <g>
+          <rect class="cls-3" x="186.35" y="-1185.44" width="1668" height="1296"/>
+          <line class="cls-3" x1="186.35" y1="17.99" x2="1854.35" y2="17.99"/>
+          <line class="cls-3" x1="1363.77" y1="-1185.44" x2="1363.77" y2="110.56"/>
+          <line class="cls-3" x1="1265.65" y1="-1185.44" x2="1265.65" y2="110.56"/>
+          <line class="cls-3" x1="1167.53" y1="-1185.44" x2="1167.53" y2="110.56"/>
+          <line class="cls-3" x1="1069.41" y1="-1185.44" x2="1069.41" y2="110.56"/>
+          <line class="cls-3" x1="971.29" y1="-1185.44" x2="971.29" y2="110.56"/>
+          <line class="cls-3" x1="873.18" y1="-1185.44" x2="873.18" y2="110.56"/>
+          <line class="cls-3" x1="775.06" y1="-1185.44" x2="775.06" y2="110.56"/>
+          <line class="cls-3" x1="676.94" y1="-1185.44" x2="676.94" y2="110.56"/>
+          <line class="cls-3" x1="578.82" y1="-1185.44" x2="578.82" y2="110.56"/>
+          <line class="cls-3" x1="480.71" y1="-1185.44" x2="480.71" y2="110.56"/>
+          <line class="cls-3" x1="382.59" y1="-1185.44" x2="382.59" y2="110.56"/>
+          <line class="cls-3" x1="284.47" y1="-1185.44" x2="284.47" y2="110.56"/>
+        </g>
+      </g>
+    </g>
+    <rect x="0" width="1440" height="720"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <path class="cls-11" d="M84.42,425.95l43.18-74.83h135.26l43.18,74.83-43.18,74.82H127.6l-43.18-74.82Z"/>
+    <path class="cls-12" d="M319.52,351.13s0,0,0,0h171.24s0,0,0,0c0,0,0,0,0,0v149.64s0,0,0,0h-171.24s0,0,0,0v-149.64Z"/>
+    <path class="cls-5" d="M30,107.74v124.19c0,17.67,14.33,32,32,32h1316c17.67,0,32,14.33,32,32v331.07"/>
+    <rect class="cls-15" x="1216.04" y="594" width="223.96" height="66" rx="33" ry="33"/>
+    <circle class="cls-6" cx="1034.86" cy="259.25" r="64.88"/>
+    <circle class="cls-6" cx="195.23" cy="259.25" r="64.88"/>
+    <circle class="cls-6" cx="405.14" cy="259.25" r="64.88"/>
+    <circle class="cls-6" cx="824.95" cy="259.25" r="64.88"/>
+    <circle class="cls-6" cx="1244.77" cy="259.25" r="64.88"/>
+    <circle class="cls-6" cx="615.05" cy="259.25" r="64.88"/>
+    <rect class="cls-15" x="0" y="60" width="223.96" height="66" rx="33" ry="33"/>
+    <g>
+      <path class="cls-10" d="M679.61,425.95l-64.24,40-64.88-40c-20.66,0-37.41-16.75-37.41-37.41h0c0-20.66,16.75-37.41,37.41-37.41h129.13c20.66,0,37.41,16.75,37.41,37.41h0c0,20.66-16.75,37.41-37.41,37.41Z"/>
+      <rect class="cls-13" x="513.07" y="425.95" width="203.95" height="74.83" rx="37.41" ry="37.41"/>
+    </g>
+    <g>
+      <path class="cls-9" d="M1099.43,425.95l-64.24,40-64.88-40c-20.66,0-37.41-16.75-37.41-37.41h0c0-20.66,16.75-37.41,37.41-37.41h129.13c20.66,0,37.41,16.75,37.41,37.41h0c0,20.66-16.75,37.41-37.41,37.41Z"/>
+      <rect class="cls-14" x="932.89" y="425.95" width="203.95" height="74.83" rx="37.41" ry="37.41"/>
+    </g>
+    <polyline class="cls-2" points="50.55 220.85 93.59 263.89 50.55 306.93"/>
+    <polyline class="cls-2" points="1330.3 220.85 1373.34 263.89 1330.3 306.93"/>
+    <rect class="cls-4" x="281.24" y="517.43" width="247.78" height="45.18" rx="22.59" ry="22.59"/>
+    <path class="cls-12" d="M1159.16,351.13s0,0,0,0h171.24s0,0,0,0c0,0,0,0,0,0v149.64s0,0,0,0h-171.24s0,0,0,0v-149.64Z"/>
+    <rect class="cls-4" x="1120.88" y="517.43" width="247.78" height="45.18" rx="22.59" ry="22.59"/>
+    <rect class="cls-17" x="739.33" y="351.12" width="171.24" height="149.65" rx="20" ry="20"/>
+  </g>
+</svg>

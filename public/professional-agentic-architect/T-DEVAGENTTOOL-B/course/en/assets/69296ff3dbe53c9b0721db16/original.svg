@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="graphics" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 350">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-2 {
+        fill: #f1f3f4;
+        fill-rule: evenodd;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="240" y1="355.972" x2="240" y2="-102.278" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4381f0"/>
+      <stop offset="1" stop-color="#87c78f"/>
+    </linearGradient>
+  </defs>
+  <g id="b">
+    <rect id="c" class="cls-1" y="0" width="480" height="350" rx="8" ry="8"/>
+    <g id="d">
+      <polygon class="cls-2" points="456.15 326.15 456.15 312.72 453.79 312.72 453.78 322.1 443.56 311.88 441.88 313.56 452.1 323.78 442.72 323.79 442.72 326.15 456.15 326.15"/>
+    </g>
+  </g>
+</svg>

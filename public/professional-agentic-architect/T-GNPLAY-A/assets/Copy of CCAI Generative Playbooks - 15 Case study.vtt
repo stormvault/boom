@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:05.000
+Let us look at a case study for using
+playbooks, namely generative steering.
+
+00:00:05.040 --> 00:00:10.160
+Steering is the initial step of any
+automated interaction, namely, collecting
+
+00:00:10.320 --> 00:00:14.000
+the reason that the user has decided
+to call or chat with this service.
+
+00:00:14.400 --> 00:00:18.360
+In the context of customer service,
+collecting the reason for the interaction
+
+00:00:18.360 --> 00:00:22.000
+is necessary for routing the user
+to the correct service interaction,
+
+00:00:22.560 --> 00:00:25.680
+whether that be self-service flows,
+like making a payment
+
+00:00:25.680 --> 00:00:28.680
+with an automated system,
+or talking with a live agent.
+
+00:00:29.280 --> 00:00:32.760
+Typically, this has been solved
+by natural language understanding,
+
+00:00:32.760 --> 00:00:36.840
+or NLU for short,
+trained with an intent taxonomy,
+
+00:00:37.200 --> 00:00:42.000
+however, it is now possible to serve this
+same function with a generative playbook.
+
+00:00:42.560 --> 00:00:46.200
+Let’s talk through some of the benefits:
+A generative steering
+
+00:00:46.200 --> 00:00:50.720
+playbook can be set up with a few clicks,
+potentially reducing a many month
+
+00:00:50.720 --> 00:00:55.920
+long process of finely tuning an NLU
+to a couple of days or even hours.
+
+00:00:56.520 --> 00:00:59.160
+Another benefit is out of the box handling
+
+00:00:59.160 --> 00:01:02.760
+of ambiguous utterances
+and multi intent scenarios.
+
+00:01:02.800 --> 00:01:03.800
+As always,
+
+00:01:03.800 --> 00:01:07.720
+the goal is a high level description
+of what the playbook should accomplish.
+
+00:01:07.800 --> 00:01:11.520
+In our example,
+the goal is of course related to steering.
+
+00:01:12.000 --> 00:01:15.600
+Likewise, as always, instructions
+give details
+
+00:01:15.600 --> 00:01:18.600
+about how your generative playbook
+should accomplish steering.
+
+00:01:19.080 --> 00:01:22.480
+This includes what sort of greeting
+should be provided to the user,
+
+00:01:22.680 --> 00:01:25.680
+whether or not disambiguation
+should be performed,
+
+00:01:25.920 --> 00:01:29.560
+and where the user should be routed once
+their main intent is clear.
+
+00:01:30.200 --> 00:01:35.040
+For example, in our case, step 1
+tells the playbook how to greet the user
+
+00:01:35.280 --> 00:01:39.200
+and also how to handle the case
+where the user has multiple requests.
+
+00:01:39.720 --> 00:01:44.640
+Step 2 tells the playbook to summarize
+the user's request once it is clear.
+
+00:01:45.120 --> 00:01:49.760
+Step 3 tells the playbook how to route
+once the user's request is clear.
+
+00:01:50.400 --> 00:01:53.880
+Note that the playbook instructions
+also include things to avoid,
+
+00:01:54.000 --> 00:01:57.000
+such as creating new categories
+of user requests.
+
+00:01:57.000 --> 00:01:58.360
+Congratulations!
+
+00:01:58.360 --> 00:02:01.760
+You have complete
+this training on generative playbooks.
