@@ -1,0 +1,93 @@
+WEBVTT
+
+0
+00:00:00.800 --> 00:00:02.900
+Some of the other tools you will study in this course,
+
+1
+00:00:03.160 --> 00:00:04.739
+like grounding with Google Search,
+
+2
+00:00:04.880 --> 00:00:07.059
+are already purpose-built to do one thing.
+
+3
+00:00:07.599 --> 00:00:07.920
+However,
+
+4
+00:00:08.079 --> 00:00:11.510
+function calling refers to the practice of creating your own tools,
+
+5
+00:00:11.720 --> 00:00:13.760
+typically to allow a model to call one or
+
+6
+00:00:13.760 --> 00:00:15.960
+more functions that you have written or imported.
+
+7
+00:00:17.760 --> 00:00:21.590
+While this capability is often described as the model calling functions,
+
+8
+00:00:21.780 --> 00:00:23.920
+it is important to understand that the model is
+
+9
+00:00:23.920 --> 00:00:26.379
+not a runtime that can call the function itself.
+
+10
+00:00:28.010 --> 00:00:31.719
+It is more accurate to say that the model requests that the function be called,
+
+11
+00:00:31.959 --> 00:00:34.810
+and it provides the arguments that should be passed to the function.
+
+12
+00:00:36.580 --> 00:00:40.009
+The rest of your system is then responsible for calling the function
+
+13
+00:00:40.150 --> 00:00:42.889
+and returning the function's results back to the model,
+
+14
+00:00:43.029 --> 00:00:44.369
+so it can generate a response.
+
+15
+00:00:46.150 --> 00:00:46.729
+For example,
+
+16
+00:00:47.189 --> 00:00:49.360
+a user query is submitted to the model,
+
+17
+00:00:49.540 --> 00:00:52.830
+and the model determines whether the response requires a function call.
+
+18
+00:00:54.299 --> 00:00:58.700
+The model response specifies the functions to call and the arguments to pass.
+
+19
+00:01:00.240 --> 00:01:02.569
+Your system then calls the requested function.
+
+20
+00:01:03.860 --> 00:01:06.559
+And the function's result is passed back to the model.
+
+21
+00:01:08.300 --> 00:01:08.879
+Finally,
+
+22
+00:01:09.099 --> 00:01:13.169
+the model uses these results to generate an informed response to the user.

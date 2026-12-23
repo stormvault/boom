@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A First Look at Gemini Agent · PLS Content Review</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Google+Sans+Text:wght@400;500&display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Google Sans Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #ffffff;
+      color: #202124;
+      line-height: 1.5;
+    }
+    .google-color-bar {
+      height: 4px;
+      width: 100%;
+      display: flex;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+    }
+    .google-color-bar .bar-blue { flex: 1; background: #4285F4; }
+    .google-color-bar .bar-red { flex: 1; background: #EA4335; }
+    .google-color-bar .bar-yellow { flex: 1; background: #FBBC05; }
+    .google-color-bar .bar-green { flex: 1; background: #34A853; }
+    .site-header {
+      position: sticky;
+      top: 4px;
+      background: rgba(255, 255, 255, 0.94);
+      border-bottom: 1px solid #dadce0;
+      backdrop-filter: blur(12px);
+      z-index: 900;
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-title {
+      font-family: 'Google Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #202124;
+      text-decoration: none;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+    h1 {
+      font-family: 'Google Sans', sans-serif;
+      font-size: 28px;
+      font-weight: 500;
+      margin: 0 0 8px 0;
+    }
+    .subtitle {
+      color: #5f6368;
+      font-size: 15px;
+      margin: 0 0 32px 0;
+    }
+    .module-section {
+      margin-bottom: 28px;
+    }
+    .module-title {
+      font-family: 'Google Sans', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #3c4043;
+      margin: 0 0 12px 0;
+    }
+    .lesson-list {
+      display: grid;
+      gap: 10px;
+    }
+    .lesson-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 18px;
+      background: #ffffff;
+      border: 1px solid #dadce0;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #202124;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+    }
+    .lesson-card:hover {
+      border-color: #1a73e8;
+      box-shadow: 0 2px 8px rgba(26, 115, 232, 0.12);
+      transform: translateY(-1px);
+    }
+    .lesson-code {
+      font-family: 'Google Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #e8f0fe;
+      color: #1967d2;
+      flex-shrink: 0;
+    }
+    .lesson-name {
+      font-size: 15px;
+      font-weight: 500;
+      flex: 1;
+    }
+    .lesson-arrow {
+      color: #5f6368;
+      font-size: 18px;
+    }
+    .lesson-card:hover .lesson-arrow {
+      color: #1a73e8;
+    }
+  </style>
+</head>
+<body>
+  <div class="google-color-bar" aria-hidden="true">
+    <div class="bar-blue"></div>
+    <div class="bar-red"></div>
+    <div class="bar-yellow"></div>
+    <div class="bar-green"></div>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-title">PLS Content Review</a>
+    </div>
+  </header>
+  <main>
+    <h1>A First Look at Gemini Agent</h1>
+    <p class="subtitle">Select a lesson below to review content, test interactive activities and quick checks, and add inline Review Mode notes.</p>
+      <section class="module-section">
+        <h2 class="module-title">Module 0: Course Introduction</h2>
+        <div class="lesson-list">
+        <a class="lesson-card" href="course-introduction.html">
+          <span class="lesson-code">Intro</span>
+          <span class="lesson-name">Course introduction: A First Look at Gemini Agent</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+      <section class="module-section">
+        <h2 class="module-title">Module 1: Gemini Agent Architecture</h2>
+        <div class="lesson-list">
+        <a class="lesson-card" href="m1-1-from-assistant-to-agent.html">
+          <span class="lesson-code">M1.1</span>
+          <span class="lesson-name">From assistant to agent</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m1-2-key-components.html">
+          <span class="lesson-code">M1.2</span>
+          <span class="lesson-name">Key components</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m1-3-agents-and-their-runtime.html">
+          <span class="lesson-code">M1.3</span>
+          <span class="lesson-name">Agents and their runtime</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m1-4-agent-platform-components.html">
+          <span class="lesson-code">M1.4</span>
+          <span class="lesson-name">Agent platform components</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m1-5-task-lifecycle.html">
+          <span class="lesson-code">M1.5</span>
+          <span class="lesson-name">Task lifecycle</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m1-6-surfaces-models-and-data.html">
+          <span class="lesson-code">M1.6</span>
+          <span class="lesson-name">Surfaces, models and data</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+      <section class="module-section">
+        <h2 class="module-title">Module 2: Gemini Agent Onboarding — Admin Workflow</h2>
+        <div class="lesson-list">
+        <a class="lesson-card" href="m2-1-onboarding-a-customer-onto-a-gemini-enterprise-saas-instance.html">
+          <span class="lesson-code">M2.1</span>
+          <span class="lesson-name">Onboarding a customer onto a Gemini Enterprise SaaS instance</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+      <section class="module-section">
+        <h2 class="module-title">Module 3: Gemini Agent Security, Trust Architecture &amp; Configuration</h2>
+        <div class="lesson-list">
+        <a class="lesson-card" href="m3-1-the-two-user-identities-on-a-gemini-saas-instance.html">
+          <span class="lesson-code">M3.1</span>
+          <span class="lesson-name">The two user identities on a Gemini SaaS instance</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+      <section class="module-section">
+        <h2 class="module-title">Module 4: Gemini Agent Connectors, Skills &amp; Agent</h2>
+        <div class="lesson-list">
+        <a class="lesson-card" href="m4-1-three-generations-of-connectors.html">
+          <span class="lesson-code">M4.1</span>
+          <span class="lesson-name">Three generations of connectors</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m4-2-how-a-connector-works-parts-sign-in-and-the-two-gates.html">
+          <span class="lesson-code">M4.2</span>
+          <span class="lesson-name">How a connector works: parts, sign-in, and the two gates</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m4-3-kinds-of-connectors-and-building-your-own.html">
+          <span class="lesson-code">M4.3</span>
+          <span class="lesson-name">Kinds of connectors and building your own</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m4-4-skills-the-gemini-agent-as-the-runtime.html">
+          <span class="lesson-code">M4.4</span>
+          <span class="lesson-name">Skills: the Gemini agent as the runtime</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+      <section class="module-section">
+        <h2 class="module-title">Module 5: Gemini Agent Long-running Operations</h2>
+        <div class="lesson-list">
+        <a class="lesson-card" href="m5-1-overview-and-use-case-fit.html">
+          <span class="lesson-code">M5.1</span>
+          <span class="lesson-name">Overview &amp; Use Case Fit</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m5-2-underlying-architecture-how-it-supports-long-running-operations.html">
+          <span class="lesson-code">M5.2</span>
+          <span class="lesson-name">Underlying Architecture: How It Supports Long Running Operations</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="lesson-card" href="m5-3-task-design-patterns.html">
+          <span class="lesson-code">M5.3</span>
+          <span class="lesson-name">Task Design Patterns</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+      <section class="module-section">
+        <h2 class="module-title">Course Summary</h2>
+        <div class="lesson-list">
+        <a class="lesson-card" href="course-summary.html">
+          <span class="lesson-code">Summary</span>
+          <span class="lesson-name">Course summary: A First Look at Gemini Agent</span>
+          <span class="lesson-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        </div>
+      </section>
+  </main>
+</body>
+</html>

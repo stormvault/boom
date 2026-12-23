@@ -1,0 +1,105 @@
+WEBVTT
+
+0
+00:00:00.720 --> 00:00:02.690
+When you use grounding with Google Search,
+
+1
+00:00:02.890 --> 00:00:05.650
+you are required to display search suggestions returned
+
+2
+00:00:05.650 --> 00:00:08.090
+by the model according to the display requirements.
+
+3
+00:00:09.829 --> 00:00:13.140
+The easiest way to do this is to display the search entry point.
+
+4
+00:00:13.229 --> 00:00:14.489
+rendered content section
+
+5
+00:00:14.750 --> 00:00:17.930
+of the responses grounding metadata as demonstrated previously.
+
+6
+00:00:19.659 --> 00:00:20.440
+For example,
+
+7
+00:00:20.600 --> 00:00:23.979
+you can display the search suggestion exactly as provided,
+
+8
+00:00:24.129 --> 00:00:26.129
+and don't make any modifications to colors,
+
+9
+00:00:26.250 --> 00:00:26.569
+fonts,
+
+10
+00:00:26.600 --> 00:00:27.450
+or appearance.
+
+11
+00:00:27.690 --> 00:00:28.260
+Also,
+
+12
+00:00:28.610 --> 00:00:31.170
+ensure the search suggestion renders as specified,
+
+13
+00:00:31.409 --> 00:00:32.970
+such as in light and dark mode.
+
+14
+00:00:34.740 --> 00:00:37.060
+While displaying search suggestions is required,
+
+15
+00:00:37.180 --> 00:00:40.979
+it is additionally highly recommended to display citations to help the end
+
+16
+00:00:40.979 --> 00:00:44.759
+user identify which search content informed which section of the response.
+
+17
+00:00:46.479 --> 00:00:49.159
+This can be done using the grounding chunks and
+
+18
+00:00:49.159 --> 00:00:52.520
+grounding support sections of the response's grounding metadata,
+
+19
+00:00:52.599 --> 00:00:54.180
+as demonstrated previously.
+
+20
+00:00:55.880 --> 00:00:56.630
+For example,
+
+21
+00:00:56.799 --> 00:01:00.060
+citations for responses should not be shown just in aggregate,
+
+22
+00:01:00.200 --> 00:01:02.630
+but should be shown inline and in aggregate.
+
+23
+00:01:02.840 --> 00:01:05.080
+Inline citations are superscript numbers that
+
+24
+00:01:05.080 --> 00:01:06.919
+minimize disruption to reading flow.
+
+25
+00:01:07.080 --> 00:01:10.440
+In aggregate citations are sources listed below the main content.

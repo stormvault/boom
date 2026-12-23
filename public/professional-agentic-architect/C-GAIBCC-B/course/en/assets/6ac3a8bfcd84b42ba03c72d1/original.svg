@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 720">
+  <defs>
+    <linearGradient id="linear-gradient" x1="872.14" y1="-14373.56" x2="911.75" y2="-14095.14" gradientTransform="translate(0 -13816.414) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8f9fc" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8c909b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="787.95" y1="388.29" x2="1052.94" y2="388.29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6a6f7c" stop-opacity=".6"/>
+      <stop offset=".09" stop-color="#6a6f7c" stop-opacity=".5"/>
+      <stop offset=".31" stop-color="#6a6f7c" stop-opacity=".28"/>
+      <stop offset=".53" stop-color="#6a6f7c" stop-opacity=".12"/>
+      <stop offset=".76" stop-color="#6a6f7c" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#6a6f7c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="New_Gradient_Swatch_4" data-name="New Gradient Swatch 4" x1="353.43" y1="9705.48" x2="521.57" y2="9705.48" gradientTransform="translate(0 -3602.0696) scale(1 .4329)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6a6f7c" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#6a6f7c" stop-opacity=".03"/>
+      <stop offset=".47" stop-color="#6a6f7c" stop-opacity=".12"/>
+      <stop offset=".69" stop-color="#6a6f7c" stop-opacity=".28"/>
+      <stop offset=".91" stop-color="#6a6f7c" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#6a6f7c" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="New_Gradient_Swatch_1" data-name="New Gradient Swatch 1" x1="920.83" y1="313.07" x2="481.92" y2="313.07" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3186ff"/>
+      <stop offset="1" stop-color="#42c868"/>
+    </linearGradient>
+    <linearGradient id="New_Gradient_Swatch_4-2" data-name="New Gradient Swatch 4" x1="453.36" y1="379.19" x2="499.19" y2="379.19" gradientTransform="matrix(1,0,0,1,0,0)" xlink:href="#New_Gradient_Swatch_4"/>
+  </defs>
+  <g style="isolation: isolate;">
+    <g id="LABELS">
+      <g>
+        <polyline points="803.3 244.73 752 541.45 996.74 541.45 803.3 244.73" style="fill: url(#linear-gradient); isolation: isolate; mix-blend-mode: multiply; opacity: .5;"/>
+        <path d="M801.34,267.83h402v253.39c0,11.53-9.37,20.9-20.9,20.9h-360.2c-11.53,0-20.9-9.37-20.9-20.9v-253.39h0Z" style="fill: #e6eaf0;"/>
+        <path d="M1203.35,276.87h-402v-27.34c0-7.95,6.45-14.4,14.4-14.4h373.18c7.95,0,14.4,6.45,14.4,14.4v27.34h.01Z" style="fill: #00af57;"/>
+        <polygon points="937.87 486.15 905.97 430.9 874.06 486.15 937.87 486.15" style="fill: #3186ff;"/>
+        <rect x="1070.58" y="427.1" width="56.29" height="56.29" style="fill: #00af57;"/>
+        <rect x="974.2" y="325.19" width="56.29" height="56.29" style="fill: #00af57;"/>
+        <circle cx="1002.35" cy="454.83" r="31.67" style="fill: #f6a100;"/>
+        <polygon points="1066.81 384.67 1098.72 329.41 1130.62 384.67 1066.81 384.67" style="fill: #3186ff;"/>
+        <circle cx="905.97" cy="353.34" r="31.67" style="fill: #f6a100;"/>
+      </g>
+      <rect x="787.95" y="235.13" width="264.99" height="306.32" style="fill: url(#linear-gradient-2);"/>
+      <g>
+        <rect x="353.43" y="589.23" width="168.13" height="19.82" style="fill: url(#New_Gradient_Swatch_4);"/>
+        <g>
+          <path d="M472.67,152.76h75.75v456.28h-93.33V170.35c0-9.71,7.88-17.59,17.59-17.59Z" style="fill: #c2c5ce;"/>
+          <path d="M908.62,609.11h-367.7V152.76h350.11c9.71,0,17.59,7.87,17.59,17.59v438.76Z" style="fill: #e6eaf0;"/>
+        </g>
+        <rect x="590.18" y="201.28" width="269.17" height="223.59" rx="8.79" ry="8.79" style="fill: url(#New_Gradient_Swatch_1);"/>
+        <rect x="483.9" y="201.28" width="22.75" height="355.82" rx="4.26" ry="4.26" style="fill: #45474d;"/>
+        <rect x="455.09" y="201.28" width="51.57" height="355.82" style="fill: url(#New_Gradient_Swatch_4-2); mix-blend-mode: multiply; opacity: .4;"/>
+        <g>
+          <circle cx="599.42" cy="463.2" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="629.39" cy="463.2" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="659.37" cy="463.2" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="599.42" cy="493.17" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="629.39" cy="493.17" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="659.37" cy="493.17" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="599.42" cy="523.15" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="629.39" cy="523.15" r="9.24" style="fill: #3186ff;"/>
+          <circle cx="659.37" cy="523.15" r="9.24" style="fill: #3186ff;"/>
+        </g>
+        <g>
+          <path d="M703.48,138.48h-43.25v-30.31c0-11.92,9.7-21.62,21.62-21.62s21.62,9.7,21.62,21.62v30.31Z" style="fill: #ffbe00;"/>
+          <g>
+            <line x1="675.86" y1="111.83" x2="675.86" y2="142.2" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4.03px;"/>
+            <line x1="687.85" y1="111.83" x2="687.85" y2="142.2" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4.03px;"/>
+          </g>
+          <path d="M707.09,136.49h-50.48c-5.55,0-10.05,3.94-10.05,8.79v7.85h70.58v-7.85c0-4.86-4.5-8.79-10.05-8.79Z" style="fill: #c2c5ce;"/>
+        </g>
+      </g>
+      <g id="document_archive_01">
+        <g>
+          <rect x="315.47" y="224.22" width="99.64" height="308.16" style="fill: #9be69a;"/>
+          <rect x="236.65" y="224.22" width="78.65" height="308.16" style="fill: #0ebc5f;"/>
+          <rect x="245.23" y="248.97" width="58.72" height="97.74" style="fill: #009954;"/>
+          <rect x="255.09" y="263.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="255.09" y="274.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="255.09" y="285.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="255.09" y="296.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="255.09" y="307.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="255.09" y="318.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="255.09" y="329.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <path d="M262.85,379.39c0,6.48,5.26,11.74,11.74,11.74s11.74-5.26,11.74-11.74-5.26-11.74-11.74-11.74-11.74,5.26-11.74,11.74" style="fill: #9be69a;"/>
+          <rect x="407.05" y="224.22" width="99.64" height="308.16" style="fill: #9be69a;"/>
+          <rect x="328.23" y="224.22" width="78.65" height="308.16" style="fill: #0ebc5f;"/>
+          <rect x="336.81" y="248.97" width="58.72" height="97.74" style="fill: #009954;"/>
+          <rect x="346.67" y="263.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="346.67" y="274.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="346.67" y="285.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="346.67" y="296.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="346.67" y="307.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="346.67" y="318.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <rect x="346.67" y="329.57" width="38.99" height="5.08" style="fill: #fff;"/>
+          <path d="M354.43,379.39c0,6.48,5.26,11.74,11.74,11.74s11.74-5.26,11.74-11.74-5.26-11.74-11.74-11.74-11.74,5.26-11.74,11.74" style="fill: #9be69a;"/>
+        </g>
+      </g>
+      <path d="M780.79,312.45c0-10.45-3.63-19.3-10.9-26.57-7.27-7.27-16.12-10.9-26.57-10.9,10.45,0,19.3-3.63,26.57-10.9,7.27-7.27,10.9-16.12,10.9-26.57,0,10.44,3.63,19.3,10.9,26.57,7.27,7.27,16.12,10.9,26.57,10.9-10.45,0-19.3,3.63-26.57,10.9-7.27,7.27-10.9,16.12-10.9,26.57" style="fill: #fff;"/>
+      <path d="M687.19,357.93c0-15.59-5.42-28.81-16.27-39.65-10.85-10.85-24.06-16.27-39.65-16.27,15.59,0,28.81-5.42,39.65-16.27,10.85-10.85,16.27-24.06,16.27-39.65,0,15.59,5.42,28.81,16.27,39.65,10.85,10.84,24.06,16.27,39.65,16.27-15.59,0-28.81,5.42-39.65,16.27-10.85,10.84-16.27,24.06-16.27,39.65" style="fill: #fff;"/>
+      <path d="M743.33,388.63c0-8.56-2.98-15.81-8.93-21.77-5.95-5.95-13.21-8.93-21.77-8.93,8.56,0,15.81-2.98,21.77-8.93,5.95-5.95,8.93-13.21,8.93-21.77,0,8.56,2.98,15.81,8.93,21.77,5.95,5.95,13.21,8.93,21.77,8.93-8.56,0-15.81,2.98-21.77,8.93-5.95,5.95-8.93,13.21-8.93,21.77" style="fill: #fff;"/>
+    </g>
+  </g>
+</svg>

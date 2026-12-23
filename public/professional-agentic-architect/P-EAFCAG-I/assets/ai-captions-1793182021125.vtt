@@ -1,0 +1,121 @@
+WEBVTT
+
+0
+00:00:00.360 --> 00:00:04.119
+Gemini AI uses a subset of the open API schema
+
+1
+00:00:04.119 --> 00:00:07.699
+to structure inputs and responses for several features of Gemini,
+
+2
+00:00:08.119 --> 00:00:08.819
+including
+
+3
+00:00:09.600 --> 00:00:12.810
+function declarations for Gemini function calling,
+
+4
+00:00:13.359 --> 00:00:17.319
+defining the output schema for controlled generation in which
+
+5
+00:00:17.319 --> 00:00:21.899
+Gemini outputs structured JSON responses instead of plain text,
+
+6
+00:00:22.430 --> 00:00:25.299
+and extending CX agents with tools.
+
+7
+00:00:25.770 --> 00:00:27.069
+Depending upon the use,
+
+8
+00:00:27.170 --> 00:00:31.639
+your schema may be expressed in a JSON format or YAML format.
+
+9
+00:00:32.049 --> 00:00:35.909
+When using a schema for generative AI purposes on Gemini,
+
+10
+00:00:36.250 --> 00:00:40.009
+often it will be expressed as a Python dictionary consisting of
+
+11
+00:00:40.009 --> 00:00:44.029
+a few parameter names and a type and description for each.
+
+12
+00:00:44.529 --> 00:00:47.590
+The following basic data types are supported
+
+13
+00:00:48.049 --> 00:00:48.830
+string,
+
+14
+00:00:49.250 --> 00:00:49.810
+number,
+
+15
+00:00:50.090 --> 00:00:50.849
+integer,
+
+16
+00:00:51.169 --> 00:00:52.189
+and boolean,
+
+17
+00:00:52.490 --> 00:00:54.490
+and the following attributes are supported.
+
+18
+00:00:56.599 --> 00:00:56.860
+Eum,
+
+19
+00:00:57.020 --> 00:01:00.939
+which is used to list the values that will be considered valid for an argument.
+
+20
+00:01:01.580 --> 00:01:02.139
+Format,
+
+21
+00:01:02.299 --> 00:01:05.660
+which provides more information on how an argument should be formatted.
+
+22
+00:01:05.980 --> 00:01:09.300
+Supported formats for a number include float and double,
+
+23
+00:01:09.620 --> 00:01:13.349
+for integer include in 32 or in 64,
+
+24
+00:01:13.620 --> 00:01:14.849
+and for string types,
+
+25
+00:01:15.180 --> 00:01:15.440
+email,
+
+26
+00:01:15.730 --> 00:01:16.139
+byte,
+
+27
+00:01:16.300 --> 00:01:17.069
+and so on.
+
+28
+00:01:17.419 --> 00:01:18.400
+And default,
+
+29
+00:01:18.540 --> 00:01:21.440
+which specifies a default value for an argument.
