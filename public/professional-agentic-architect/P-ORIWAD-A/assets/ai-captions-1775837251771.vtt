@@ -1,0 +1,89 @@
+WEBVTT
+
+0
+00:00:00.610 --> 00:00:04.230
+This video explores why pre-built agents are not always sufficient,
+
+1
+00:00:04.289 --> 00:00:06.130
+and how to architect custom solutions
+
+2
+00:00:06.130 --> 00:00:08.810
+for symbol retail's unique operational needs.
+
+3
+00:00:09.329 --> 00:00:12.149
+The initial rollout of data agents cleared the backlog,
+
+4
+00:00:12.289 --> 00:00:14.810
+but now a new set of challenges has emerged.
+
+5
+00:00:15.329 --> 00:00:16.250
+The logistics team,
+
+6
+00:00:16.360 --> 00:00:16.870
+for instance,
+
+7
+00:00:17.170 --> 00:00:20.690
+relies on a proprietary returns processing API that
+
+8
+00:00:20.690 --> 00:00:22.590
+no off the shelf agent can handle.
+
+9
+00:00:22.799 --> 00:00:25.760
+This creates a critical gap in your automated workflows,
+
+10
+00:00:26.010 --> 00:00:29.729
+forcing a retreat to manual processes for a core business function.
+
+11
+00:00:30.389 --> 00:00:33.220
+Your role is to explore the custom agent approach,
+
+12
+00:00:33.389 --> 00:00:37.349
+where you will build a custom agent using the open source agent development kit,
+
+13
+00:00:37.470 --> 00:00:38.150
+ADK.
+
+14
+00:00:38.950 --> 00:00:42.209
+You will learn the fundamental protocols that govern agent architecture,
+
+15
+00:00:42.470 --> 00:00:45.430
+using the model context protocol to securely connect
+
+16
+00:00:45.430 --> 00:00:48.509
+your agent to tools like the internal warehouse API
+
+17
+00:00:48.790 --> 00:00:51.869
+and the agent agent protocol to enable collaboration
+
+18
+00:00:51.869 --> 00:00:55.110
+and task delegation between different intelligent systems.
+
+19
+00:00:55.729 --> 00:00:57.159
+By exploring these concepts,
+
+20
+00:00:57.209 --> 00:01:01.279
+you can solve proprietary business problems and build secure production grade
+
+21
+00:01:01.279 --> 00:01:04.709
+agents that extend automation to every corner of symbol retail.

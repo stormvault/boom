@@ -1,0 +1,133 @@
+WEBVTT
+
+0
+00:00:00.500 --> 00:00:06.639
+Giving an AI hands to execute tasks requires a zero trust security mindset.
+
+1
+00:00:06.900 --> 00:00:10.529
+You must apply the same cloud security hygiene to these non-human
+
+2
+00:00:10.529 --> 00:00:14.460
+actors as you would to any highly privileged human administrator.
+
+3
+00:00:16.100 --> 00:00:21.200
+The principle of least privilege applies equally to machines and humans.
+
+4
+00:00:21.569 --> 00:00:22.549
+To enforce this,
+
+5
+00:00:22.770 --> 00:00:29.389
+you must restrict the agent to the specific roles slash MCP.tool user IAM role.
+
+6
+00:00:29.690 --> 00:00:32.389
+This ensures that even if an agent is compromised,
+
+7
+00:00:32.569 --> 00:00:36.430
+it cannot pivot into administrative control over your cloud environment.
+
+8
+00:00:38.169 --> 00:00:39.720
+At the enterprise scale,
+
+9
+00:00:39.900 --> 00:00:42.459
+leadership requires an emergency brake,
+
+10
+00:00:42.650 --> 00:00:44.680
+a single global control
+
+11
+00:00:44.819 --> 00:00:48.919
+to instantly halt automated actions if an incident goes sideways.
+
+12
+00:00:50.630 --> 00:00:51.810
+Google Cloud
+
+13
+00:00:52.020 --> 00:00:54.069
+organization policies provide the ultimate
+
+14
+00:00:54.069 --> 00:00:56.299
+fail-safe for your agentic deployments.
+
+15
+00:00:56.669 --> 00:01:00.150
+By deploying a preconfigured global policy that restricts
+
+16
+00:01:00.150 --> 00:01:03.509
+MCP service usage across your Google Cloud environment,
+
+17
+00:01:03.750 --> 00:01:06.050
+you instantly pull the plug if necessary.
+
+18
+00:01:07.889 --> 00:01:08.430
+Next,
+
+19
+00:01:08.569 --> 00:01:10.680
+let's focus on perimeter defense.
+
+20
+00:01:11.089 --> 00:01:15.989
+The remote model context protocol endpoint is a highly privileged front door
+
+21
+00:01:15.989 --> 00:01:20.790
+that must be shielded from the public internet using robust network controls.
+
+22
+00:01:21.250 --> 00:01:23.519
+IAM is not enough on its own.
+
+23
+00:01:23.889 --> 00:01:26.669
+Defense in depth requires network controls.
+
+24
+00:01:28.370 --> 00:01:32.629
+By wrapping the remote MCP endpoint in cloud armor policies,
+
+25
+00:01:32.809 --> 00:01:37.870
+you enforce strict IP allow listing and web application firewall protections.
+
+26
+00:01:38.209 --> 00:01:40.690
+This ensures that even if credentials leak,
+
+27
+00:01:40.849 --> 00:01:45.150
+an attacker cannot reach the API from an unauthorized IP address.
+
+28
+00:01:45.730 --> 00:01:47.669
+By mastering these governance layers,
+
+29
+00:01:47.889 --> 00:01:50.790
+you can deploy autonomous agents with confidence,
+
+30
+00:01:51.029 --> 00:01:52.959
+knowing you have secured the identity,
+
+31
+00:01:53.129 --> 00:01:53.989
+the environment,
+
+32
+00:01:54.199 --> 00:01:55.569
+and the network perimeter.

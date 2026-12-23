@@ -1,0 +1,133 @@
+WEBVTT
+
+0
+00:00:00.340 --> 00:00:02.369
+The Symbol Group need a reliable,
+
+1
+00:00:02.460 --> 00:00:05.480
+scalable solution for data quality assurance.
+
+2
+00:00:05.690 --> 00:00:07.219
+As lead data engineer,
+
+3
+00:00:07.360 --> 00:00:10.630
+your focus is on building a clean and trusted user table.
+
+4
+00:00:11.100 --> 00:00:15.319
+To optimize performance and avoid reprocessing all historical data daily,
+
+5
+00:00:15.539 --> 00:00:18.000
+you've decided to build this table incrementally.
+
+6
+00:00:18.219 --> 00:00:19.959
+It's the right move for efficiency,
+
+7
+00:00:20.100 --> 00:00:22.239
+but increases the challenge for data quality.
+
+8
+00:00:22.600 --> 00:00:23.680
+In the real world,
+
+9
+00:00:23.920 --> 00:00:25.430
+data is rarely perfect.
+
+10
+00:00:25.680 --> 00:00:26.500
+For example,
+
+11
+00:00:27.739 --> 00:00:32.189
+the user ID and email columns occasionally receive null or duplicate records.
+
+12
+00:00:32.680 --> 00:00:34.900
+If this corrupted data flows downstream,
+
+13
+00:00:35.020 --> 00:00:36.639
+it's not just a minor bug,
+
+14
+00:00:36.759 --> 00:00:40.759
+it will break critical BI dashboards and compromise your company's insights.
+
+15
+00:00:41.459 --> 00:00:44.419
+Data quality assurance isn't just a nice to have,
+
+16
+00:00:44.619 --> 00:00:48.799
+it's essential to ensuring the integrity of your entire data ecosystem.
+
+17
+00:00:49.020 --> 00:00:53.500
+You need a way to stop bad data in its tracks before it reaches your stakeholders.
+
+18
+00:00:53.779 --> 00:00:56.470
+Your solution is to use generative AI with
+
+19
+00:00:56.514 --> 00:00:58.944
+The data engineering agent in Google Cloud.
+
+20
+00:00:59.224 --> 00:01:01.465
+By using a single natural language prompt,
+
+21
+00:01:01.634 --> 00:01:05.025
+you can instruct the data engineering agent to automate the process.
+
+22
+00:01:05.205 --> 00:01:09.175
+The agent generates the incremental table definition and more importantly,
+
+23
+00:01:09.394 --> 00:01:11.654
+automatically integrates data form assertions.
+
+24
+00:01:12.230 --> 00:01:15.360
+By enforcing uniqueness on user ID and non-null
+
+25
+00:01:15.360 --> 00:01:17.660
+constraints on email at the point of creation,
+
+26
+00:01:17.790 --> 00:01:19.489
+you build a self-healing pipeline.
+
+27
+00:01:19.669 --> 00:01:22.739
+You've moved from reactive fixing to proactive engineering,
+
+28
+00:01:22.940 --> 00:01:23.930
+all with one prompt.
+
+29
+00:01:24.059 --> 00:01:27.129
+It's important to know that this example is for user data.
+
+30
+00:01:27.389 --> 00:01:31.430
+You will likely need other configurations for other databases or tables,
+
+31
+00:01:31.629 --> 00:01:34.309
+which contain different data and data types.
+
+32
+00:01:34.510 --> 00:01:37.110
+This is an example of just one type of pipeline.

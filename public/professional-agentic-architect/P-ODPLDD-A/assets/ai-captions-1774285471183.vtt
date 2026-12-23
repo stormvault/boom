@@ -1,0 +1,101 @@
+WEBVTT
+
+0
+00:00:00.379 --> 00:00:03.380
+Symbol Retail's digital ecosystem generates massive
+
+1
+00:00:03.380 --> 00:00:05.340
+volumes of click stream logs.
+
+2
+00:00:05.860 --> 00:00:08.899
+These logs are stored as deeply nested JSON objects,
+
+3
+00:00:09.060 --> 00:00:11.760
+capturing every user interaction across the platform.
+
+4
+00:00:11.979 --> 00:00:13.539
+While Big Query is powerful,
+
+5
+00:00:13.699 --> 00:00:15.899
+the depth and scale of these nested user event
+
+6
+00:00:15.899 --> 00:00:19.250
+arrays makes standard SQL parsing inefficient and costly.
+
+7
+00:00:19.459 --> 00:00:22.280
+To power the next generation machine learning features,
+
+8
+00:00:22.379 --> 00:00:24.979
+you need a high performance distributed solution.
+
+9
+00:00:25.379 --> 00:00:26.569
+As the data engineer,
+
+10
+00:00:26.659 --> 00:00:29.780
+your goal is to transition this logic to data proc serverless.
+
+11
+00:00:30.040 --> 00:00:33.779
+You need to develop a scalable PySpark script that flattens these complex
+
+12
+00:00:33.779 --> 00:00:36.900
+arrays and utilizes regular expression-based filtering
+
+13
+00:00:36.900 --> 00:00:38.799
+to eliminate non-human bot traffic.
+
+14
+00:00:39.439 --> 00:00:43.639
+Rather than writing hundreds of lines of boilerplate Spark code manually,
+
+15
+00:00:43.840 --> 00:00:45.790
+you will use Gemini Code Assist.
+
+16
+00:00:46.040 --> 00:00:48.830
+Your goal is to instantly generate a production ready,
+
+17
+00:00:48.959 --> 00:00:51.919
+scalable PySpark script for Dataroc serverless
+
+18
+00:00:51.919 --> 00:00:54.389
+that handles this distributed transformation logic.
+
+19
+00:00:54.639 --> 00:00:58.069
+By providing the JSON schema and your transformation requirements,
+
+20
+00:00:58.240 --> 00:01:01.939
+Gemini helps you instantly generate production ready PiSpark code.
+
+21
+00:01:02.549 --> 00:01:05.430
+By integrating Gemini into your engineering workflow,
+
+22
+00:01:05.589 --> 00:01:07.550
+you can accelerate the path from raw,
+
+23
+00:01:07.730 --> 00:01:08.849
+messy logs to clean,
+
+24
+00:01:09.150 --> 00:01:11.449
+ML ready data sets at petabyte scale.

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient-2);
+      }
+
+      .cls-2 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-3 {
+        isolation: isolate;
+      }
+
+      .cls-4 {
+        stroke: #e8f0fe;
+        stroke-miterlimit: 10;
+        stroke-width: .91px;
+      }
+
+      .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-6 {
+        fill: #e8f0fe;
+      }
+
+      .cls-5 {
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2.4px;
+      }
+
+      .cls-7 {
+        fill: #fbc730;
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient);
+        mix-blend-mode: multiply;
+        opacity: .52;
+      }
+
+      .cls-9 {
+        mix-blend-mode: soft-light;
+      }
+
+      .cls-10 {
+        fill: #bdc1c6;
+      }
+
+      .cls-11 {
+        fill: #dadce0;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="149.66" cy="123.95" fx="149.66" fy="123.95" r="85.02" gradientUnits="userSpaceOnUse">
+      <stop offset=".02" stop-color="#fff"/>
+      <stop offset=".1" stop-color="#fff" stop-opacity=".97"/>
+      <stop offset=".21" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset=".34" stop-color="#fff" stop-opacity=".78"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".61"/>
+      <stop offset=".63" stop-color="#fff" stop-opacity=".4"/>
+      <stop offset=".79" stop-color="#fff" stop-opacity=".14"/>
+      <stop offset=".87" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient" x1="142.1" y1="128.93" x2="99.34" y2="168.71" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fabb05" stop-opacity="0"/>
+      <stop offset=".1" stop-color="#fabb05" stop-opacity=".02"/>
+      <stop offset=".23" stop-color="#fabb05" stop-opacity=".08"/>
+      <stop offset=".36" stop-color="#fabb05" stop-opacity=".18"/>
+      <stop offset=".51" stop-color="#fabb05" stop-opacity=".32"/>
+      <stop offset=".66" stop-color="#fabb05" stop-opacity=".5"/>
+      <stop offset=".82" stop-color="#fabb05" stop-opacity=".72"/>
+      <stop offset=".98" stop-color="#fabb05" stop-opacity=".97"/>
+      <stop offset="1" stop-color="#fabb05"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient-2" cx="142.74" cy="210.2" fx="142.74" fy="210.2" r="35.08" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9aa0a6" stop-opacity="0"/>
+      <stop offset=".19" stop-color="#9aa0a6" stop-opacity=".05"/>
+      <stop offset=".48" stop-color="#9aa0a6" stop-opacity=".18"/>
+      <stop offset=".84" stop-color="#9aa0a6" stop-opacity=".39"/>
+      <stop offset="1" stop-color="#9aa0a6" stop-opacity=".5"/>
+    </radialGradient>
+  </defs>
+  <g class="cls-3">
+    <g id="graphics">
+      <rect class="cls-6" x="0" width="1440" height="300" rx="50" ry="50"/>
+      <g>
+        <g class="cls-9">
+          <circle class="cls-2" cx="149.66" cy="123.06" r="85.27"/>
+        </g>
+        <g>
+          <path class="cls-7" d="M201.62,123.83c0-29.6-24.91-53.38-54.91-51.52-26.16,1.62-47.26,23.25-48.29,49.44-.57,14.56,4.89,27.84,14.09,37.56,8.03,8.48,12.8,19.51,12.8,31.18v11.88h49.38v-11.88c0-11.72,4.86-22.76,12.89-31.29,8.7-9.24,14.04-21.69,14.04-35.39Z"/>
+          <path class="cls-8" d="M136.37,202.38v-22.95c0-11.67-4.77-22.71-12.8-31.18-9.2-9.71-14.66-23-14.09-37.56.41-10.55,4.09-20.36,10.03-28.42-12.27,9.07-20.46,23.41-21.09,39.48-.57,14.56,4.89,27.84,14.09,37.56,8.03,8.48,12.8,19.51,12.8,31.18v11.88h11.06Z"/>
+          <path class="cls-5" d="M156.72,200.16v-42.09s0-14.7,0-19.78c0-9.91,2.79-15.29,9.91-13.44,6.18,1.6,9.89,12.74,3.35,20.63-6.54,7.88-33.42,7.88-39.96,0-6.54-7.88-2.82-19.02,3.35-20.63,7.12-1.85,9.91,4.65,9.91,13.44,0,5.08,0,19.78,0,19.78v42.09"/>
+          <path class="cls-10" d="M135.36,213.01c0,8.16,6.62,14.78,14.78,14.78s14.78-6.62,14.78-14.78"/>
+          <g>
+            <path class="cls-11" d="M174.77,196.49v13.51c0,5.75-4.66,10.4-10.4,10.4h-28.67c-5.75,0-10.4-4.65-10.4-10.4v-13.51h49.46Z"/>
+            <path class="cls-1" d="M142.79,220.4h-7.08c-5.75,0-10.4-4.65-10.4-10.4v-13.51h11.06v12.55c0,4.82,2.56,9.04,6.41,11.36Z"/>
+          </g>
+        </g>
+        <rect class="cls-4" width="300" height="300"/>
+      </g>
+    </g>
+  </g>
+</svg>

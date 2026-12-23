@@ -1,0 +1,189 @@
+WEBVTT
+
+0
+00:00:00.639 --> 00:00:03.720
+You are now transitioning from theory to practice.
+
+1
+00:00:03.960 --> 00:00:07.860
+You can now start implementing your dynamic investigation methodology.
+
+2
+00:00:09.699 --> 00:00:12.689
+Imagine a secops Plink RDP alert triggers
+
+3
+00:00:12.689 --> 00:00:15.159
+simultaneously with a security command center,
+
+4
+00:00:15.289 --> 00:00:16.540
+SEC finding,
+
+5
+00:00:16.729 --> 00:00:20.469
+indicating the affected VM has an overly permissive firewall rule.
+
+6
+00:00:20.649 --> 00:00:21.090
+For example,
+
+7
+00:00:21.170 --> 00:00:28.989
+port 3389 open to 0.0.0.0/0. But an alert is rarely the complete story.
+
+8
+00:00:29.159 --> 00:00:30.899
+The problem is silo data.
+
+9
+00:00:31.049 --> 00:00:34.529
+A secops alert lives separately from an SEC posture finding.
+
+10
+00:00:36.459 --> 00:00:36.889
+However,
+
+11
+00:00:37.110 --> 00:00:39.830
+the agent natively leverages entity stitching,
+
+12
+00:00:39.990 --> 00:00:41.810
+bringing these disparate signals together,
+
+13
+00:00:42.189 --> 00:00:44.830
+automatically correlating the SEC ops telemetry with
+
+14
+00:00:44.830 --> 00:00:47.549
+the SCC posture finding to provide a
+
+15
+00:00:47.549 --> 00:00:51.650
+complete attack path in a unified view of the threat and the vulnerability.
+
+16
+00:00:52.229 --> 00:00:54.419
+Let's watch the alert triage and
+
+17
+00:00:54.419 --> 00:00:56.500
+investigation agent handle a real-world scenario,
+
+18
+00:00:56.740 --> 00:00:59.189
+plink RDP tunneling to an external IP.
+
+19
+00:01:00.810 --> 00:01:06.120
+A high stakes time sensitive alert like Plink RDP tunneling just fired.
+
+20
+00:01:06.540 --> 00:01:10.139
+A plan would normally take an analyst 30 minutes to whiteboard,
+
+21
+00:01:10.540 --> 00:01:13.019
+but observe how the agent formulates it in
+
+22
+00:01:13.019 --> 00:01:17.080
+an instant by dynamically generating its investigation plan,
+
+23
+00:01:17.250 --> 00:01:18.099
+executing it,
+
+24
+00:01:18.290 --> 00:01:23.059
+and delivering a true or false positive verdict based on Mandiant best practices.
+
+25
+00:01:23.919 --> 00:01:27.389
+The agent handles the heavy lifting of syntax generation,
+
+26
+00:01:27.889 --> 00:01:30.309
+eliminating the universal pain point of
+
+27
+00:01:30.309 --> 00:01:33.110
+manual query writing and obfuscation decoding.
+
+28
+00:01:33.309 --> 00:01:35.949
+You are no longer fighting syntax errors.
+
+29
+00:01:36.089 --> 00:01:39.629
+You focus purely on the semantics and intent of the attack.
+
+30
+00:01:41.279 --> 00:01:44.400
+The power of the triage agent is its flexibility.
+
+31
+00:01:44.580 --> 00:01:46.379
+It relies on dynamic reasoning,
+
+32
+00:01:46.540 --> 00:01:48.639
+not static predefined steps.
+
+33
+00:01:48.900 --> 00:01:51.690
+This allows it to adapt instantly to novel threats
+
+34
+00:01:51.690 --> 00:01:55.860
+and subtle TTP changes without requiring constant playbook updates.
+
+35
+00:01:56.959 --> 00:01:58.790
+Context is everything.
+
+36
+00:01:59.080 --> 00:02:01.839
+The agent's ability to automatically generate
+
+37
+00:02:01.839 --> 00:02:04.279
+processed trees and cross-correlate alerts with
+
+38
+00:02:04.279 --> 00:02:07.760
+posture findings provides immediate visual situational
+
+39
+00:02:07.760 --> 00:02:10.520
+awareness that drastically speeds up comprehension.
+
+40
+00:02:12.330 --> 00:02:16.360
+The workflow comes full circle back to the agent supervisor.
+
+41
+00:02:16.589 --> 00:02:21.429
+This is the critical decision point where you review the AI's final conclusions.
+
+42
+00:02:21.639 --> 00:02:23.699
+The case summary and confidence score
+
+43
+00:02:23.820 --> 00:02:26.119
+give you a clear bottom line assessment.
+
+44
+00:02:27.990 --> 00:02:31.750
+But the final authorization always remains with you.
+
+45
+00:02:31.990 --> 00:02:33.779
+You are validating the evidence,
+
+46
+00:02:34.029 --> 00:02:36.250
+not just blindly accepting the verdict.
