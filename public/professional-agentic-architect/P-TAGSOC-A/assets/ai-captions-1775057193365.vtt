@@ -1,0 +1,685 @@
+WEBVTT
+
+0
+00:00:00.409 --> 00:00:04.570
+The shift to autonomous security begins with engineering rigor,
+
+1
+00:00:04.769 --> 00:00:07.650
+and that means teaching the AI how to behave.
+
+2
+00:00:09.380 --> 00:00:13.939
+Let's now focus on the Agentic SOC Runbooks repository that provides
+
+3
+00:00:13.939 --> 00:00:16.780
+security operations runbooks and role-based guides
+
+4
+00:00:16.780 --> 00:00:19.659
+for AI assisted cybersecurity workflows.
+
+5
+00:00:20.000 --> 00:00:23.159
+Built by and for enterprise security teams.
+
+6
+00:00:23.379 --> 00:00:25.979
+This project standardizes incident response procedures.
+
+7
+00:00:26.284 --> 00:00:30.075
+and threat analysis workflows across multiple AI platforms,
+
+8
+00:00:30.305 --> 00:00:31.065
+including Cloud,
+
+9
+00:00:31.235 --> 00:00:31.745
+Gemini,
+
+10
+00:00:31.854 --> 00:00:32.645
+and Klein.
+
+11
+00:00:32.974 --> 00:00:38.104
+It equips LLMs with specialized context and cognitive tools to perform complex
+
+12
+00:00:38.104 --> 00:00:40.224
+security investigations with the same rigor
+
+13
+00:00:40.224 --> 00:00:42.825
+and consistency as experienced analysts.
+
+14
+00:00:44.430 --> 00:00:48.840
+A well-defined persona is the foundation of a predictable agent.
+
+15
+00:00:49.240 --> 00:00:51.080
+Before assigning a single task,
+
+16
+00:00:51.279 --> 00:00:54.080
+you must establish the agent's role and connect
+
+17
+00:00:54.080 --> 00:00:57.580
+your development environment to the remote model context protocol
+
+18
+00:00:57.919 --> 00:00:58.959
+or MCP.
+
+19
+00:00:59.880 --> 00:01:02.590
+There are a range of security role definitions,
+
+20
+00:01:02.869 --> 00:01:03.180
+including
+
+21
+00:01:03.520 --> 00:01:04.519
+SOC analysts,
+
+22
+00:01:04.620 --> 00:01:06.019
+tiers 1 through 3,
+
+23
+00:01:06.440 --> 00:01:07.319
+threat hunters,
+
+24
+00:01:07.639 --> 00:01:08.870
+incident responders,
+
+25
+00:01:09.279 --> 00:01:10.680
+CTI researchers,
+
+26
+00:01:11.199 --> 00:01:12.379
+security engineers,
+
+27
+00:01:12.599 --> 00:01:13.199
+and more.
+
+28
+00:01:14.809 --> 00:01:15.330
+Next,
+
+29
+00:01:15.449 --> 00:01:17.800
+you need a clear language of instruction.
+
+30
+00:01:18.209 --> 00:01:22.389
+Forget feeding an agent a fifty-page human incident response plan.
+
+31
+00:01:22.849 --> 00:01:25.430
+You must separate high-level strategy,
+
+32
+00:01:25.650 --> 00:01:26.589
+the IRP,
+
+33
+00:01:26.970 --> 00:01:29.330
+from machine-executable instructions,
+
+34
+00:01:29.610 --> 00:01:30.709
+the tightly scoped,
+
+35
+00:01:30.809 --> 00:01:33.430
+markdown-based tactical runbooks.
+
+36
+00:01:33.970 --> 00:01:37.230
+IRPs are comprehensive end to end strategies
+
+37
+00:01:37.389 --> 00:01:39.519
+for tasks including malware incidents,
+
+38
+00:01:39.690 --> 00:01:40.680
+phishing attacks,
+
+39
+00:01:40.809 --> 00:01:41.610
+ransomware,
+
+40
+00:01:41.690 --> 00:01:43.069
+and compromised accounts.
+
+41
+00:01:43.510 --> 00:01:45.949
+And tactical runbooks are step by step
+
+42
+00:01:45.949 --> 00:01:49.050
+procedural guides for tasks like alert triage,
+
+43
+00:01:49.230 --> 00:01:51.339
+IOC enrichment and investigation,
+
+44
+00:01:51.709 --> 00:01:52.419
+threat hunting,
+
+45
+00:01:52.589 --> 00:01:53.540
+incident response,
+
+46
+00:01:53.709 --> 00:01:54.629
+and case management.
+
+47
+00:01:56.349 --> 00:02:01.220
+Here you can observe how the agentic SOC runbooks repository is structured,
+
+48
+00:02:01.510 --> 00:02:02.989
+where you have your rules bank,
+
+49
+00:02:03.110 --> 00:02:05.510
+which contains the personas and runbooks,
+
+50
+00:02:05.809 --> 00:02:07.349
+including the procedure components,
+
+51
+00:02:07.470 --> 00:02:09.258
+IRPs and guidelines.
+
+52
+00:02:09.669 --> 00:02:11.059
+Alongside the rules bank,
+
+53
+00:02:11.270 --> 00:02:13.350
+you have generated security reports,
+
+54
+00:02:13.509 --> 00:02:15.410
+MCP server implementations,
+
+55
+00:02:15.429 --> 00:02:16.850
+and configuration files.
+
+56
+00:02:18.589 --> 00:02:22.190
+Security teams can use this repository to standardize and
+
+57
+00:02:22.190 --> 00:02:26.619
+document your security operations procedures for AI assisted workflows.
+
+58
+00:02:27.070 --> 00:02:30.029
+Developers can only edit in the rules bank directory.
+
+59
+00:02:30.190 --> 00:02:33.830
+They can never edit files through the SIM links in AI tool directories,
+
+60
+00:02:34.059 --> 00:02:37.729
+and they can use the provided Python scripts for configuration if needed.
+
+61
+00:02:38.229 --> 00:02:39.550
+And for AI assistance,
+
+62
+00:02:39.710 --> 00:02:42.270
+the SIM-linked rules bank directory in each tool's
+
+63
+00:02:42.270 --> 00:02:45.490
+configuration folder provides access to all personas,
+
+64
+00:02:45.710 --> 00:02:46.190
+runbooks,
+
+65
+00:02:46.270 --> 00:02:47.190
+and documentation.
+
+66
+00:02:48.990 --> 00:02:51.369
+This project is designed to work with
+
+67
+00:02:51.550 --> 00:02:52.809
+Chronicle SIM,
+
+68
+00:02:53.490 --> 00:02:54.350
+SOR platforms,
+
+69
+00:02:54.759 --> 00:02:56.350
+Google Threat intelligence,
+
+70
+00:02:56.910 --> 00:02:58.300
+security command center,
+
+71
+00:02:58.589 --> 00:03:00.970
+and various MCP tools.
+
+72
+00:03:02.669 --> 00:03:06.910
+This repository is designed to work with 3 AI coding assistants.
+
+73
+00:03:07.309 --> 00:03:10.729
+Cloud code uses the cloud directory for configuration.
+
+74
+00:03:11.419 --> 00:03:15.509
+It reads context from .cloud/rulesbanksimlink.
+
+75
+00:03:15.910 --> 00:03:19.770
+You can refer to cloud.md for cloud-specific guidance.
+
+76
+00:03:20.350 --> 00:03:23.850
+Klein uses the dot Klein rules directory for configuration,
+
+77
+00:03:24.229 --> 00:03:28.169
+reads context from dot Klein rules/rusbanksimlink,
+
+78
+00:03:28.470 --> 00:03:31.149
+and follows the same runbook and persona system.
+
+79
+00:03:32.020 --> 00:03:35.740
+Gemini CLI uses the Gemini directory for configuration
+
+80
+00:03:35.979 --> 00:03:37.199
+and reads context from.
+
+81
+00:03:37.580 --> 00:03:39.580
+Gemini/rusbanksimlink.
+
+82
+00:03:40.059 --> 00:03:43.699
+You can refer to Gemini.md for Gemini-specific guidance,
+
+83
+00:03:44.020 --> 00:03:46.820
+and it is compatible with the same documentation structure.
+
+84
+00:03:48.330 --> 00:03:50.679
+To get started quickly with AI tools,
+
+85
+00:03:50.770 --> 00:03:51.970
+you simply need to
+
+86
+00:03:52.210 --> 00:03:53.759
+clone the repository.
+
+87
+00:03:54.130 --> 00:03:56.229
+The SIM links should already be set up.
+
+88
+00:03:56.369 --> 00:03:58.229
+You just need to verify they exist.
+
+89
+00:03:58.649 --> 00:04:00.000
+If SIM links are missing,
+
+90
+00:04:00.289 --> 00:04:01.410
+create them manually.
+
+91
+00:04:02.960 --> 00:04:06.160
+The project uses a SIM link-based system to share
+
+92
+00:04:06.160 --> 00:04:09.309
+the same content across all three AI tools,
+
+93
+00:04:09.679 --> 00:04:10.639
+master content,
+
+94
+00:04:10.919 --> 00:04:11.979
+all documentation,
+
+95
+00:04:12.110 --> 00:04:12.679
+personas,
+
+96
+00:04:12.740 --> 00:04:15.080
+and runbooks are maintained in Rus Bank.
+
+97
+00:04:15.669 --> 00:04:16.339
+SIM links,
+
+98
+00:04:16.519 --> 00:04:20.858
+each AI tool's configuration directory contains a SIM link to Rules Bank,
+
+99
+00:04:21.238 --> 00:04:22.660
+and the benefits include
+
+100
+00:04:22.859 --> 00:04:25.200
+a single source of truth for all content,
+
+101
+00:04:25.600 --> 00:04:28.380
+updates automatically propagate to all AI tools,
+
+102
+00:04:28.559 --> 00:04:31.480
+and there is no duplication or synchronization needed.
+
+103
+00:04:33.239 --> 00:04:36.339
+There are a selection of configuration scripts available,
+
+104
+00:04:36.640 --> 00:04:37.299
+including
+
+105
+00:04:38.029 --> 00:04:39.690
+setpera rules.pi,
+
+106
+00:04:40.049 --> 00:04:42.630
+which enables you to configure active personas.
+
+107
+00:04:42.839 --> 00:04:43.399
+For legacy,
+
+108
+00:04:43.440 --> 00:04:45.290
+you may need updates for new structure.
+
+109
+00:04:46.570 --> 00:04:48.269
+SimL commonsteps.pi,
+
+110
+00:04:48.700 --> 00:04:51.160
+where you can manage common step SIM links,
+
+111
+00:04:51.579 --> 00:04:52.040
+and
+
+112
+00:04:52.250 --> 00:04:54.630
+configure MCPtools.pi,
+
+113
+00:04:55.059 --> 00:04:57.959
+where you can configure MCP tools for cloud desktop.
+
+114
+00:04:59.630 --> 00:05:00.149
+Next,
+
+115
+00:05:00.299 --> 00:05:05.149
+let's explore some realistic prompts that invoke various security runbooks.
+
+116
+00:05:05.470 --> 00:05:09.489
+All examples use real data extracted from the reports directory.
+
+117
+00:05:10.109 --> 00:05:11.709
+These examples demonstrate how to
+
+118
+00:05:11.709 --> 00:05:15.369
+invoke runbooks with specific actionable intelligence
+
+119
+00:05:15.510 --> 00:05:18.549
+that mirrors real security operation scenarios.
+
+120
+00:05:20.269 --> 00:05:21.670
+Alert triage.
+
+121
+00:05:21.869 --> 00:05:24.820
+The case involves repeated authentication failures.
+
+122
+00:05:25.190 --> 00:05:28.869
+Check for duplicate cases and perform initial entity enrichment.
+
+123
+00:05:29.600 --> 00:05:30.799
+IOC enrichment,
+
+124
+00:05:31.519 --> 00:05:34.519
+threat intelligence analysis and SIM correlation for a
+
+125
+00:05:34.519 --> 00:05:36.679
+domain which was flagged in the environment.
+
+126
+00:05:37.630 --> 00:05:38.489
+Case investigation.
+
+127
+00:05:39.429 --> 00:05:42.829
+This is a critical priority case involving PowerShell attacks,
+
+128
+00:05:43.190 --> 00:05:45.519
+potential data exfiltration via BigQuery,
+
+129
+00:05:45.619 --> 00:05:47.709
+and Google Cloud exploitation attempts.
+
+130
+00:05:49.399 --> 00:05:51.140
+Detection rule analysis
+
+131
+00:05:51.399 --> 00:05:52.739
+for rule validation,
+
+132
+00:05:52.829 --> 00:05:54.239
+tuning recommendations,
+
+133
+00:05:54.290 --> 00:05:56.750
+and analysis of recent detections.
+
+134
+00:05:57.149 --> 00:05:58.220
+Threat hunting.
+
+135
+00:05:58.589 --> 00:06:01.000
+These IPs are associated with a malicious
+
+136
+00:06:01.000 --> 00:06:04.579
+domain and need comprehensive SIEM analysis.
+
+137
+00:06:04.920 --> 00:06:06.940
+This follows the case investigation.
+
+138
+00:06:07.799 --> 00:06:09.100
+Malware triage.
+
+139
+00:06:09.480 --> 00:06:13.040
+Perform a malware triage for the same obfuscation incident.
+
+140
+00:06:14.850 --> 00:06:16.850
+Suspicious login analysis.
+
+141
+00:06:17.059 --> 00:06:18.649
+This is related to a case with
+
+142
+00:06:18.649 --> 00:06:22.290
+multiple failed logins followed by successful logins.
+
+143
+00:06:22.570 --> 00:06:23.790
+Incident response.
+
+144
+00:06:24.130 --> 00:06:27.200
+Evidence includes PowerShell execution with obfuscation
+
+145
+00:06:27.200 --> 00:06:30.559
+techniques and potential privilege escalation attempts,
+
+146
+00:06:30.730 --> 00:06:32.480
+cloud security analysis.
+
+147
+00:06:32.730 --> 00:06:38.010
+Focus on the DLP context and Google Drive data movement patterns detected by SEC.
+
+148
+00:06:39.510 --> 00:06:41.320
+Endpoint isolation,
+
+149
+00:06:41.630 --> 00:06:43.549
+when the system is compromised with
+
+150
+00:06:43.549 --> 00:06:46.850
+powershell attacks and potential malware execution,
+
+151
+00:06:47.390 --> 00:06:49.410
+and deep dive analysis,
+
+152
+00:06:50.109 --> 00:06:52.230
+include malware family associations,
+
+153
+00:06:52.709 --> 00:06:53.709
+campaign attribution,
+
+154
+00:06:53.869 --> 00:06:55.510
+and infrastructure analysis.
+
+155
+00:06:57.369 --> 00:07:00.440
+This is where agentic orchestration shines.
+
+156
+00:07:00.799 --> 00:07:05.019
+Imagine a public bucket exposure flags in security command center.
+
+157
+00:07:05.309 --> 00:07:06.940
+Instead of manual pivoting,
+
+158
+00:07:07.119 --> 00:07:12.559
+a cross-domain runbook seamlessly passes context from that SEC posture finding
+
+159
+00:07:12.559 --> 00:07:15.920
+to an identity investigation in secops to find the culprit.
+
+160
+00:07:17.429 --> 00:07:21.089
+Agentic AI doesn't just accelerate threat detection,
+
+161
+00:07:21.269 --> 00:07:23.850
+it accelerates platform modernization.
+
+162
+00:07:24.190 --> 00:07:27.089
+The SPL rule translator acts as a bridge,
+
+163
+00:07:27.269 --> 00:07:31.730
+eliminating the friction of manually rewriting decades of legacy code
+
+164
+00:07:31.880 --> 00:07:35.649
+and allowing teams to rapidly adopt modern YaraL logic.
+
+165
+00:07:37.350 --> 00:07:38.019
+Finally,
+
+166
+00:07:38.269 --> 00:07:41.769
+deploying run books requires absolute confidence.
+
+167
+00:07:42.029 --> 00:07:44.420
+You must test without the breach.
+
+168
+00:07:44.790 --> 00:07:47.989
+The detection coverage analyst empowers you to proactively
+
+169
+00:07:47.989 --> 00:07:52.049
+validate your custom YaraL rules against synthetic attacks,
+
+170
+00:07:52.239 --> 00:07:55.750
+guaranteeing your logic triggers exactly when you need it to.

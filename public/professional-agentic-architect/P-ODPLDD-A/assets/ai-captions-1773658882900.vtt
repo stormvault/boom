@@ -1,0 +1,45 @@
+WEBVTT
+
+0
+00:00:00.200 --> 00:00:02.890
+The digital overhaul at Symbol Retail requires
+
+1
+00:00:02.890 --> 00:00:05.510
+the immediate standardization of the data platform.
+
+2
+00:00:05.969 --> 00:00:08.310
+Your first task is to set up the core environment
+
+3
+00:00:08.539 --> 00:00:10.350
+where all processed data will reside.
+
+4
+00:00:10.689 --> 00:00:13.329
+You'll register the incoming legacy dumps of customer
+
+5
+00:00:13.329 --> 00:00:16.110
+and transaction data stored in cloud storage.
+
+6
+00:00:16.290 --> 00:00:17.909
+You need to accomplish this quickly
+
+7
+00:00:18.090 --> 00:00:20.469
+without manually creating configuration files.
+
+8
+00:00:21.479 --> 00:00:25.420
+You can use the data engineering agent to define the project architecture
+
+9
+00:00:25.559 --> 00:00:27.399
+and declare the raw source tables.
+
+10
+00:00:27.799 --> 00:00:30.639
+This helps to establish the initial data form workspace.

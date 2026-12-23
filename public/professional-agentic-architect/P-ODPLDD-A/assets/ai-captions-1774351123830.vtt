@@ -1,0 +1,137 @@
+WEBVTT
+
+0
+00:00:00.449 --> 00:00:04.510
+Welcome to your role as lead data engineer at Symbol Retail.
+
+1
+00:00:04.719 --> 00:00:08.829
+The company is migrating decades of customer and product data to BigQuery.
+
+2
+00:00:09.329 --> 00:00:11.960
+The legacy setup had many data pipeline issues,
+
+3
+00:00:12.170 --> 00:00:14.859
+leaving the downstream dashboards with outdated data.
+
+4
+00:00:15.210 --> 00:00:16.250
+For Symbol retail,
+
+5
+00:00:16.409 --> 00:00:19.850
+traditional ETL management has led to unscalable scripts,
+
+6
+00:00:19.969 --> 00:00:21.229
+brittle dependencies,
+
+7
+00:00:21.409 --> 00:00:25.069
+and an operational bottleneck that keeps mean time to recovery in hours,
+
+8
+00:00:25.329 --> 00:00:26.030
+not minutes.
+
+9
+00:00:26.930 --> 00:00:28.879
+Every unexpected schema change,
+
+10
+00:00:29.090 --> 00:00:32.279
+like a customer ID changing from an integer to a string,
+
+11
+00:00:32.529 --> 00:00:34.279
+costs time and money.
+
+12
+00:00:34.610 --> 00:00:36.349
+The solution is a mental shift.
+
+13
+00:00:36.569 --> 00:00:38.240
+As the lead data engineer,
+
+14
+00:00:38.409 --> 00:00:40.439
+you will implement autonomous workflows.
+
+15
+00:00:40.650 --> 00:00:43.790
+Your plan is to use the data engineering agent to orchestrate
+
+16
+00:00:43.790 --> 00:00:47.529
+the entire data form directed acyclic graph in natural language,
+
+17
+00:00:47.729 --> 00:00:49.889
+automatically defining project architecture,
+
+18
+00:00:50.169 --> 00:00:51.790
+dependencies and assertions.
+
+19
+00:00:52.340 --> 00:00:56.099
+For complex tasks such as filtering massive click streams,
+
+20
+00:00:56.220 --> 00:00:58.340
+you plan to use Gemini Code Assist
+
+21
+00:00:58.340 --> 00:01:01.490
+to instantly generate high performance PySpark scripts.
+
+22
+00:01:01.939 --> 00:01:03.209
+When a failure happens,
+
+23
+00:01:03.340 --> 00:01:06.639
+you want the agent to perform immediate root cause analysis,
+
+24
+00:01:06.970 --> 00:01:09.209
+identifying schema drift in seconds.
+
+25
+00:01:09.459 --> 00:01:12.599
+The goal is to generate the precise safe cast fix,
+
+26
+00:01:12.819 --> 00:01:16.400
+allowing you to restore the pipeline with selective execution in minutes.
+
+27
+00:01:17.029 --> 00:01:19.870
+You want to then audit for cost by instructing the agent
+
+28
+00:01:19.870 --> 00:01:23.379
+to enforce big query best practices like clustering and partitioning.
+
+29
+00:01:23.750 --> 00:01:27.010
+The ideal outcome is to reduce mean time to recovery.
+
+30
+00:01:27.190 --> 00:01:28.900
+The pipelines become autonomous,
+
+31
+00:01:29.069 --> 00:01:29.730
+self-healing,
+
+32
+00:01:29.739 --> 00:01:30.889
+and cost optimized.
+
+33
+00:01:31.069 --> 00:01:34.309
+It's time to stop fighting the logs and start building the future.

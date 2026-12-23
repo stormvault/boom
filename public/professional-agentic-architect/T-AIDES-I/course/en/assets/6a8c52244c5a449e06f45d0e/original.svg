@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440.5 300.9">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-2, .cls-3 {
+        isolation: isolate;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+        mix-blend-mode: multiply;
+        opacity: .5;
+      }
+
+      .cls-4 {
+        fill: #dadce0;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2.4px;
+      }
+
+      .cls-6 {
+        fill: #bdc1c6;
+      }
+
+      .cls-7 {
+        fill: #fbc730;
+      }
+
+      .cls-8 {
+        fill: #e8f0fe;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="81.62" y1="668.52" x2="47.56" y2="700.19" gradientTransform="translate(0 -541.09)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fabb05" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fabb05" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#fabb05" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#fabb05" stop-opacity=".2"/>
+      <stop offset=".5" stop-color="#fabb05" stop-opacity=".3"/>
+      <stop offset=".7" stop-color="#fabb05" stop-opacity=".5"/>
+      <stop offset=".8" stop-color="#fabb05" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fabb05"/>
+      <stop offset="1" stop-color="#fabb05"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient" cx="82.13" cy="733.25" fx="82.13" fy="733.25" r="27.93" gradientTransform="translate(0 -541.09)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9aa0a6" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#9aa0a6" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#9aa0a6" stop-opacity=".2"/>
+      <stop offset=".8" stop-color="#9aa0a6" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#9aa0a6" stop-opacity=".5"/>
+    </radialGradient>
+  </defs>
+  <g class="cls-2">
+    <g id="graphics">
+      <rect class="cls-8" x=".5" y="38.2" width="1440" height="220.1" rx="34.4" ry="34.4"/>
+      <g>
+        <path class="cls-7" d="M129,123.4c0-23.56-19.82-42.5-43.69-40.99-20.85,1.27-37.64,18.46-38.44,39.31-.48,11.62,3.9,22.12,11.22,29.92,6.37,6.76,10.19,15.52,10.19,24.83v9.47h39.31v-9.47c0-9.31,3.9-18.14,10.27-24.91,6.92-7.32,11.14-17.27,11.14-28.17h0Z"/>
+        <path class="cls-3" d="M77.03,185.87v-18.22c0-9.31-3.82-18.07-10.19-24.83-7.32-7.72-11.7-18.3-11.22-29.92.32-8.44,3.26-16.23,7.96-22.6-9.79,7.24-16.31,18.62-16.79,31.44-.48,11.62,3.9,22.12,11.22,29.92,6.37,6.76,10.19,15.52,10.19,24.83v9.47h8.83v-.08Z"/>
+        <path class="cls-5" d="M93.27,184.12v-49.26c0-7.88,2.23-12.18,7.88-10.66,4.93,1.27,7.88,10.11,2.71,16.39s-26.58,6.29-31.83,0c-5.17-6.29-2.23-15.12,2.71-16.39,5.65-1.43,7.88,3.74,7.88,10.66v49.26"/>
+        <path class="cls-6" d="M76.24,194.39c0,6.53,5.25,11.78,11.78,11.78s11.78-5.25,11.78-11.78"/>
+        <g>
+          <path class="cls-4" d="M107.59,181.18v10.74c0,4.62-3.74,8.28-8.28,8.28h-22.84c-4.62,0-8.28-3.66-8.28-8.28v-10.74h39.39,0Z"/>
+          <path class="cls-1" d="M82.13,200.28h-5.65c-4.62,0-8.28-3.66-8.28-8.28v-10.74h8.83v10.03c0,3.82,2.07,7.16,5.09,9.07h0v-.08Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

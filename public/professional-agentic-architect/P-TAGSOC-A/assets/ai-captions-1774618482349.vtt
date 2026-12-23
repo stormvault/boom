@@ -1,0 +1,129 @@
+WEBVTT
+
+0
+00:00:00.409 --> 00:00:01.389
+As engineers,
+
+1
+00:00:01.529 --> 00:00:02.990
+you know the pain points.
+
+2
+00:00:03.250 --> 00:00:07.090
+Managing local Python environments for LLMs creates friction,
+
+3
+00:00:07.199 --> 00:00:08.420
+lacks auditability,
+
+4
+00:00:08.600 --> 00:00:10.590
+and leads to maintenance nightmares.
+
+5
+00:00:10.810 --> 00:00:14.130
+You need an enterprise solution that scales reliably.
+
+6
+00:00:16.250 --> 00:00:18.950
+By shifting your scripting environments to managed
+
+7
+00:00:18.950 --> 00:00:23.059
+remote model context protocol or MCP endpoints,
+
+8
+00:00:23.129 --> 00:00:26.520
+you elevate your AI architecture to enterprise grade.
+
+9
+00:00:26.729 --> 00:00:28.209
+This gives you central governance,
+
+10
+00:00:28.309 --> 00:00:29.180
+reliability,
+
+11
+00:00:29.250 --> 00:00:32.040
+and seamless scalability without the
+
+12
+00:00:32.040 --> 00:00:34.130
+operational overhead of local infrastructure.
+
+13
+00:00:36.049 --> 00:00:38.159
+Now for the hands-on provisioning.
+
+14
+00:00:38.439 --> 00:00:40.689
+This is the moment you officially wire your
+
+15
+00:00:40.689 --> 00:00:43.069
+Google Cloud project to the agentic back end.
+
+16
+00:00:44.860 --> 00:00:49.889
+You'll utilize the GCloud CLI to enable the specific Google Cloud service.
+
+17
+00:00:50.299 --> 00:00:51.580
+With a single command,
+
+18
+00:00:51.700 --> 00:00:54.060
+your Google Cloud project is now provisioned
+
+19
+00:00:54.060 --> 00:00:56.729
+with a secure native endpoint capable of
+
+20
+00:00:56.729 --> 00:00:59.619
+interpreting tool calls from advanced LLMs and
+
+21
+00:00:59.619 --> 00:01:02.299
+bridging them directly into Google Sec Ops.
+
+22
+00:01:03.939 --> 00:01:06.809
+The security of this connection is paramount.
+
+23
+00:01:07.069 --> 00:01:12.150
+You must move beyond legacy risks like traditional long-lived API keys.
+
+24
+00:01:14.110 --> 00:01:17.019
+The modern standard for secure machine to machine
+
+25
+00:01:17.019 --> 00:01:21.540
+authentication is application default credentials or ADC.
+
+26
+00:01:23.589 --> 00:01:27.110
+Relying on ADC guarantees that your external AI
+
+27
+00:01:27.110 --> 00:01:30.010
+clients interact with your security tools securely.
+
+28
+00:01:32.139 --> 00:01:34.889
+By tying agent execution directly to
+
+29
+00:01:34.889 --> 00:01:37.720
+your established Google Cloud identity framework.
+
+30
+00:01:39.470 --> 00:01:42.550
+You eliminate the risks associated with static
+
+31
+00:01:42.550 --> 00:01:45.849
+credential leakage and ensure full auditability.
