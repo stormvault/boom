@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Buttons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 720">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4 {
+        fill: #a50e0e;
+      }
+
+      .cls-5 {
+        fill: #fce8e6;
+      }
+
+      .cls-6, .cls-7, .cls-8 {
+        isolation: isolate;
+      }
+
+      .cls-9 {
+        fill: #34a853;
+      }
+
+      .cls-10 {
+        fill: #fff;
+      }
+
+      .cls-11 {
+        fill: #ea4335;
+      }
+
+      .cls-12 {
+        fill: #dadce0;
+      }
+
+      .cls-13 {
+        mix-blend-mode: overlay;
+      }
+
+      .cls-14 {
+        fill: none;
+        stroke: #dadce0;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3.24px;
+      }
+
+      .cls-15 {
+        fill: #bdc1c6;
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-4);
+        mix-blend-mode: multiply;
+        opacity: .59;
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient);
+        opacity: .3;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="473.12" y1="-1210.22" x2="473.12" y2="-899.74" gradientTransform="translate(0 -838) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".16" stop-color="#f9f9fa"/>
+      <stop offset=".37" stop-color="#e9eaec"/>
+      <stop offset=".6" stop-color="#ced1d4"/>
+      <stop offset=".84" stop-color="#aaafb5"/>
+      <stop offset="1" stop-color="#8f959d"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="225.13" y1="-1312.34" x2="610.2" y2="-1312.34" gradientTransform="translate(0 -838) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fdd663"/>
+      <stop offset="1" stop-color="#00ab47"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="-2840.34" y1="9110.24" x2="-2289.07" y2="9110.24" gradientTransform="translate(3226.3464 -8805.3943) rotate(-148.82) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2d81f9"/>
+      <stop offset="1" stop-color="#73cb8a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="4415.13" y1="-1312.34" x2="4415.13" y2="-1020.83" gradientTransform="translate(5332.03 -838) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bdc1c6" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9aa0a6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="1048.24" y1="-1380.64" x2="1048.24" y2="-1364.19" gradientTransform="translate(.36 -839.25) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".09" stop-color="#292d33" stop-opacity="0"/>
+      <stop offset="1" stop-color="#292d33" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-6">
+    <g id="Layer_1" data-name="Layer 1">
+      <path class="cls-8" d="M615.75,178.94c-13.2-66.95-71.99-117.2-142.62-117.2-56.08,0-104.78,31.82-129.04,78.39-58.41,6.21-103.82,55.69-103.82,115.66,0,64.23,52.2,116.43,116.43,116.43h252.26c53.56,0,97.02-43.46,97.02-97.02s-39.78-92.76-90.24-96.25h0Z"/>
+      <path class="cls-3" d="M454.27,385.96c57.53-138.88-130.74-138.88-73.21,0-57.53-138.88-190.65-5.76-51.77,51.77-138.88-57.53-138.88,130.74,0,73.21-138.88,57.53-5.76,190.65,51.77,51.77-57.53,138.88,130.74,138.88,73.21,0,57.53,138.88,190.65,5.76,51.77-51.77,138.88,57.53,138.88-130.74,0-73.21,138.88-57.53,5.76-190.65-51.77-51.77h0Z"/>
+      <path class="cls-2" d="M573.01,246.72c3.44,6.45,11.42,9.18,18.41,6.15,63.19-26.67,136.27-3.18,167.97,55.88,31.72,59.17,10.74,132.88-46.35,170.85-6.38,4.19-8.56,12.4-5.07,18.79l66.19,123.49c3.83,7.13,13.13,9.52,20.5,5.15,141.05-84.51,194.86-260.91,119.56-401.28-75.26-140.43-251.87-193.32-400.34-122.57-7.65,3.68-10.91,12.82-7.08,19.95l66.19,123.49h0l-.08.13.1-.03h0Z"/>
+      <g>
+        <polygon class="cls-7" points="884.79 182.83 833.64 457.91 1000.17 474.34 884.79 182.83"/>
+        <g>
+          <g>
+            <g>
+              <rect class="cls-10" x="880.97" y="161.84" width="333.9" height="412.06" rx="29.09" ry="29.09"/>
+              <rect class="cls-12" x="880.97" y="161.84" width="333.9" height="412.06" rx="29.09" ry="29.09"/>
+              <g>
+                <rect class="cls-15" x="880.97" y="156.15" width="333.9" height="412.06" rx="29.09" ry="29.09"/>
+                <g class="cls-13">
+                  <rect class="cls-15" x="880.97" y="156.15" width="333.9" height="412.06" rx="29.09" ry="29.09"/>
+                </g>
+              </g>
+              <rect class="cls-1" x="903.68" y="525.45" width="288.41" height="16.45"/>
+              <path class="cls-10" d="M1192.17,186.21l-.09,172.42-.08,172.42c0,1.73-1.4,3.13-3.13,3.13l-282.14-.13c-1.73,0-3.13-1.41-3.13-3.14l.16-344.83c0-1.73,1.41-3.13,3.14-3.13l282.13.13c1.73,0,3.14,1.41,3.14,3.14h0Z"/>
+              <g>
+                <path class="cls-4" d="M1018.11,126.43c.3-16.54,13.96-29.71,30.49-29.41,16.54.3,29.71,13.96,29.41,30.49l-.69,37.66-59.9-1.09.69-37.66h0Z"/>
+                <g>
+                  <path class="cls-11" d="M1129.66,151.06c0-4.43-3.59-8.02-8.01-8.02l-147.31-.07c-4.43,0-8.02,3.59-8.02,8.01l-.02,29.59,163.35.08.02-29.59h0Z"/>
+                  <path class="cls-4" d="M966.3,180.58v11.59c0,1.51,1.22,2.73,2.73,2.74l157.87.08c1.51,0,2.73-1.22,2.74-2.73v-11.59l-163.34-.08h0Z"/>
+                </g>
+                <circle class="cls-5" cx="1047.99" cy="127.51" r="12.77"/>
+              </g>
+            </g>
+            <g>
+              <line class="cls-14" x1="1022.53" y1="239.08" x2="1159.19" y2="239.08"/>
+              <line class="cls-14" x1="1022.53" y1="270.57" x2="1159.19" y2="270.57"/>
+              <line class="cls-14" x1="1022.53" y1="302.06" x2="1159.19" y2="302.06"/>
+            </g>
+            <g>
+              <line class="cls-14" x1="1022.53" y1="338.88" x2="1159.19" y2="338.88"/>
+              <line class="cls-14" x1="1022.53" y1="370.37" x2="1159.19" y2="370.37"/>
+              <line class="cls-14" x1="1022.53" y1="401.86" x2="1159.19" y2="401.86"/>
+            </g>
+            <g>
+              <line class="cls-14" x1="1022.53" y1="440.3" x2="1159.19" y2="440.3"/>
+              <line class="cls-14" x1="1022.53" y1="471.79" x2="1159.19" y2="471.79"/>
+              <line class="cls-14" x1="1022.53" y1="503.28" x2="1159.19" y2="503.28"/>
+            </g>
+          </g>
+          <g>
+            <circle class="cls-9" cx="966.29" cy="259.74" r="31.39" transform="translate(555.1261 1171.9429) rotate(-80.7825)"/>
+            <path class="cls-10" d="M980.94,250.28h0c-1.02-1.02-2.68-1.02-3.71,0l-13.76,13.76c-1.02,1.02-2.68,1.02-3.71,0l-3.18-3.18c-1.02-1.02-2.68-1.02-3.71,0h0c-1.02,1.02-1.02,2.68,0,3.71l6.89,6.89c1.02,1.02,2.68,1.02,3.71,0l17.47-17.47c1.02-1.02,1.02-2.68,0-3.71Z"/>
+          </g>
+          <g>
+            <circle class="cls-9" cx="966.29" cy="370.37" r="31.39" transform="translate(445.9202 1264.8556) rotate(-80.7825)"/>
+            <path class="cls-10" d="M980.94,360.91h0c-1.02-1.02-2.68-1.02-3.71,0l-13.76,13.76c-1.02,1.02-2.68,1.02-3.71,0l-3.18-3.18c-1.02-1.02-2.68-1.02-3.71,0h0c-1.02,1.02-1.02,2.68,0,3.71l6.89,6.89c1.02,1.02,2.68,1.02,3.71,0l17.47-17.47c1.02-1.02,1.02-2.68,0-3.71Z"/>
+          </g>
+          <g>
+            <circle class="cls-9" cx="966.29" cy="474.34" r="31.39" transform="translate(343.2887 1352.175) rotate(-80.7825)"/>
+            <path class="cls-10" d="M980.94,464.88h0c-1.02-1.02-2.68-1.02-3.71,0l-13.76,13.76c-1.02,1.02-2.68,1.02-3.71,0l-3.18-3.18c-1.02-1.02-2.68-1.02-3.71,0h0c-1.02,1.02-1.02,2.68,0,3.71l6.89,6.89c1.02,1.02,2.68,1.02,3.71,0l17.47-17.47c1.02-1.02,1.02-2.68,0-3.71Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

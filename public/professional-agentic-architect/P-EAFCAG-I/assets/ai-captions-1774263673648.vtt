@@ -1,0 +1,61 @@
+WEBVTT
+
+0
+00:00:00.560 --> 00:00:01.600
+Earlier in this course,
+
+1
+00:00:01.639 --> 00:00:04.159
+you explored how function calling allows a model
+
+2
+00:00:04.159 --> 00:00:06.440
+to request specific functions to be run.
+
+3
+00:00:08.020 --> 00:00:09.060
+With function calling,
+
+4
+00:00:09.220 --> 00:00:12.520
+your system runs the functions and returns the results to the model.
+
+5
+00:00:14.159 --> 00:00:17.219
+An alternative approach is to use code execution
+
+6
+00:00:17.520 --> 00:00:20.979
+to both generate and execute code on Vertex AI.
+
+7
+00:00:21.319 --> 00:00:23.270
+Some example use cases include
+
+8
+00:00:24.559 --> 00:00:26.069
+Iteratively analyzing,
+
+9
+00:00:26.239 --> 00:00:26.670
+cleaning,
+
+10
+00:00:26.879 --> 00:00:29.219
+transforming and reshaping your data sets.
+
+11
+00:00:30.739 --> 00:00:33.659
+Preparing appropriate charts and graphs to visualize
+
+12
+00:00:33.659 --> 00:00:35.740
+data based on understanding of the data.
+
+13
+00:00:37.299 --> 00:00:37.799
+And
+
+14
+00:00:37.979 --> 00:00:40.330
+running calculations to generate responses.
