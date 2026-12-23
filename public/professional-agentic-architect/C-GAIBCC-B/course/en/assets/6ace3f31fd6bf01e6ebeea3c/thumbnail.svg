@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #eff2f7;
+      }
+
+      .cls-3 {
+        fill: #4285f4;
+      }
+
+      .cls-4 {
+        fill: #f9ab00;
+      }
+
+      .cls-5 {
+        fill: #c8ccd1;
+      }
+
+      .cls-6 {
+        fill: #dfe1e5;
+      }
+
+      .cls-7 {
+        fill: #00af57;
+      }
+
+      .cls-8 {
+        fill: #959ca5;
+      }
+
+      .cls-9 {
+        fill: #8c909b;
+      }
+
+      .cls-10 {
+        opacity: .5;
+      }
+
+      .cls-10, .cls-11 {
+        mix-blend-mode: multiply;
+      }
+
+      .cls-12 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-13 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-14 {
+        fill: #5383ec;
+      }
+
+      .cls-15 {
+        fill: #bbe2ff;
+      }
+
+      .cls-16 {
+        fill: #dcf1ff;
+      }
+
+      .cls-17 {
+        isolation: isolate;
+      }
+
+      .cls-18 {
+        fill: #9dd2ff;
+      }
+
+      .cls-19 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-20 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-21 {
+        clip-path: url(#clippath-4);
+      }
+
+      .cls-22 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-23 {
+        clip-path: url(#clippath-5);
+      }
+
+      .cls-24 {
+        fill: #34a853;
+      }
+
+      .cls-25 {
+        fill: #fff;
+      }
+
+      .cls-26 {
+        fill: #ea4335;
+      }
+
+      .cls-27 {
+        fill: #f1f3f4;
+      }
+
+      .cls-28 {
+        fill: #2c66bf;
+      }
+
+      .cls-29 {
+        fill: #c2c5ce;
+      }
+
+      .cls-30 {
+        fill: url(#linear-gradient);
+        stroke: url(#linear-gradient-2);
+        stroke-miterlimit: 10;
+        stroke-width: 3.74px;
+      }
+
+      .cls-31 {
+        fill: #9be69a;
+      }
+
+      .cls-32 {
+        fill: #3186ff;
+      }
+
+      .cls-33 {
+        fill: #9fc1f9;
+      }
+
+      .cls-34 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-35 {
+        fill: #e6eaf0;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="836.63" y1="2482.07" x2="1067.51" y2="2482.07" gradientTransform="translate(0 3122) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".37" stop-color="#d2e3fc"/>
+      <stop offset=".97" stop-color="#ceead6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="834.76" x2="1069.38" xlink:href="#linear-gradient"/>
+    <clipPath id="clippath">
+      <rect class="cls-1" x="841.63" y="310.58" width="75.64" height="173.37"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="917.26 483.95 874.02 310.58 841.63 483.95 917.26 483.95"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-3" x1="-10713.12" y1="481.69" x2="-10711.92" y2="481.69" gradientTransform="translate(1532577.8588 -68476.2352) scale(142.9825)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8f9fc"/>
+      <stop offset=".17" stop-color="#edeef2"/>
+      <stop offset=".46" stop-color="#d0d2d8"/>
+      <stop offset=".84" stop-color="#a1a4ae"/>
+      <stop offset="1" stop-color="#8c909b"/>
+    </linearGradient>
+    <clipPath id="clippath-2">
+      <path class="cls-1" d="M382.54,372.6c0,50.09,40.6,90.69,90.69,90.69s90.69-40.6,90.69-90.69-40.61-90.69-90.69-90.69-90.69,40.6-90.69,90.69h0Z"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-4" x1="-10730.46" y1="398.29" x2="-10729.68" y2="398.29" gradientTransform="translate(440704.0098 11860394.5533) rotate(90) scale(1105.2965)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#212226"/>
+      <stop offset=".1" stop-color="#2b2c30"/>
+      <stop offset=".27" stop-color="#494a4d"/>
+      <stop offset=".5" stop-color="#78797c"/>
+      <stop offset=".76" stop-color="#b9babd"/>
+      <stop offset="1" stop-color="#f8f9fc"/>
+    </linearGradient>
+    <clipPath id="clippath-3">
+      <rect class="cls-1" x="470.22" y="246.22" width="7.36" height="22.09"/>
+    </clipPath>
+    <clipPath id="clippath-4">
+      <rect class="cls-1" x="456.17" y="246.22" width="7.36" height="22.09"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <rect class="cls-1" x="482.94" y="246.22" width="7.36" height="22.09"/>
+    </clipPath>
+  </defs>
+  <g class="cls-17">
+    <g id="Layer_1" data-name="Layer 1">
+      <circle class="cls-25" cx="720" cy="500" r="500"/>
+      <path class="cls-30" d="M1051.78,567.24c-11.7-5.36-27.55,1.52-43.22,16.77-.7-16.56-5.9-28.76-15.65-33.23-11.7-5.36-27.55,1.52-43.22,16.77-.7-16.56-5.9-28.76-15.65-33.23-21.62-9.9-57.43,21.98-79.99,71.22-22.55,49.24-23.32,97.19-1.7,107.09,11.7,5.36,27.55-1.52,43.22-16.77.7,16.56,5.9,28.76,15.65,33.23,11.7,5.36,27.55-1.52,43.22-16.77.7,16.56,5.9,28.76,15.65,33.23,21.62,9.9,57.43-21.98,79.99-71.22,22.55-49.24,23.32-97.19,1.7-107.09h0Z"/>
+      <g class="cls-17">
+        <g id="Layer_1-2" data-name="Layer 1">
+          <g>
+            <g>
+              <rect class="cls-25" x="484.36" y="354.43" width="445.56" height="302.19"/>
+              <path class="cls-5" d="M948.36,666.37v-301.94c0-15.13-13.49-26.69-28.62-26.69h-427.79c-15.14,0-25.21,11.56-25.21,26.69v301.94M490.12,361.11h433.69s0,287.57,0,287.57h-433.69s0-287.57,0-287.57h0Z"/>
+              <path class="cls-8" d="M968.34,693.87c26.52,0,23.82-17.81,23.82-17.81v-9.7H421.81s0,9.7,0,9.7c0,0-.31,17.81,26.21,17.81"/>
+              <path class="cls-6" d="M741.14,672.61c3.46,0,3.11-2.33,3.11-2.33v-3.92h-74.47v3.92s-.04,2.33,3.42,2.33"/>
+            </g>
+            <rect class="cls-3" x="490.12" y="361.11" width="433.69" height="226.7"/>
+            <rect class="cls-28" x="490.12" y="361.11" width="433.69" height="26.29"/>
+            <rect class="cls-33" x="641.28" y="605.34" width="134.6" height="21.79" rx="10.89" ry="10.89"/>
+            <circle class="cls-3" cx="768.36" cy="616.24" r="12.27"/>
+          </g>
+          <g class="cls-10">
+            <g class="cls-34">
+              <g class="cls-19">
+                <rect class="cls-13" x="788.73" y="348.94" width="181.43" height="96.64" transform="translate(375.7318 1220.379) rotate(-82.8445)"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-2" d="M1047.38,483.95h-165.66c-4.26,0-7.71-3.45-7.71-7.71v-165.66c0-4.26,3.45-7.71,7.71-7.71h165.66c4.26,0,7.71,3.45,7.71,7.71v165.66c0,4.26-3.45,7.71-7.71,7.71"/>
+          <path class="cls-31" d="M924.93,362.72h79.24v-35.21h-79.24c-9.72,0-17.6,7.88-17.6,17.6s7.88,17.6,17.6,17.6"/>
+          <path class="cls-7" d="M1021.78,345.12c0,9.72-7.88,17.6-17.6,17.6s-17.6-7.88-17.6-17.6,7.88-17.6,17.6-17.6,17.6,7.88,17.6,17.6"/>
+          <path class="cls-35" d="M924.93,411.01h79.24c9.72,0,17.6-7.88,17.6-17.6s-7.88-17.6-17.6-17.6h-79.24c-9.72,0-17.6,7.88-17.6,17.6s7.88,17.6,17.6,17.6"/>
+          <path class="cls-9" d="M942.54,393.41c0,9.72-7.88,17.6-17.6,17.6s-17.6-7.88-17.6-17.6,7.88-17.6,17.6-17.6,17.6,7.88,17.6,17.6"/>
+          <path class="cls-31" d="M924.93,459.31h79.24v-35.21h-79.24c-9.72,0-17.6,7.88-17.6,17.6s7.88,17.6,17.6,17.6"/>
+          <path class="cls-7" d="M1021.78,441.71c0,9.72-7.88,17.6-17.6,17.6s-17.6-7.88-17.6-17.6,7.88-17.6,17.6-17.6,17.6,7.88,17.6,17.6"/>
+        </g>
+      </g>
+      <g id="stopwatch_timer_02" data-name="stopwatch timer 02">
+        <g>
+          <rect class="cls-29" x="464.49" y="263.64" width="17.49" height="12.16"/>
+          <rect class="cls-29" x="393.59" y="293.44" width="8.47" height="12.16" transform="translate(-95.27 369.03) rotate(-45)"/>
+          <rect class="cls-29" x="398.53" y="288.5" width="8.47" height="12.16" transform="translate(-90.33 371.08) rotate(-45)"/>
+          <rect class="cls-2" x="540" y="292.62" width="12.16" height="8.47" transform="translate(-49.97 473.08) rotate(-45)"/>
+          <rect class="cls-29" x="544.94" y="297.56" width="12.16" height="8.47" transform="translate(-52.01 478.02) rotate(-45)"/>
+          <path class="cls-29" d="M554.42,432.25c-32.94,44.83-95.99,54.48-140.83,21.54-44.83-32.94-54.48-95.99-21.54-140.83,32.94-44.83,95.99-54.48,140.83-21.54,44.83,32.94,54.48,95.99,21.54,140.83"/>
+          <g class="cls-22">
+            <rect class="cls-12" x="344.97" y="244.34" width="256.53" height="256.53" transform="translate(-124.86 443.76) rotate(-45)"/>
+          </g>
+          <g>
+            <path class="cls-2" d="M537.63,420.05c-26.2,35.56-76.28,43.15-111.84,16.95-35.56-26.2-43.15-76.28-16.95-111.84s76.28-43.15,111.84-16.95c35.56,26.2,43.15,76.28,16.95,111.84"/>
+            <path class="cls-29" d="M488.96,372.6c0,8.69-7.04,15.73-15.73,15.73s-15.73-7.04-15.73-15.73,7.04-15.73,15.73-15.73,15.73,7.04,15.73,15.73"/>
+            <rect class="cls-29" x="470.89" y="295.96" width="4.69" height="16.73"/>
+            <rect class="cls-29" x="470.89" y="432.51" width="4.69" height="16.73"/>
+            <rect class="cls-29" x="436.75" y="305.09" width="4.69" height="16.73" transform="translate(-97.9 261.54) rotate(-30)"/>
+            <rect class="cls-29" x="505.03" y="423.33" width="4.69" height="16.73" transform="translate(-147.88 311.52) rotate(-30)"/>
+            <rect class="cls-29" x="411.78" y="330.12" width="4.69" height="16.73" transform="translate(-86.07 527.89) rotate(-60)"/>
+            <rect class="cls-29" x="530.02" y="398.37" width="4.69" height="16.73" transform="translate(-86.05 664.44) rotate(-60)"/>
+            <rect class="cls-29" x="533.14" y="370.26" width="16.73" height="4.69"/>
+            <rect class="cls-29" x="396.6" y="370.26" width="16.73" height="4.69"/>
+            <rect class="cls-29" x="523.99" y="336.1" width="16.73" height="4.69" transform="translate(-97.9 311.52) rotate(-30)"/>
+            <rect class="cls-29" x="405.74" y="404.37" width="16.73" height="4.69" transform="translate(-147.88 261.55) rotate(-30)"/>
+            <rect class="cls-29" x="499.01" y="311.13" width="16.73" height="4.69" transform="translate(-17.78 596.17) rotate(-60)"/>
+            <rect class="cls-29" x="430.73" y="429.39" width="16.73" height="4.69" transform="translate(-154.33 596.17) rotate(-60)"/>
+            <rect class="cls-18" x="452.82" y="246.22" width="40.83" height="22.09"/>
+            <g class="cls-11">
+              <g class="cls-20">
+                <rect class="cls-16" x="470.22" y="246.22" width="7.36" height="22.09"/>
+              </g>
+            </g>
+            <g class="cls-11">
+              <g class="cls-21">
+                <rect class="cls-16" x="456.17" y="246.22" width="7.36" height="22.09"/>
+              </g>
+            </g>
+            <g class="cls-11">
+              <g class="cls-23">
+                <rect class="cls-16" x="482.94" y="246.22" width="7.36" height="22.09"/>
+              </g>
+            </g>
+            <path class="cls-15" d="M491.27,235.51h-36.07c-1.31,0-2.38,1.06-2.38,2.38v8.33h40.83v-8.33c0-1.31-1.06-2.38-2.38-2.38"/>
+            <path class="cls-32" d="M464.77,377.34c-2.61-4.68-.94-10.59,3.74-13.2,4.68-2.61,10.59-.94,13.2,3.74,2.62,4.68.94,10.59-3.74,13.2-4.68,2.62-10.59.94-13.2-3.74"/>
+            <path class="cls-32" d="M470.59,381.94c2.46.7,4.97.37,7.08-.72l-9.45-16.92c-2.03,1.23-3.62,3.19-4.32,5.65-1.46,5.16,1.54,10.52,6.69,11.98"/>
+            <path class="cls-7" d="M475.23,377.41l-2.86-9.91,72.54-16.48c.21-.05.29.25.09.33l-69.78,26.06h0Z"/>
+            <path class="cls-7" d="M476.09,381.88c-5.12,1.57-10.56-1.31-12.12-6.43-1.57-5.12,1.3-10.56,6.43-12.12,5.12-1.57,10.56,1.31,12.13,6.43,1.57,5.12-1.31,10.56-6.43,12.12"/>
+            <path class="cls-7" d="M481.82,377.15c1.2-2.26,1.4-4.78.78-7.07l-18.52,5.69c.77,2.24,2.36,4.21,4.62,5.41,4.74,2.51,10.61.71,13.12-4.03"/>
+          </g>
+        </g>
+      </g>
+      <g>
+        <rect class="cls-27" x="606.78" y="414.42" width="200.36" height="139.05" rx="25.72" ry="25.72"/>
+        <g>
+          <polygon class="cls-14" points="671.19 527.1 653.5 496.44 635.79 527.1 671.19 527.1"/>
+          <rect class="cls-24" x="744.81" y="496.15" width="31.23" height="31.23"/>
+          <rect class="cls-24" x="691.34" y="437.8" width="31.23" height="31.23"/>
+          <polygon class="cls-14" points="742.73 470.8 760.42 440.14 778.13 470.8 742.73 470.8"/>
+          <circle class="cls-4" cx="653.49" cy="453.42" r="17.57" transform="translate(154.8915 1073.1226) rotate(-85.935)"/>
+          <polygon class="cls-26" points="724.27 522.34 724.77 502.07 707.47 491.5 689.66 501.2 689.15 521.47 706.47 532.05 724.27 522.34"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

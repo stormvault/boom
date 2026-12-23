@@ -1,0 +1,57 @@
+WEBVTT
+
+0
+00:00:00.330 --> 00:00:01.600
+Earlier in this course,
+
+1
+00:00:01.649 --> 00:00:04.440
+you explored how function calling allows a model
+
+2
+00:00:04.440 --> 00:00:07.030
+to request specific functions to be run.
+
+3
+00:00:07.489 --> 00:00:08.590
+With function calling,
+
+4
+00:00:08.729 --> 00:00:12.510
+your system runs the functions and returns the results to the model.
+
+5
+00:00:13.439 --> 00:00:16.318
+An alternative approach is to use code execution to
+
+6
+00:00:16.318 --> 00:00:19.459
+both generate and execute code on Gemini platform.
+
+7
+00:00:20.000 --> 00:00:22.020
+Some example use cases include
+
+8
+00:00:22.920 --> 00:00:24.870
+Iteratively analyzing,
+
+9
+00:00:25.079 --> 00:00:25.620
+cleaning,
+
+10
+00:00:25.799 --> 00:00:28.719
+transforming and reshaping your data sets,
+
+11
+00:00:29.159 --> 00:00:32.279
+preparing appropriate charts and graphs to visualize
+
+12
+00:00:32.279 --> 00:00:35.299
+data based on understanding of the data
+
+13
+00:00:35.720 --> 00:00:38.459
+and running calculations to generate responses.

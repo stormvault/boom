@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Gradients_7);
+      }
+
+      .cls-2 {
+        fill: url(#Gradients_3);
+      }
+
+      .cls-3 {
+        fill: url(#Gradients_10);
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="Gradients_3" data-name="Gradients 3" x1="562.68" y1="375.35" x2="1031.12" y2="370.45" gradientTransform="translate(4.03 7.64) rotate(.6)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fdd663"/>
+      <stop offset="1" stop-color="#09aa4b"/>
+    </linearGradient>
+    <linearGradient id="Gradients_7" data-name="Gradients 7" x1="518.71" y1="704.31" x2="752.93" y2="704.31" gradientUnits="userSpaceOnUse">
+      <stop offset=".37" stop-color="#cfe9d6"/>
+      <stop offset="1" stop-color="#fff0c5"/>
+    </linearGradient>
+    <linearGradient id="Gradients_10" data-name="Gradients 10" x1="451.62" y1="429.21" x2="543.22" y2="429.21" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ee372c"/>
+      <stop offset="1" stop-color="#fcb614"/>
+    </linearGradient>
+  </defs>
+  <circle class="cls-4" cx="720" cy="500" r="500"/>
+  <polygon class="cls-2" points="870.92 316.42 799.45 154.64 724.5 314.89 562.75 386.4 722.96 461.32 794.55 623.1 869.39 462.85 1031.21 391.3 870.92 316.42"/>
+  <polygon class="cls-1" points="635.86 587.18 599.26 667.69 518.71 704.29 599.26 740.93 635.86 821.44 672.42 740.93 752.93 704.29 672.42 667.69 635.86 587.18"/>
+  <path class="cls-3" d="M522.98,429.21c41.81,37.2,11.66,67.37-25.56,25.56-37.2,41.81-67.37,11.66-25.56-25.56-41.81-37.2-11.66-67.37,25.56-25.56,37.2-41.81,67.37-11.66,25.56,25.56Z"/>
+</svg>

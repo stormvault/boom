@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216pt" height="188pt" viewBox="0.00 0.00 216.00 188.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 184)">
+<title>G</title>
+<!-- capture -->
+<g id="node1" class="node">
+<title>capture</title>
+<path fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5" d="M196.25,-180C196.25,-180 114.21,-180 114.21,-180 108.21,-180 102.21,-174 102.21,-168 102.21,-168 102.21,-156 102.21,-156 102.21,-150 108.21,-144 114.21,-144 114.21,-144 196.25,-144 196.25,-144 202.25,-144 208.25,-150 208.25,-156 208.25,-156 208.25,-168 208.25,-168 208.25,-174 202.25,-180 196.25,-180"/>
+<text xml:space="preserve" text-anchor="middle" x="155.23" y="-165" font-family="Arial" font-size="10.00" fill="#202124">Capture New Online</text>
+<text xml:space="preserve" text-anchor="middle" x="155.23" y="-153" font-family="Arial" font-size="10.00" fill="#202124">Failures</text>
+</g>
+<!-- extract -->
+<g id="node2" class="node">
+<title>extract</title>
+<path fill="#f1f3f4" stroke="#5f6368" stroke-width="1.5" d="M184.53,-108C184.53,-108 121.93,-108 121.93,-108 115.93,-108 109.93,-102 109.93,-96 109.93,-96 109.93,-84 109.93,-84 109.93,-78 115.93,-72 121.93,-72 121.93,-72 184.53,-72 184.53,-72 190.53,-72 196.53,-78 196.53,-84 196.53,-84 196.53,-96 196.53,-96 196.53,-102 190.53,-108 184.53,-108"/>
+<text xml:space="preserve" text-anchor="middle" x="153.23" y="-93" font-family="Arial" font-size="10.00" fill="#202124">Extract</text>
+<text xml:space="preserve" text-anchor="middle" x="153.23" y="-81" font-family="Arial" font-size="10.00" fill="#202124">Evaluation Data</text>
+</g>
+<!-- capture&#45;&gt;extract -->
+<g id="edge1" class="edge">
+<title>capture-&gt;extract</title>
+<path fill="none" stroke="#5f6368" stroke-width="1.5" d="M154.72,-143.34C154.51,-135.82 154.25,-126.87 154.02,-118.52"/>
+<polygon fill="#5f6368" stroke="#5f6368" stroke-width="1.5" points="156.82,-118.6 153.79,-110.69 151.22,-118.76 156.82,-118.6"/>
+</g>
+<!-- add -->
+<g id="node3" class="node">
+<title>add</title>
+<path fill="#f1f3f4" stroke="#5f6368" stroke-width="1.5" d="M128.97,-36C128.97,-36 67.49,-36 67.49,-36 61.49,-36 55.49,-30 55.49,-24 55.49,-24 55.49,-12 55.49,-12 55.49,-6 61.49,0 67.49,0 67.49,0 128.97,0 128.97,0 134.97,0 140.97,-6 140.97,-12 140.97,-12 140.97,-24 140.97,-24 140.97,-30 134.97,-36 128.97,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="98.23" y="-21" font-family="Arial" font-size="10.00" fill="#202124">Add to Offline</text>
+<text xml:space="preserve" text-anchor="middle" x="98.23" y="-9" font-family="Arial" font-size="10.00" fill="#202124">Golden Dataset</text>
+</g>
+<!-- extract&#45;&gt;add -->
+<g id="edge2" class="edge">
+<title>extract-&gt;add</title>
+<path fill="none" stroke="#5f6368" stroke-width="1.5" d="M139.35,-71.34C132.92,-63.15 125.16,-53.27 118.12,-44.31"/>
+<polygon fill="#5f6368" stroke="#5f6368" stroke-width="1.5" points="120.46,-42.76 113.32,-38.2 116.06,-46.22 120.46,-42.76"/>
+</g>
+<!-- update -->
+<g id="node4" class="node">
+<title>update</title>
+<path fill="#f1f3f4" stroke="#5f6368" stroke-width="1.5" d="M78.46,-108C78.46,-108 12,-108 12,-108 6,-108 0,-102 0,-96 0,-96 0,-84 0,-84 0,-78 6,-72 12,-72 12,-72 78.46,-72 78.46,-72 84.46,-72 90.46,-78 90.46,-84 90.46,-84 90.46,-96 90.46,-96 90.46,-102 84.46,-108 78.46,-108"/>
+<text xml:space="preserve" text-anchor="middle" x="45.23" y="-93" font-family="Arial" font-size="10.00" fill="#202124">Hill Climb To</text>
+<text xml:space="preserve" text-anchor="middle" x="45.23" y="-81" font-family="Arial" font-size="10.00" fill="#202124">Fix New Failures</text>
+</g>
+<!-- add&#45;&gt;update -->
+<g id="edge3" class="edge">
+<title>add-&gt;update</title>
+<path fill="none" stroke="#5f6368" stroke-width="1.5" d="M85.04,-36.42C78.87,-44.57 71.4,-54.44 64.6,-63.42"/>
+<polygon fill="#5f6368" stroke="#5f6368" stroke-width="1.5" points="62.57,-61.46 59.97,-69.53 67.04,-64.84 62.57,-61.46"/>
+</g>
+<!-- deploy -->
+<g id="node5" class="node">
+<title>deploy</title>
+<path fill="#e6f4ea" stroke="#34a853" stroke-width="1.5" d="M71.74,-180C71.74,-180 14.71,-180 14.71,-180 8.71,-180 2.71,-174 2.71,-168 2.71,-168 2.71,-156 2.71,-156 2.71,-150 8.71,-144 14.71,-144 14.71,-144 71.74,-144 71.74,-144 77.74,-144 83.74,-150 83.74,-156 83.74,-156 83.74,-168 83.74,-168 83.74,-174 77.74,-180 71.74,-180"/>
+<text xml:space="preserve" text-anchor="middle" x="43.23" y="-165" font-family="Arial" font-size="10.00" fill="#202124">Deploy Fix &amp;</text>
+<text xml:space="preserve" text-anchor="middle" x="43.23" y="-153" font-family="Arial" font-size="10.00" fill="#202124">Monitor Online</text>
+</g>
+<!-- update&#45;&gt;deploy -->
+<g id="edge4" class="edge">
+<title>update-&gt;deploy</title>
+<path fill="none" stroke="#5f6368" stroke-width="1.5" d="M44.73,-108.42C44.52,-115.9 44.26,-124.84 44.02,-133.2"/>
+<polygon fill="#5f6368" stroke="#5f6368" stroke-width="1.5" points="41.23,-132.99 43.8,-141.07 46.83,-133.15 41.23,-132.99"/>
+</g>
+<!-- deploy&#45;&gt;capture -->
+<g id="edge5" class="edge">
+<title>deploy-&gt;capture</title>
+<path fill="none" stroke="#5f6368" stroke-width="1.5" d="M84.35,-162C86.68,-162 89,-162 91.33,-162"/>
+<polygon fill="#5f6368" stroke="#5f6368" stroke-width="1.5" points="91.25,-164.8 99.25,-162 91.25,-159.2 91.25,-164.8"/>
+</g>
+</g>
+</svg>

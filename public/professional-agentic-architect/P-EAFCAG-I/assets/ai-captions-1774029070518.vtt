@@ -1,0 +1,289 @@
+WEBVTT
+
+0
+00:00:00.730 --> 00:00:02.210
+When you would like your model to
+
+1
+00:00:02.210 --> 00:00:05.050
+respond with information specific to your organization,
+
+2
+00:00:05.210 --> 00:00:07.929
+you can ground responses on your own data made available
+
+3
+00:00:07.929 --> 00:00:10.470
+to your model as an AI applications data store.
+
+4
+00:00:11.890 --> 00:00:12.970
+AI
+
+5
+00:00:13.079 --> 00:00:15.579
+applications data stores represent connections to data.
+
+6
+00:00:17.340 --> 00:00:19.139
+They automate the process of chunking,
+
+7
+00:00:19.459 --> 00:00:20.450
+generating embeddings,
+
+8
+00:00:20.500 --> 00:00:22.620
+and optimizing search of these embeddings.
+
+9
+00:00:24.030 --> 00:00:28.190
+So that when a user asks a question or looks for a small piece of information.
+
+10
+00:00:29.729 --> 00:00:31.969
+The relevant chunk can be retrieved.
+
+11
+00:00:33.349 --> 00:00:36.549
+And considered by the assistant when it generates a response.
+
+12
+00:00:38.270 --> 00:00:41.430
+This technique of chunking data and using it to find the most
+
+13
+00:00:41.430 --> 00:00:45.479
+relevant information to a user's query is called retrieval augmented generation.
+
+14
+00:00:46.150 --> 00:00:48.209
+You can implement it and customize it yourself,
+
+15
+00:00:48.590 --> 00:00:52.340
+but when your data is stored at a source accessible to AI applications,
+
+16
+00:00:52.669 --> 00:00:54.509
+data stores can save you a large amount
+
+17
+00:00:54.509 --> 00:00:56.970
+of time and effort in enabling this functionality.
+
+18
+00:00:58.700 --> 00:01:01.680
+Many data sources are available or under development.
+
+19
+00:01:01.970 --> 00:01:04.709
+Some data sources available for search apps include
+
+20
+00:01:05.209 --> 00:01:06.029
+website content,
+
+21
+00:01:06.209 --> 00:01:07.239
+cloud storage,
+
+22
+00:01:07.489 --> 00:01:08.230
+BigQuery,
+
+23
+00:01:08.449 --> 00:01:09.230
+Cloud SQL,
+
+24
+00:01:09.650 --> 00:01:10.599
+Cloud Spanner,
+
+25
+00:01:10.809 --> 00:01:11.839
+Cloud Big Table,
+
+26
+00:01:12.089 --> 00:01:12.809
+Firestore,
+
+27
+00:01:13.010 --> 00:01:14.199
+Alloy DB,
+
+28
+00:01:14.449 --> 00:01:16.989
+FHIR data through the Healthcare API
+
+29
+00:01:17.250 --> 00:01:19.480
+and other data through a range of APIs.
+
+30
+00:01:19.690 --> 00:01:22.830
+Additional data sources are available from third-party providers
+
+31
+00:01:22.970 --> 00:01:24.730
+and more are being added frequently.
+
+32
+00:01:26.230 --> 00:01:29.230
+Data stores are configured automatically to ingest
+
+33
+00:01:29.230 --> 00:01:31.290
+and embed particular kinds of data.
+
+34
+00:01:31.650 --> 00:01:33.849
+Some data sources like cloud storage,
+
+35
+00:01:33.949 --> 00:01:35.339
+give you additional options,
+
+36
+00:01:35.550 --> 00:01:36.150
+such as,
+
+37
+00:01:37.819 --> 00:01:42.019
+Structured data in a JSONL format that adheres to a specific schema.
+
+38
+00:01:43.680 --> 00:01:45.660
+Unstructured data in PDF
+
+39
+00:01:46.199 --> 00:01:48.480
+text-based files such as HTML,
+
+40
+00:01:48.720 --> 00:01:49.629
+TXT,
+
+41
+00:01:50.000 --> 00:01:50.720
+JSON,
+
+42
+00:01:50.949 --> 00:01:53.089
+XHTML and XML
+
+43
+00:01:53.319 --> 00:01:55.919
+and the Microsoft Office formats PPTX,
+
+44
+00:01:56.199 --> 00:01:57.139
+DOCX,
+
+45
+00:01:57.239 --> 00:01:59.559
+and XLSX which are in preview.
+
+46
+00:02:01.160 --> 00:02:02.300
+Unstructured data
+
+47
+00:02:02.400 --> 00:02:04.639
+with some associated structured metadata.
+
+48
+00:02:06.089 --> 00:02:07.569
+Structured data for media.
+
+49
+00:02:08.860 --> 00:02:10.559
+In unstructured healthcare data.
+
+50
+00:02:12.240 --> 00:02:14.240
+To use your data to ground responses,
+
+51
+00:02:14.399 --> 00:02:17.339
+you need to create a search app associated with the data store.
+
+52
+00:02:17.559 --> 00:02:18.270
+To do so,
+
+53
+00:02:18.479 --> 00:02:21.940
+you will need to choose an appropriate app type depending upon the data store
+
+54
+00:02:21.940 --> 00:02:24.580
+or data stores you would like the app to be able to search.
+
+55
+00:02:24.830 --> 00:02:26.720
+Search apps include the following types.
+
+56
+00:02:28.350 --> 00:02:29.610
+Search for your website
+
+57
+00:02:29.830 --> 00:02:32.210
+allows for the greatest variety of data sources,
+
+58
+00:02:32.399 --> 00:02:34.639
+including live websites and structured data,
+
+59
+00:02:34.869 --> 00:02:37.740
+and unstructured documents stored in cloud storage,
+
+60
+00:02:37.990 --> 00:02:38.669
+BigQuery,
+
+61
+00:02:38.869 --> 00:02:41.770
+Cloud SQL and other Google Cloud databases.
+
+62
+00:02:43.270 --> 00:02:44.360
+Document search
+
+63
+00:02:44.580 --> 00:02:48.979
+limits your data types to unstructured documents stored in Google Cloud storage.
+
+64
+00:02:50.789 --> 00:02:51.699
+Media search,
+
+65
+00:02:51.979 --> 00:02:54.940
+app search on a data store of structured documents using a
+
+66
+00:02:54.940 --> 00:02:58.440
+media specific schema stored in Big query or cloud storage.
+
+67
+00:03:00.009 --> 00:03:00.809
+Healthcare Search.
+
+68
+00:03:01.050 --> 00:03:05.669
+Apps search on FHIRR for data for a healthcare specific search experience.
+
+69
+00:03:07.669 --> 00:03:08.929
+And search for retail.
+
+70
+00:03:09.309 --> 00:03:12.339
+Apps search based on product catalog data and along with
+
+71
+00:03:12.339 --> 00:03:15.369
+user data can be used to generate recommendations as well.
