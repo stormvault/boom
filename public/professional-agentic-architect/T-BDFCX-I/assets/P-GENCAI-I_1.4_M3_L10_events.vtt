@@ -1,0 +1,265 @@
+﻿WEBVTT
+
+00:00:00.567 --> 00:00:03.169
+Now let’s learn a bit more about events.
+
+00:00:03.169 --> 00:00:06.172
+Events are also best described through examples.
+
+00:00:06.573 --> 00:00:11.244
+One common category of events are
+those that handle conversation repair.
+
+00:00:13.713 --> 00:00:16.950
+For example, suppose that someone says something which doesn’t
+
+00:00:16.950 --> 00:00:18.651
+match the NLU model.
+
+00:00:19.085 --> 00:00:22.088
+In this case, a no-match event is triggered.
+
+00:00:24.624 --> 00:00:26.026
+Or, in a voice call,
+
+00:00:26.026 --> 00:00:29.596
+suppose someone fails to say something in response to a prompt.
+
+00:00:30.063 --> 00:00:33.533
+In this instance, a no-input event is triggered.
+
+00:00:36.102 --> 00:00:37.704
+Or if a webhook error occurs,
+
+00:00:37.704 --> 00:00:40.974
+occurs, then a webhook error event is triggered.
+
+00:00:41.608 --> 00:00:43.710
+Each of these event types is built-in.
+
+00:00:46.046 --> 00:00:46.746
+However,
+
+00:00:47.080 --> 00:00:50.116
+it’s also possible to define your own custom event.
+
+00:00:50.450 --> 00:00:54.921
+This lets you have precise control over
+how to trigger Conversational Agents
+
+00:00:54.921 --> 00:00:57.590
+when something happens outside of the conversation.
+
+00:01:00.527 --> 00:01:01.694
+In order for an event
+
+00:01:01.694 --> 00:01:05.498
+to have an effect in the flow it supports, you need an event handler.
+
+00:01:06.266 --> 00:01:09.235
+There are several places to add these event handlers.
+
+00:01:11.738 --> 00:01:14.507
+The first, as discussed, is on a page.
+
+00:01:14.674 --> 00:01:18.344
+In particular, event handlers are one of the four categories
+
+00:01:18.344 --> 00:01:20.780
+of state handlers you can add on a page.
+
+00:01:23.016 --> 00:01:26.052
+You can also add event handlers to page parameters.
+
+00:01:26.553 --> 00:01:30.657
+To do so, click on the page parameter, scroll to the very bottom
+
+00:01:30.657 --> 00:01:34.227
+and open the section labeled “Reprompt event handlers”.
+
+00:01:36.696 --> 00:01:37.997
+You can click on the button
+
+00:01:38.131 --> 00:01:40.033
+“Add event handler” to add one.
+
+00:01:42.602 --> 00:01:44.571
+Once you have completed this action,
+
+00:01:44.704 --> 00:01:46.506
+Event Handlers will be listed.
+
+00:01:49.042 --> 00:01:52.378
+Click on “Event handlers” to view all your event handlers.
+
+00:01:52.712 --> 00:01:55.215
+Or click the plus icon to add a new one.
+
+00:01:55.648 --> 00:01:58.284
+Let’s click the plus icon in this example
+
+00:02:00.720 --> 00:02:04.190
+When adding an event handler,
+you can either use a custom event,
+
+00:02:04.591 --> 00:02:07.861
+or select one from the dropdown of prebuilt events.
+
+00:02:08.661 --> 00:02:11.898
+Here you can also specify fulfillments and transitions.
+
+00:02:14.334 --> 00:02:17.904
+When configuring event handlers, please consider the following
+
+00:02:17.904 --> 00:02:21.608
+best practices related to no-matches and no-inputs.
+
+00:02:22.041 --> 00:02:27.247
+As a reminder, no-matches occur when
+the user utterance does not match NLU.
+
+00:02:27.614 --> 00:02:31.618
+And no-input events occur when no user utterance is provided.
+
+00:02:31.918 --> 00:02:35.688
+Typically you’ll only find no-input events in the case of voice
+
+00:02:35.688 --> 00:02:38.858
+conversations, as opposed to chat conversations.
+
+00:02:39.025 --> 00:02:43.429
+The most important thing to keep in
+mind is to make sure that, wherever a user
+
+00:02:43.429 --> 00:02:46.833
+could be inputting something, there is a no-match handler
+
+00:02:47.066 --> 00:02:50.503
+(and no-input handler if you’re configuring the voice channel).
+
+00:02:51.004 --> 00:02:55.975
+Also try to make sure no-match
+and no-input responses are specific.
+
+00:02:56.543 --> 00:02:59.846
+For example, compare the two prompts “Sorry,
+
+00:03:00.046 --> 00:03:02.115
+I didn’t catch that.” and “Sorry,
+
+00:03:02.482 --> 00:03:04.717
+what is the phone number you are troubleshooting?”
+
+00:03:05.084 --> 00:03:07.420
+The second is more specific than the first.
+
+00:03:07.754 --> 00:03:11.724
+And this can be extremely helpful
+to ensure the flow of the conversation.
+
+00:03:12.091 --> 00:03:16.896
+If a user didn’t hear the agents
+initial prompt, then the response “Sorry,
+
+00:03:17.197 --> 00:03:20.934
+I didn’t catch that” won’t tell them
+what information they need to provide.
+
+00:03:23.269 --> 00:03:24.804
+You can further differentiate
+
+00:03:24.804 --> 00:03:27.807
+your no-match and no-input responses.
+
+00:03:28.675 --> 00:03:32.078
+For example, here are three different no-match prompts.
+
+00:03:32.679 --> 00:03:36.316
+They correspond to the first, second, and third time
+
+00:03:36.316 --> 00:03:40.887
+a user no-matched after being prompted,
+regarding how much they want to pay.
+
+00:03:41.221 --> 00:03:42.589
+Generally speaking,
+
+00:03:42.589 --> 00:03:46.259
+you want your first no-match to be relatively brief like “Sorry,
+
+00:03:46.292 --> 00:03:50.797
+how much did you want to pay?”,
+mostly focused on re-asking the question.
+
+00:03:51.331 --> 00:03:55.935
+This is especially important in a voice use case where time is limited.
+
+00:03:56.102 --> 00:03:58.805
+The second one should be a little more elaborate
+
+00:03:58.805 --> 00:04:01.975
+like “Sorry, I still didn’t understand.
+
+00:04:02.408 --> 00:04:05.411
+How much do you want to pay?” By the third one,
+
+00:04:05.445 --> 00:04:10.516
+you likely wish to transfer to an agent “I’m still having trouble.
+
+00:04:10.750 --> 00:04:12.952
+Let me transfer you to a live agent”.
+
+00:04:15.288 --> 00:04:17.924
+Similar logic applies for no-inputs.
+
+00:04:18.324 --> 00:04:20.960
+Here, it’s especially important to reprompt
+
+00:04:20.960 --> 00:04:24.564
+the question, as users may not have heard it initially.
+
+00:04:24.797 --> 00:04:29.035
+Again, the following process is recommended: A relatively brief
+
+00:04:29.035 --> 00:04:33.673
+first no-input like “Sorry, how much did you want to pay?”.
+
+00:04:34.274 --> 00:04:36.743
+A slightly more elaborate second
+
+00:04:36.743 --> 00:04:38.177
+no-input like
+
+00:04:38.711 --> 00:04:40.647
+“Sorry, I’m having trouble hearing you.
+
+00:04:41.114 --> 00:04:42.415
+How much do you want to pay?”.
+
+00:04:43.082 --> 00:04:46.286
+and transferring at the third no-input “I’m still having trouble.
+
+00:04:46.786 --> 00:04:48.054
+“I’m still having trouble.
+
+00:04:48.321 --> 00:04:52.525
+Let me transfer you to a live agent.” You’ll notice that the no-input
+
+00:04:52.525 --> 00:04:55.628
+and no-match responses are quite similar to each other.
+
+00:04:56.262 --> 00:04:59.999
+It’s possible to extend no-match 1 and no-input 1,
+
+00:04:59.999 --> 00:05:04.170
+to make it clear whether the issue was that the agent did not capture text,
+
+00:05:04.470 --> 00:05:08.007
+or rather that the agent wasn’t able to interpret the captured text.
+
+00:05:08.608 --> 00:05:12.779
+But this extension comes at the cost of a lengthier agent response.
+
+00:05:13.046 --> 00:05:17.050
+Ultimately, it’s your decision
+whether this longer response is warranted.

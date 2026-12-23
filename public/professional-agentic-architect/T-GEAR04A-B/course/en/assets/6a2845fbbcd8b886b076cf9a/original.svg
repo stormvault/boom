@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 720">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-2, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2, .cls-3, .cls-10 {
+        stroke: #262526;
+        stroke-width: 3px;
+      }
+
+      .cls-5 {
+        fill: #ef99b9;
+      }
+
+      .cls-11, .cls-7 {
+        fill: #262526;
+      }
+
+      .cls-12, .cls-6 {
+        fill: #b488ff;
+      }
+
+      .cls-8 {
+        fill: url(#New_Pattern_Swatch_2);
+      }
+
+      .cls-9 {
+        fill: #06e5ff;
+      }
+
+      .cls-13 {
+        fill: #e6e1e2;
+      }
+
+      .cls-4 {
+        stroke: url(#New_Pattern_Swatch_2);
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .cls-10 {
+        fill: #111112;
+      }
+    </style>
+    <pattern id="New_Pattern_Swatch_2" data-name="New Pattern Swatch 2" x="0" y="0" width="78.67" height="81.33" patternTransform="translate(-4657.88 -207.18)" patternUnits="userSpaceOnUse" viewBox="0 0 78.67 81.33">
+      <g>
+        <rect class="cls-1" x="0" width="78.67" height="81.33"/>
+        <path class="cls-5" d="M0,81.33h78.67V0H0v81.33Z"/>
+      </g>
+    </pattern>
+  </defs>
+  <g id="background">
+    <rect width="1440" height="720"/>
+    <rect class="cls-4" x="953.68" y="517.43" width="247.78" height="45.18" rx="22.59" ry="22.59"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <path class="cls-9" d="M237.26,425.95l43.18-74.83h165.26l43.18,74.83-43.18,74.82h-165.26l-43.18-74.82Z"/>
+    <path class="cls-8" d="M953.69,351.13s0,0,0,0h247.77s0,0,0,0c0,0,0,0,0,0v149.64s0,0,0,0h-247.77s0,0,0,0v-149.64Z"/>
+    <path class="cls-3" d="M30,107.74v124.19c0,17.67,14.33,32,32,32h1316c17.67,0,32,14.33,32,32v331.07"/>
+    <rect class="cls-13" x="1216.04" y="594" width="223.96" height="66" rx="33" ry="33"/>
+    <circle class="cls-10" cx="1077.57" cy="259.25" r="64.88"/>
+    <circle class="cls-10" cx="363.07" cy="259.25" r="64.88"/>
+    <circle class="cls-10" cx="720.32" cy="259.25" r="64.88"/>
+    <rect class="cls-13" x="0" y="60" width="223.96" height="66" rx="33" ry="33"/>
+    <path class="cls-6" d="M804.56,425.95l-84.24,40-84.88-40c-20.66,0-37.41-16.75-37.41-37.41h0c0-20.66,16.75-37.41,37.41-37.41h169.13c20.66,0,37.41,16.75,37.41,37.41h0c0,20.66-16.75,37.41-37.41,37.41Z"/>
+    <rect class="cls-12" x="598.02" y="425.95" width="243.95" height="74.83" rx="37.41" ry="37.41"/>
+    <circle class="cls-11" cx="545.19" cy="425.95" r="44.61"/>
+    <rect class="cls-11" x="860.8" y="392.54" width="66.83" height="66.83" transform="translate(563.1 -507.55) rotate(45)"/>
+    <polygon class="cls-7" points="1290.78 382.83 1240.99 382.83 1216.09 425.95 1240.99 469.07 1290.78 469.07 1315.68 425.95 1290.78 382.83"/>
+    <rect class="cls-11" x="146.32" y="387.34" width="77.22" height="77.22"/>
+    <polyline class="cls-2" points="142.56 220.85 185.6 263.89 142.56 306.93"/>
+    <polyline class="cls-2" points="1244.4 220.85 1287.44 263.89 1244.4 306.93"/>
+  </g>
+</svg>

@@ -1,0 +1,183 @@
+﻿WEBVTT
+
+00:00:01.300 --> 00:00:04.908
+When working with the page
+where you collect the head intent,
+
+00:00:04.908 --> 00:00:09.212
+you can either choose the Start
+page of your flow, or a different page.
+
+00:00:09.212 --> 00:00:13.650
+However, there are two key considerations
+that might affect your choice.
+
+00:00:13.650 --> 00:00:15.351
+The first relates to work scoping.
+
+00:00:15.351 --> 00:00:19.823
+If you add an intent route
+to the Start Page of a flow,
+
+00:00:19.823 --> 00:00:23.159
+then it will be available
+for all pages in that flow.
+
+00:00:23.159 --> 00:00:26.763
+This is not always convenient
+when building a steering agent.
+
+00:00:26.763 --> 00:00:28.064
+On the one hand,
+
+00:00:28.064 --> 00:00:32.435
+it gives you the opportunity to have lots
+of different pages in your flow.
+
+00:00:32.435 --> 00:00:36.739
+And all of these pages
+use your full set of head intents.
+
+00:00:36.739 --> 00:00:39.642
+This implies that you don’t
+have to add them individually
+
+00:00:39.642 --> 00:00:43.680
+to each of these pages.
+These considerations need to be evaluated
+
+00:00:43.680 --> 00:00:48.117
+when designing the
+infrastructure of your agent.
+
+00:00:48.117 --> 00:00:49.252
+But why would you want the
+
+00:00:49.252 --> 00:00:53.289
+scope for your intent route
+to be broader than just one page?
+
+00:00:53.289 --> 00:00:58.194
+Here are some use cases.
+For example,
+after you complete a user’s
+
+00:00:58.194 --> 00:01:01.164
+first task,
+you typically send them back to collect
+
+00:01:01.164 --> 00:01:04.267
+the head intent again,
+in case they have further tasks.
+
+00:01:04.267 --> 00:01:08.571
+You might have slightly
+different messages for them.
+
+00:01:08.571 --> 00:01:11.541
+So you might want a different page
+from your initial page,
+
+00:01:11.541 --> 00:01:15.011
+but still want all head
+intents to be in scope.
+
+00:01:15.011 --> 00:01:18.248
+Second, you may have some disambiguations
+
+00:01:18.248 --> 00:01:21.284
+where you want the full set of head
+intents to be in scope.
+
+00:01:21.284 --> 00:01:22.685
+For instance,
+
+00:01:22.685 --> 00:01:26.089
+you ask the user how you can help them
+and they respond with “question”.
+
+00:01:26.089 --> 00:01:30.293
+You might want to perform
+a disambiguation to determine
+
+00:01:30.293 --> 00:01:32.128
+what sort of question they have,
+
+00:01:32.128 --> 00:01:35.697
+but keep your full set of head
+intents in scope.
+
+00:01:35.698 --> 00:01:40.370
+Finally, if a user requests an operator
+that had intent collection,
+
+00:01:40.370 --> 00:01:46.542
+you may wish to first collect their head
+intent before routing them further.
+
+00:01:46.542 --> 00:01:49.812
+However,
+there are other specific instances
+
+00:01:49.812 --> 00:01:54.717
+where you might want to avoid head
+intents having such a broad scope.
+
+00:01:54.717 --> 00:01:58.254
+For instance, suppose
+you do some disambiguation,
+
+00:01:58.254 --> 00:02:02.691
+where you wish to limit
+the type of responses you get back.
+
+00:02:02.692 --> 00:02:06.296
+Suppose the user says they’re
+calling about troubleshooting.
+
+00:02:06.296 --> 00:02:09.798
+Maybe you wish to identify what
+sort of troubleshooting they wish to do.
+
+00:02:09.799 --> 00:02:14.270
+If all the head intents are in scope,
+then you face the potential issue
+
+00:02:14.270 --> 00:02:17.572
+that you’ll accidentally match
+an irrelevant head intent,
+
+00:02:17.573 --> 00:02:21.678
+after the user answers the question.
+
+00:02:21.678 --> 00:02:24.981
+Another advantage
+to not using the start page of the default
+
+00:02:24.981 --> 00:02:29.185
+start flow for steering,
+is that it enables you to accomplish tasks
+
+00:02:29.185 --> 00:02:33.623
+prior to collecting the user’s head
+intent.
+For instance, you can preset
+
+00:02:33.623 --> 00:02:38.861
+various parameters, run webhooks
+to gather user data, and so on.
+
+00:02:38.861 --> 00:02:40.596
+This balance of considerations
+
+00:02:40.596 --> 00:02:44.500
+usually favors having a separate page
+for your head intent collection.
+
+00:02:44.500 --> 00:02:47.603
+But the choice is yours to make,
+depending
+
+00:02:47.603 --> 00:02:52.099
+on the specific circumstances
+of your agent design and infrastructure.

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1296 1668">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke: #262526;
+        stroke-width: 2px;
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" width="1296" height="1668"/>
+    </clipPath>
+  </defs>
+  <g class="cls-3">
+    <g>
+      <path class="cls-2" d="M-110,1h1501"/>
+      <path class="cls-2" d="M-110,99h1499.84"/>
+      <path class="cls-2" d="M-110,197h1499.84"/>
+      <path class="cls-2" d="M-110,295h1499.84"/>
+      <path class="cls-2" d="M-110,393h1499.84"/>
+      <path class="cls-2" d="M-110,491h1499.84"/>
+      <path class="cls-2" d="M-110,589h1499.84"/>
+      <path class="cls-2" d="M-110,687h1499.84"/>
+      <path class="cls-2" d="M-110,981h1499.84"/>
+      <path class="cls-2" d="M-110,785h1499.84"/>
+      <path class="cls-2" d="M-110,1079h1499.84"/>
+      <path class="cls-2" d="M-110,883h1499.84"/>
+      <path class="cls-2" d="M-110,1177h1501"/>
+      <path class="cls-2" d="M-110,1471h1499.84"/>
+      <path class="cls-2" d="M-110,1569h1499.84"/>
+      <path class="cls-2" d="M-110,1373h1499.84"/>
+      <path class="cls-2" d="M-110,1275h1499.84"/>
+      <path class="cls-2" d="M-110,1667h1501"/>
+      <path class="cls-2" d="M369,2925.7V-90.3"/>
+      <path class="cls-2" d="M461,2925.7V-90.3"/>
+      <path class="cls-2" d="M553,2925.7V-90.3"/>
+      <path class="cls-2" d="M645,2925.7V-90.3"/>
+      <path class="cls-2" d="M737,2925.7V-90.3"/>
+      <path class="cls-2" d="M830,2925.7V-90.3"/>
+      <path class="cls-2" d="M923,2925.7V-90.3"/>
+      <path class="cls-2" d="M1016,2925.7V-90.3"/>
+      <path class="cls-2" d="M185,2925.7V-90.3"/>
+      <path class="cls-2" d="M277,2925.7V-90.3"/>
+      <path class="cls-2" d="M1109,2925.7V-90.3"/>
+      <path class="cls-2" d="M93,2925.7V-90.3"/>
+      <path class="cls-2" d="M1202,2925.7V-90.3"/>
+      <path class="cls-2" d="M1295,2925.7V-90.3"/>
+      <path class="cls-2" d="M1,2925.7V-90.3"/>
+    </g>
+  </g>
+</svg>

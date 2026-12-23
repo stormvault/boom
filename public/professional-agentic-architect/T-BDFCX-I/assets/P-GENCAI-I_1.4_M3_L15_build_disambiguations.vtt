@@ -1,0 +1,349 @@
+﻿WEBVTT
+
+00:00:00.567 --> 00:00:03.570
+Now, let’s
+explore how to build disambiguations,
+
+00:00:03.803 --> 00:00:07.107
+and how to lead users
+towards an actionable head intent,
+
+00:00:07.440 --> 00:00:10.710
+that the Conversational Agent
+can use to route them appropriately.
+
+00:00:12.746 --> 00:00:14.481
+There are two different instances
+
+00:00:14.481 --> 00:00:17.484
+that are commonly regarded
+as “disambiguations”.
+
+00:00:17.951 --> 00:00:21.321
+First, when the user’s first turn
+lacks a request.
+
+00:00:21.654 --> 00:00:24.724
+For instance,
+they say something like “Questions”,
+
+00:00:25.091 --> 00:00:27.327
+“I have a question”, or “I have an issue”.
+
+00:00:27.327 --> 00:00:31.698
+Or they might say something
+somewhat vague, like “Troubleshooting”,
+
+00:00:31.998 --> 00:00:34.968
+so you need to disambiguate
+what kind of troubleshooting
+
+00:00:34.968 --> 00:00:37.971
+they are attempting to do.
+
+00:00:38.104 --> 00:00:41.875
+The second instance occurs
+when the user request might be clear,
+
+00:00:42.242 --> 00:00:45.545
+but you require further information
+before you can route them appropriately.
+
+00:00:45.545 --> 00:00:50.283
+For example, the user indicates
+that they are having trouble making calls.
+
+00:00:50.283 --> 00:00:53.853
+You might need to know
+if they are also having trouble
+
+00:00:53.853 --> 00:00:57.757
+making texts, as this would inform
+the appropriate routing next steps.
+
+00:01:00.026 --> 00:01:02.328
+After an end-user’s first turn,
+
+00:01:02.328 --> 00:01:05.632
+you may need to prompt the user
+to explain their reason for their call,
+
+00:01:06.066 --> 00:01:09.002
+or you may simply need
+a bit more information to route
+
+00:01:09.002 --> 00:01:12.005
+the user to the proper flow or system.
+
+00:01:12.205 --> 00:01:14.941
+Pre-expansions made by users, only
+
+00:01:14.941 --> 00:01:18.111
+indicate that they’re going to perform
+an action in a later turn.
+
+00:01:18.778 --> 00:01:22.282
+In this case, the Conversational Agent
+only needs to show
+
+00:01:22.282 --> 00:01:25.585
+availability to listen and encourage
+the user to continue.
+
+00:01:26.453 --> 00:01:30.290
+For instance, suppose
+the agent asks the user how they can help.
+
+00:01:30.890 --> 00:01:32.358
+The user responds with “question”.
+
+00:01:32.358 --> 00:01:36.029
+The agent might then say “Go
+ahead” or “Sure”,
+
+00:01:36.563 --> 00:01:39.032
+for a very human-like experience.
+
+00:01:39.032 --> 00:01:43.770
+Or, if you want the Conversational Agent
+to be a bit less human-like,
+
+00:01:44.437 --> 00:01:49.342
+but still somewhat natural, the agent can
+ask “Sure, what question do you have?”.
+
+00:01:49.843 --> 00:01:53.680
+The goal is to have the end user further
+explain their reason for their call.
+
+00:01:55.715 --> 00:01:57.150
+Sometimes, however,
+
+00:01:57.150 --> 00:02:00.153
+the user may express a clear request
+for action
+
+00:02:00.520 --> 00:02:03.256
+but, from an agent development
+perspective,
+
+00:02:03.256 --> 00:02:07.293
+this request for action is not enough
+for the Conversational Agent to know
+
+00:02:07.594 --> 00:02:11.264
+whether to send the end user
+to which flow, or to which system.
+
+00:02:12.165 --> 00:02:15.168
+To illustrate, let’s again
+take the example
+
+00:02:15.401 --> 00:02:18.404
+where the agent asks
+the user how they can help.
+
+00:02:18.805 --> 00:02:21.474
+The user responds with “porting a line”
+
+00:02:21.474 --> 00:02:23.743
+Now, let’s
+imagine the Conversational Agent
+
+00:02:23.743 --> 00:02:26.746
+is designed to help users
+with porting in a line,
+
+00:02:27.080 --> 00:02:29.582
+but for porting out the business rules
+establish
+
+00:02:29.582 --> 00:02:33.686
+that it needs to be handled
+by a live agent.
+In this scenario,
+
+00:02:34.020 --> 00:02:37.557
+the agent might ask “Do
+you wish to port in or port out?”
+
+00:02:38.124 --> 00:02:41.127
+so it can route the end-user
+appropriately.
+
+00:02:41.161 --> 00:02:45.765
+In this case, it may not be necessary
+to have all head intents in scope,
+
+00:02:46.199 --> 00:02:49.669
+but only the relevant entities
+or intents to route the user.
+
+00:02:51.704 --> 00:02:52.172
+Generally
+
+00:02:52.172 --> 00:02:55.608
+speaking,
+you should use reactions to pre-expansions
+
+00:02:55.608 --> 00:02:59.779
+when there are a large number of options
+that the user can select from.
+
+00:03:00.446 --> 00:03:03.850
+In this case,
+you may want to make sure all (or most)
+
+00:03:04.217 --> 00:03:08.621
+of your head intents are still in scope,
+so the correct one can trigger
+
+00:03:08.621 --> 00:03:12.692
+appropriately.
+By contrast,
+you should move onto
+
+00:03:12.692 --> 00:03:16.062
+gathering more specific information
+about the user’s request,
+
+00:03:16.563 --> 00:03:19.599
+when there’s only a few options
+the user may be talking about.
+
+00:03:20.433 --> 00:03:23.469
+A third use case is
+if the user has been struggling
+
+00:03:23.469 --> 00:03:25.305
+to answer an open-ended question.
+
+00:03:25.305 --> 00:03:28.541
+For instance,
+the user requests billing,
+
+00:03:28.741 --> 00:03:31.311
+but cannot clarify what billing question
+they have.
+
+00:03:31.311 --> 00:03:35.215
+In this instance,
+similar to the porting line scenario,
+
+00:03:35.648 --> 00:03:38.818
+you may wish to offer
+several suggestions.
+And,
+
+00:03:38.818 --> 00:03:43.122
+if not going for a human-like experience,
+chat applications
+
+00:03:43.122 --> 00:03:46.659
+have the advantage that you can combine
+both options through buttons.
+
+00:03:47.026 --> 00:03:50.463
+You can use buttons for the most common
+responses, while
+
+00:03:50.463 --> 00:03:54.534
+also allowing the user to type
+one that doesn’t match any of the choices.
+
+00:03:56.669 --> 00:03:57.804
+From a conversational
+
+00:03:57.804 --> 00:04:01.307
+design perspective,
+when it comes to disambiguation,
+
+00:04:01.674 --> 00:04:05.745
+you should try following
+four principles:
+First, do not ask
+
+00:04:05.745 --> 00:04:09.349
+the same disambiguation question
+over and over again.
+
+00:04:09.716 --> 00:04:11.084
+This will annoy the customer.
+
+00:04:11.084 --> 00:04:14.387
+One common frustration for customers,
+
+00:04:14.587 --> 00:04:17.390
+is routing back and forth
+between several disambiguations.
+
+00:04:17.390 --> 00:04:22.395
+One easy way to avoid this,
+is to store parameter values
+
+00:04:22.395 --> 00:04:26.232
+when a user has hit a certain
+disambiguation, to prevent looping.
+
+00:04:26.666 --> 00:04:31.237
+Also, you may want to design variations
+of the disambiguation question,
+
+00:04:31.571 --> 00:04:34.407
+to reword it
+if the user has not yet provided
+
+00:04:34.407 --> 00:04:38.811
+the critical piece of information.
+Second, where possible,
+
+00:04:39.045 --> 00:04:42.649
+use backend information
+to avoid needless information gathering.
+
+00:04:42.649 --> 00:04:46.853
+For instance,
+if a customer has a wireless account
+
+00:04:47.453 --> 00:04:50.023
+and does not have a home account,
+then there’s
+
+00:04:50.023 --> 00:04:53.359
+no need to ask
+if they’re calling about home or wireless.
+
+00:04:54.193 --> 00:04:57.563
+Third, try to echo the customer’s
+words in their disambiguation.
+
+00:04:57.563 --> 00:05:02.135
+For instance,
+if the customer says “billing issue”,
+
+00:05:02.468 --> 00:05:05.638
+then it’s better to say “What
+billing issue are you facing?”
+
+00:05:06.272 --> 00:05:08.508
+than to say “What billing question
+do you have?”.
+
+00:05:08.508 --> 00:05:13.813
+Fourth, users will often assume prior
+context when it comes to disambiguations.
+
+00:05:13.813 --> 00:05:18.017
+So if an agent asks the user “What
+
+00:05:18.017 --> 00:05:22.288
+billing question do you have?”, a user
+might respond with “How much is it?”.
+
+00:05:22.288 --> 00:05:25.858
+It is a good idea
+to add contextual intents
+
+00:05:25.858 --> 00:05:29.195
+to capture this sort of utterance
+and route appropriately.

@@ -1,0 +1,225 @@
+﻿WEBVTT
+
+00:00:00.000 --> 00:00:03.682
+Let’s start by introducing Conversational agents,
+
+00:00:03.682 --> 00:00:09.154
+and exploring how to create them
+holistically.
+
+00:00:09.154 --> 00:00:10.556
+A Conversational agent
+
+00:00:10.556 --> 00:00:14.526
+is a virtual agent that handles concurrent
+conversations with your end-users.
+
+00:00:14.526 --> 00:00:18.297
+It’s
+a natural language understanding model,
+
+00:00:18.297 --> 00:00:21.266
+that understands
+the nuances of human language.
+
+00:00:21.266 --> 00:00:26.772
+Conversational Agents translates end-user
+text, or audio during a conversation,
+
+00:00:26.772 --> 00:00:29.975
+to structured data that your apps
+and services can understand.
+
+00:00:29.975 --> 00:00:33.512
+You design
+and build a Conversational Agent
+
+00:00:33.512 --> 00:00:37.583
+to handle the types of conversations
+required for your system.
+
+00:00:37.583 --> 00:00:41.754
+A Conversational agent
+is similar to a human call center agent.
+
+00:00:41.754 --> 00:00:47.126
+You train both to handle
+expected conversation scenarios.
+
+00:00:47.126 --> 00:00:49.395
+To create a Conversational agent,
+
+00:00:49.395 --> 00:00:54.233
+first open the Conversational Agents
+Console.
+
+00:00:54.233 --> 00:00:58.804
+Create or choose a Google Cloud project,
+
+00:00:58.804 --> 00:01:02.875
+and then click “Create agent”.
+
+00:01:02.875 --> 00:01:05.344
+In the Conversational Agents console,
+
+00:01:05.344 --> 00:01:09.047
+you can select
+whether you want to use a prebuilt agent,
+
+00:01:09.047 --> 00:01:12.184
+build your own,
+or create a Question and Answer,
+
+00:01:12.184 --> 00:01:16.622
+or Q&A agent.
+
+00:01:16.622 --> 00:01:18.423
+Select Build your own offers,
+
+00:01:18.424 --> 00:01:23.829
+since we want to take total control
+over the experience.
+
+00:01:23.829 --> 00:01:25.864
+The next box lets you select
+
+00:01:25.864 --> 00:01:30.769
+a name for your agent, a location,
+a time zone, and a language.
+
+00:01:30.769 --> 00:01:35.340
+Once you’ve entered this information,
+you can select “Create”
+
+00:01:35.340 --> 00:01:38.710
+to create your agent!
+
+00:01:38.710 --> 00:01:40.479
+Once your agent is created,
+
+00:01:40.479 --> 00:01:42.581
+you’re taken to the Conversational Agents
+
+00:01:42.581 --> 00:01:46.418
+console.
+Let’s
+review the console of an existing agent,
+
+00:01:46.418 --> 00:01:52.624
+Cloudio, to explore the various sections
+of the user interface.
+
+00:01:52.624 --> 00:01:53.325
+At the top,
+
+00:01:53.325 --> 00:01:57.996
+you can select your project and agent.
+
+00:01:57.996 --> 00:01:59.898
+To the left are the Build and Manage
+
+00:01:59.898 --> 00:02:04.536
+tabs.
+While working on your agent,
+you’ll have the Build tab enabled
+
+00:02:04.536 --> 00:02:05.404
+much of the time.
+
+00:02:05.404 --> 00:02:09.208
+Under the Flows section, you’ll notice
+the “Default Start Flow,”.
+
+00:02:09.208 --> 00:02:15.147
+This is all you need unless you have
+a complex conversational agent.
+
+00:02:15.147 --> 00:02:20.285
+If you do have a complex conversational
+agent, then you’ll have multiple flows.
+
+00:02:20.285 --> 00:02:24.590
+So you must select the one
+you want to work on at any given time.
+
+00:02:24.590 --> 00:02:28.460
+While working on other resources
+such as intents,
+
+00:02:28.460 --> 00:02:31.296
+entities, and webhooks,
+you’ll have the Manage
+
+00:02:31.296 --> 00:02:34.333
+tab enabled.
+
+00:02:34.333 --> 00:02:36.301
+You’ll use the Graph settings to change
+
+00:02:36.301 --> 00:02:40.538
+your view of the agent configuration.
+
+00:02:40.539 --> 00:02:41.840
+The Graph panel shows you
+
+00:02:41.840 --> 00:02:45.644
+the current relationships
+and flow with Pages that you’ve created.
+
+00:02:45.644 --> 00:02:51.115
+You can click on any of these pages
+to access the configuration details.
+
+00:02:51.116 --> 00:02:57.389
+When you’ve finished, close the configuration window to view the main graph again.
+
+00:02:57.389 --> 00:02:59.157
+The task indicator will show you
+
+00:02:59.157 --> 00:03:04.963
+whether any agent is training,
+or another task is in progress.
+
+00:03:04.963 --> 00:03:07.165
+Agent settings is where you configure:
+
+00:03:07.165 --> 00:03:11.970
+The name of your agent,
+Timezone,
+language,
+
+00:03:11.970 --> 00:03:17.376
+ML,
+Speech,
+and version settings.
+
+00:03:17.376 --> 00:03:20.712
+Clicking on “Test agent” opens
+the Simulator panel.
+
+00:03:20.712 --> 00:03:25.284
+Type a user prompt into the text box
+that says “Talk to agent”
+
+00:03:25.284 --> 00:03:29.955
+and press Enter
+to get the response from the agent.
+
+00:03:29.955 --> 00:03:33.492
+The contents of this right-side
+panel change depending on what you have
+
+00:03:33.492 --> 00:03:33.859
+selected.
+
+00:03:33.859 --> 00:03:37.663
+For example,
+you may have clicked on “Test agent”
+
+00:03:37.663 --> 00:03:40.265
+to enable
+the Simulator to be shown in this panel.
+
+00:03:40.265 --> 00:03:43.769
+You can expand
+or close it as appropriate.
