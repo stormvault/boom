@@ -1,0 +1,2811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAA Course Library — Professional Agentic Architect</title>
+  <meta name="description" content="Complete local index of all 64 Google Cloud Professional Agentic Architect (PAA) interactive HTML5 courses, ordered by the five official exam blueprint modules.">
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #eef2f8;
+      --bg-glass: rgba(245, 247, 251, 0.86);
+      --border: #dfe5f0;
+      --border-strong: #c8d2e3;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #1a73e8;
+      --accent-soft: #e8f0fe;
+      --accent-text: #1558b0;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 16px 40px -12px rgba(15, 23, 42, 0.14);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+
+      /* Module accents */
+      --m0: #5b4cf0;
+      --m0-soft: #eeecfe;
+      --m0-text: #4338ca;
+      --m1: #0284c7;
+      --m1-soft: #e0f2fe;
+      --m1-text: #0369a1;
+      --m2: #6366f1;
+      --m2-soft: #e0e7ff;
+      --m2-text: #4338ca;
+      --m3: #1a73e8;
+      --m3-soft: #e8f0fe;
+      --m3-text: #1558b0;
+      --m4: #0d9488;
+      --m4-soft: #ccfbf1;
+      --m4-text: #0f766e;
+      --m5: #dc2626;
+      --m5-soft: #fee2e2;
+      --m5-text: #b91c1c;
+
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --warn-text: #92400e;
+      --done: #15803d;
+      --done-soft: #dcfce7;
+      --done-border: #86efac;
+
+      --font-sans: "Google Sans", "Product Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, Monaco, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-elevated: #111827;
+      --bg-subtle: #1b2436;
+      --bg-glass: rgba(11, 17, 32, 0.86);
+      --border: #243044;
+      --border-strong: #334155;
+      --text: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --accent-text: #93c5fd;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px -8px rgba(0, 0, 0, 0.5);
+      --shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, 0.65);
+
+      --m0: #a5b4fc;
+      --m0-soft: rgba(99, 102, 241, 0.18);
+      --m0-text: #c7d2fe;
+      --m1: #38bdf8;
+      --m1-soft: rgba(14, 165, 233, 0.16);
+      --m1-text: #7dd3fc;
+      --m2: #818cf8;
+      --m2-soft: rgba(99, 102, 241, 0.18);
+      --m2-text: #a5b4fc;
+      --m3: #60a5fa;
+      --m3-soft: rgba(26, 115, 232, 0.2);
+      --m3-text: #93c5fd;
+      --m4: #2dd4bf;
+      --m4-soft: rgba(20, 184, 166, 0.16);
+      --m4-text: #5eead4;
+      --m5: #f87171;
+      --m5-soft: rgba(239, 68, 68, 0.16);
+      --m5-text: #fca5a5;
+
+      --warn-bg: rgba(120, 53, 15, 0.26);
+      --warn-border: rgba(245, 158, 11, 0.4);
+      --warn-text: #fcd34d;
+      --done: #4ade80;
+      --done-soft: rgba(22, 163, 74, 0.18);
+      --done-border: rgba(74, 222, 128, 0.38);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 130px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    /* Ambient top hero backdrop */
+    .hero-wrap {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 65% 55% at 10% 0%, rgba(26, 115, 232, 0.12), transparent 65%),
+        radial-gradient(ellipse 55% 50% at 92% 10%, rgba(13, 148, 136, 0.11), transparent 60%),
+        radial-gradient(ellipse 50% 45% at 55% 100%, rgba(99, 102, 241, 0.08), transparent 65%),
+        var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+
+    [data-theme="dark"] .hero-wrap {
+      background:
+        radial-gradient(ellipse 65% 55% at 10% 0%, rgba(59, 130, 246, 0.18), transparent 65%),
+        radial-gradient(ellipse 55% 50% at 92% 10%, rgba(20, 184, 166, 0.15), transparent 60%),
+        radial-gradient(ellipse 50% 45% at 55% 100%, rgba(99, 102, 241, 0.12), transparent 65%),
+        var(--bg-elevated);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero {
+      padding: 36px 0 28px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+    }
+
+    .eyebrow-dots {
+      display: inline-flex;
+      gap: 3px;
+    }
+
+    .eyebrow-dots span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .theme-toggle svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(260px, 0.85fr);
+      gap: 28px;
+      align-items: end;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--text);
+    }
+
+    .hero-sub {
+      margin: 0;
+      max-width: 65ch;
+      font-size: 15.5px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .stat-card {
+      padding: 12px 15px;
+      border-radius: var(--radius-md);
+      background: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+
+    .stat-value {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .stat-progress-track {
+      margin-top: 7px;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+    }
+
+    .stat-progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--m1), var(--m3), var(--m4));
+      transition: width 0.3s ease;
+    }
+
+    /* Official Exam Blueprint Bar */
+    .blueprint {
+      margin-top: 26px;
+      padding: 16px 18px 14px;
+      border-radius: var(--radius-md);
+      background: color-mix(in srgb, var(--bg-elevated) 88%, transparent);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .blueprint-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .blueprint-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .blueprint-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .blueprint-bar {
+      display: flex;
+      gap: 4px;
+      height: 12px;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bp-seg {
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      transition: filter 0.15s ease, transform 0.15s ease;
+      border-radius: 3px;
+    }
+
+    .bp-seg:hover, .bp-seg:focus-visible {
+      filter: brightness(1.1);
+      transform: scaleY(1.22);
+      outline: none;
+    }
+
+    .blueprint-legend {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .bp-leg-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      padding: 7px 9px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      background: transparent;
+      color: inherit;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .bp-leg-btn:hover, .bp-leg-btn:focus-visible {
+      background: var(--bg-subtle);
+      border-color: var(--border);
+      outline: none;
+    }
+
+    .bp-leg-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bp-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .bp-leg-name {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+
+    /* File protocol warning banner */
+    .file-warning {
+      display: none;
+      margin-top: 18px;
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      font-size: 13.5px;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .file-warning.show {
+      display: flex;
+    }
+
+    .file-warning code {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: rgba(120, 53, 15, 0.1);
+    }
+
+    .warn-close {
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 0 4px;
+      opacity: 0.75;
+    }
+
+    .warn-close:hover { opacity: 1; }
+
+    /* Sticky toolbar */
+    .toolbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .toolbar {
+      padding: 12px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .toolbar-row-1 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 280px;
+      min-width: 220px;
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 64px 0 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 2px 6px;
+      pointer-events: none;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: none;
+      border: 0;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 1;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible { display: inline-flex; }
+
+    .select-ctrl {
+      height: 38px;
+      padding: 0 30px 0 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      appearance: none;
+      background-image: linear-gradient(45deg, transparent 50%, var(--text-muted) 50%), linear-gradient(135deg, var(--text-muted) 50%, transparent 50%);
+      background-position: calc(100% - 16px) 16px, calc(100% - 11px) 16px;
+      background-size: 5px 5px, 5px 5px;
+      background-repeat: no-repeat;
+    }
+
+    .select-ctrl:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .view-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+
+    .view-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 30px;
+      border-radius: 7px;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn.active {
+      background: var(--bg-elevated);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .view-btn svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    .pills-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: thin;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .pill.active {
+      background: var(--text);
+      color: var(--bg-elevated);
+      border-color: var(--text);
+    }
+
+    .pill[data-mod="1"].active { background: var(--m1); border-color: var(--m1); color: #fff; }
+    .pill[data-mod="2"].active { background: var(--m2); border-color: var(--m2); color: #fff; }
+    .pill[data-mod="3"].active { background: var(--m3); border-color: var(--m3); color: #fff; }
+    .pill[data-mod="4"].active { background: var(--m4); border-color: var(--m4); color: #fff; }
+    .pill[data-mod="5"].active { background: var(--m5); border-color: var(--m5); color: #fff; }
+    .pill[data-mod="0"].active { background: var(--m0); border-color: var(--m0); color: #fff; }
+
+    [data-theme="dark"] .pill[data-mod].active {
+      color: #0b1120;
+    }
+
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+    }
+
+    .pill.active .pill-dot {
+      background: currentColor !important;
+      opacity: 0.7;
+    }
+
+    .pill-count {
+      font-variant-numeric: tabular-nums;
+      opacity: 0.72;
+      font-size: 11.5px;
+    }
+
+    .results-meta {
+      margin-left: auto;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Main Content */
+    main {
+      padding: 28px 0 64px;
+    }
+
+    .module-section {
+      margin-bottom: 42px;
+      scroll-margin-top: 132px;
+    }
+
+    .module-section[hidden] {
+      display: none;
+    }
+
+    /* Spotlight Start Here Banner (T-AAPREP-B) */
+    .prep-spotlight {
+      position: relative;
+      padding: 22px 24px;
+      border-radius: var(--radius-lg);
+      background:
+        radial-gradient(circle at 95% 20%, rgba(91, 76, 240, 0.14), transparent 50%),
+        var(--bg-elevated);
+      border: 1px solid color-mix(in srgb, var(--m0) 32%, var(--border));
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 20px;
+      align-items: center;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .prep-spotlight.is-done {
+      border-color: var(--done-border);
+      background:
+        radial-gradient(circle at 95% 20%, rgba(22, 163, 74, 0.12), transparent 50%),
+        var(--bg-elevated);
+    }
+
+    .prep-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--m0-text);
+      background: var(--m0-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .prep-spotlight h2 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .prep-spotlight h2 a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .prep-spotlight h2 a:hover {
+      color: var(--m0-text);
+      text-decoration: underline;
+    }
+
+    .prep-desc {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+      font-size: 14px;
+      max-width: 72ch;
+    }
+
+    .prep-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--m0);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    [data-theme="dark"] .btn-primary {
+      color: #0b1120;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    .btn-primary svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      transition: transform 0.15s ease;
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(2px);
+    }
+
+    /* Module Header */
+    .module-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 2px solid var(--border);
+      position: relative;
+      flex-wrap: wrap;
+    }
+
+    .module-header::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 96px;
+      height: 2px;
+      background: var(--mod-color, var(--accent));
+      border-radius: 2px;
+    }
+
+    .module-head-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .module-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--mod-soft, var(--accent-soft));
+      color: var(--mod-text, var(--accent-text));
+      font-size: 17px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+      border: 1px solid color-mix(in srgb, var(--mod-color, var(--accent)) 25%, transparent);
+    }
+
+    .module-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .module-header h2 {
+      margin: 0;
+      font-size: clamp(1.2rem, 2vw, 1.48rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .weight-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      background: var(--mod-soft, var(--accent-soft));
+      color: var(--mod-text, var(--accent-text));
+    }
+
+    .module-scope {
+      margin: 4px 0 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      max-width: 72ch;
+    }
+
+    .module-stats {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+      flex-shrink: 0;
+      min-width: 145px;
+    }
+
+    .module-stat-text {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .module-mini-bar {
+      width: 140px;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+    }
+
+    .module-mini-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--mod-color, var(--accent));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* Course Grid & List */
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 14px;
+    }
+
+    .course-grid.compact {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .course-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px 14px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      overflow: hidden;
+    }
+
+    .course-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3.5px;
+      background: var(--mod-color, var(--accent));
+      opacity: 0.72;
+      transition: opacity 0.15s ease;
+    }
+
+    .course-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: color-mix(in srgb, var(--mod-color, var(--accent)) 42%, var(--border));
+    }
+
+    .course-card:hover::before {
+      opacity: 1;
+    }
+
+    .course-card.is-done {
+      border-color: var(--done-border);
+      background: color-mix(in srgb, var(--done-soft) 24%, var(--bg-elevated));
+    }
+
+    .course-card.is-done::before {
+      background: var(--done);
+      opacity: 1;
+    }
+
+    .course-card[hidden] {
+      display: none;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .card-badges {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .code-pill {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2.5px 7.5px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    .tag-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--mod-soft, var(--accent-soft));
+      color: var(--mod-text, var(--accent-text));
+    }
+
+    .tag-pill.neutral {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      font-weight: 500;
+    }
+
+    .tag-pill.entry {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 1px solid var(--warn-border);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+    }
+
+    .done-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 26px;
+      padding: 0 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .done-btn:hover {
+      border-color: var(--done);
+      color: var(--done);
+    }
+
+    .done-btn[aria-pressed="true"] {
+      background: var(--done-soft);
+      border-color: var(--done-border);
+      color: var(--done);
+    }
+
+    .done-btn svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    .card-title {
+      margin: 0 0 6px;
+      font-size: 15.5px;
+      font-weight: 650;
+      line-height: 1.32;
+      letter-spacing: -0.01em;
+    }
+
+    .card-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .card-title a:hover {
+      color: var(--mod-text, var(--accent-text));
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .card-title a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 3px;
+    }
+
+    .card-desc {
+      margin: 0 0 14px;
+      font-size: 13.2px;
+      line-height: 1.48;
+      color: var(--text-secondary);
+      flex: 1 0 auto;
+    }
+
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fmt-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 600;
+      font-size: 11px;
+      color: var(--text-secondary);
+    }
+
+    .fmt-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+    }
+
+    .fmt-rise { background: #1a73e8; }
+    .fmt-evolve { background: #0d9488; }
+    .fmt-html { background: #d97706; }
+
+    .open-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--mod-text, var(--accent-text));
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .open-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .open-link svg {
+      width: 13px;
+      height: 13px;
+      transition: transform 0.15s ease;
+    }
+
+    .course-card:hover .open-link svg {
+      transform: translateX(2px);
+    }
+
+    /* Compact list mode */
+    .course-grid.compact .course-card {
+      flex-direction: row;
+      align-items: center;
+      padding: 11px 16px;
+      gap: 14px;
+    }
+
+    .course-grid.compact .card-top {
+      margin: 0;
+      flex: 0 0 auto;
+      order: 1;
+    }
+
+    .course-grid.compact .card-top .done-btn {
+      display: none;
+    }
+
+    .course-grid.compact .compact-body {
+      flex: 1 1 auto;
+      min-width: 0;
+      order: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .course-grid.compact .card-title {
+      margin: 0;
+      font-size: 14.5px;
+    }
+
+    .course-grid.compact .card-desc {
+      margin: 0;
+      font-size: 12.5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .course-grid.compact .card-foot {
+      border: 0;
+      padding: 0;
+      order: 3;
+      flex: 0 0 auto;
+      gap: 14px;
+    }
+
+    .done-btn-compact {
+      display: none;
+    }
+
+    .course-grid.compact .done-btn-compact {
+      display: inline-flex;
+    }
+
+    /* Empty state */
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 56px 24px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-elevated);
+      border: 1px dashed var(--border-strong);
+      color: var(--text-secondary);
+    }
+
+    .empty-state.show {
+      display: block;
+    }
+
+    .empty-state h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      color: var(--text);
+    }
+
+    .empty-state p {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-subtle);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-elevated);
+      padding: 24px 0 32px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--accent-text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .reset-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      padding: 2px 4px;
+    }
+
+    .reset-btn:hover {
+      color: var(--m5-text);
+    }
+
+    .reset-btn.confirming {
+      color: var(--m5-text);
+      font-weight: 700;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .blueprint-legend {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .prep-spotlight {
+        grid-template-columns: 1fr;
+      }
+      .prep-actions {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container { padding: 0 16px; }
+      .course-grid { grid-template-columns: 1fr; }
+      .course-grid.compact .course-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .course-grid.compact .card-top .done-btn { display: inline-flex; }
+      .course-grid.compact .done-btn-compact { display: none; }
+      .course-grid.compact .card-desc { white-space: normal; }
+      .module-stats { align-items: flex-start; }
+      .blueprint-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .eyebrow { font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-wrap">
+    <div class="container hero">
+      <div class="hero-top">
+        <span class="eyebrow">
+          <span class="eyebrow-dots" aria-hidden="true">
+            <span style="background:var(--m1)"></span>
+            <span style="background:var(--m2)"></span>
+            <span style="background:var(--m3)"></span>
+            <span style="background:var(--m4)"></span>
+            <span style="background:var(--m5)"></span>
+          </span>
+          Google Cloud Certification · Local Study Archive
+        </span>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span id="themeLabel">Dark mode</span>
+        </button>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>Professional Agentic Architect</h1>
+          <p class="hero-sub">
+            Interactive catalog of all <strong>64 local HTML5 courses</strong> with human-readable titles, organized in official PAA exam blueprint order across the five learning modules plus the exam prep study guide.
+          </p>
+        </div>
+        <div class="stats-grid" aria-label="Archive summary statistics">
+          <div class="stat-card">
+            <div class="stat-value">64</div>
+            <div class="stat-label">HTML5 Courses</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">476K</div>
+            <div class="stat-label">Total Words</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">5</div>
+            <div class="stat-label">Official Modules</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="progressStat">0 / 64</div>
+            <div class="stat-label">Marked Complete</div>
+            <div class="stat-progress-track" aria-hidden="true">
+              <div class="stat-progress-fill" id="overallProgressBar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="blueprint" aria-label="Official PAA exam blueprint weights">
+        <div class="blueprint-header">
+          <span class="blueprint-title">Official PAA Exam Blueprint Weights</span>
+          <span class="blueprint-hint">Click any module segment to jump right to it</span>
+        </div>
+        <div class="blueprint-bar" role="group" aria-label="Module weight bar">
+          <button type="button" class="bp-seg" style="flex:13;background:var(--m1)" data-jump="mod-1" title="Module 1: Building agents using low-code tools (~13%)"></button>
+          <button type="button" class="bp-seg" style="flex:17;background:var(--m2)" data-jump="mod-2" title="Module 2: Using coding agents for application development (~17%)"></button>
+          <button type="button" class="bp-seg" style="flex:33;background:var(--m3)" data-jump="mod-3" title="Module 3: Developing custom agents (~33%)"></button>
+          <button type="button" class="bp-seg" style="flex:22;background:var(--m4)" data-jump="mod-4" title="Module 4: Evaluating and deploying agentic workflows (~22%)"></button>
+          <button type="button" class="bp-seg" style="flex:15;background:var(--m5)" data-jump="mod-5" title="Module 5: Securing and governing agentic workflows (~15%)"></button>
+        </div>
+        <div class="blueprint-legend">
+          <button type="button" class="bp-leg-btn" data-jump="mod-1">
+            <span class="bp-leg-top"><span class="bp-dot" style="background:var(--m1)"></span>M1 · ~13%</span>
+            <span class="bp-leg-name">Low-code tools (18)</span>
+          </button>
+          <button type="button" class="bp-leg-btn" data-jump="mod-2">
+            <span class="bp-leg-top"><span class="bp-dot" style="background:var(--m2)"></span>M2 · ~17%</span>
+            <span class="bp-leg-name">Coding agents (6)</span>
+          </button>
+          <button type="button" class="bp-leg-btn" data-jump="mod-3">
+            <span class="bp-leg-top"><span class="bp-dot" style="background:var(--m3)"></span>M3 · ~33%</span>
+            <span class="bp-leg-name">Custom agents (18)</span>
+          </button>
+          <button type="button" class="bp-leg-btn" data-jump="mod-4">
+            <span class="bp-leg-top"><span class="bp-dot" style="background:var(--m4)"></span>M4 · ~22%</span>
+            <span class="bp-leg-name">Evaluate &amp; deploy (11)</span>
+          </button>
+          <button type="button" class="bp-leg-btn" data-jump="mod-5">
+            <span class="bp-leg-top"><span class="bp-dot" style="background:var(--m5)"></span>M5 · ~15%</span>
+            <span class="bp-leg-name">Secure &amp; govern (10)</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="file-warning" id="fileWarning" role="status">
+        <div>
+          <strong>Viewing over <code>file://</code>:</strong> Articulate Rise and Evolve courses load local assets via XHR, which browsers block over <code>file://</code>. Serve this folder locally with <code>python3 -m http.server 8765</code> and open <code>http://localhost:8765/</code>.
+        </div>
+        <button type="button" class="warn-close" id="warnClose" aria-label="Dismiss notice">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toolbar-wrap" aria-label="Search and filter courses">
+    <div class="container toolbar">
+      <div class="toolbar-row-1">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <label for="searchInput" class="sr-only">Search courses</label>
+          <input type="search" id="searchInput" class="search-input" placeholder="Search titles, directory codes (e.g. P-AACLID-I), or topics…" autocomplete="off">
+          <span class="search-kbd" id="searchKbd" aria-hidden="true">/</span>
+          <button type="button" class="search-clear" id="searchClear" aria-label="Clear search">&times;</button>
+        </div>
+
+        <label for="formatFilter" class="sr-only">Filter by course format</label>
+        <select id="formatFilter" class="select-ctrl" aria-label="Filter by format">
+          <option value="all">All formats</option>
+          <option value="Rise">Articulate Rise</option>
+          <option value="Evolve">Evolve</option>
+          <option value="HTML">Multi-page HTML</option>
+        </select>
+
+        <label for="statusFilter" class="sr-only">Filter by completion status</label>
+        <select id="statusFilter" class="select-ctrl" aria-label="Filter by status">
+          <option value="all">All statuses</option>
+          <option value="todo">Not completed</option>
+          <option value="done">Completed</option>
+        </select>
+
+        <div class="view-toggle" role="group" aria-label="Layout view">
+          <button type="button" class="view-btn active" id="viewGrid" title="Card grid view" aria-label="Card grid view" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+            </svg>
+          </button>
+          <button type="button" class="view-btn" id="viewList" title="Compact list view" aria-label="Compact list view" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="pills-row" id="modulePills" role="tablist" aria-label="Filter by PAA module">
+        <button type="button" class="pill active" data-mod="all" role="tab" aria-selected="true">All <span class="pill-count">64</span></button>
+        <button type="button" class="pill" data-mod="0" role="tab" aria-selected="false"><span class="pill-dot" style="background:var(--m0)"></span>Exam Prep <span class="pill-count">1</span></button>
+        <button type="button" class="pill" data-mod="1" role="tab" aria-selected="false"><span class="pill-dot" style="background:var(--m1)"></span>1. Low-code <span class="pill-count">18</span></button>
+        <button type="button" class="pill" data-mod="2" role="tab" aria-selected="false"><span class="pill-dot" style="background:var(--m2)"></span>2. Coding agents <span class="pill-count">6</span></button>
+        <button type="button" class="pill" data-mod="3" role="tab" aria-selected="false"><span class="pill-dot" style="background:var(--m3)"></span>3. Custom agents <span class="pill-count">18</span></button>
+        <button type="button" class="pill" data-mod="4" role="tab" aria-selected="false"><span class="pill-dot" style="background:var(--m4)"></span>4. Evaluate &amp; deploy <span class="pill-count">11</span></button>
+        <button type="button" class="pill" data-mod="5" role="tab" aria-selected="false"><span class="pill-dot" style="background:var(--m5)"></span>5. Secure &amp; govern <span class="pill-count">10</span></button>
+        <span class="results-meta" id="resultsMeta" aria-live="polite">Showing 64 of 64</span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="catalogRoot"></div>
+
+    <div class="empty-state" id="emptyState">
+      <h3>No courses match your filters</h3>
+      <p>Try broadening your search text or resetting the module, format, and status filters.</p>
+      <button type="button" class="btn-ghost" id="clearFiltersBtn">Reset all filters</button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        64 interactive HTML5 courses · 61 standard <code>index.html</code> + 3 custom entry pages (<code>P-AGAGID-A</code>, <code>P-ECXAT-A</code>, <code>P-MRKGGD-A</code>) · Progress is stored locally in your browser.
+      </div>
+      <div class="footer-links">
+        <a href="../README.md">Archive README</a>
+        <a href="../00_official_exam_guide/professional_agentic_architect_exam_guide_english.pdf">Official Exam Guide (PDF)</a>
+        <button type="button" class="reset-btn" id="resetProgressBtn">Reset progress</button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const MODULES = [
+        {
+          id: "0",
+          anchor: "mod-0",
+          num: "★",
+          title: "Start Here · PAA Exam Prep",
+          weight: "All 5 domains",
+          scope: "Cross-domain certification study guide spanning low-code, coding agents, custom ADK systems, evaluation, deployment, and security.",
+          color: "var(--m0)",
+          soft: "var(--m0-soft)",
+          text: "var(--m0-text)"
+        },
+        {
+          id: "1",
+          anchor: "mod-1",
+          num: "01",
+          title: "Building agents using low-code tools",
+          weight: "~13% of exam",
+          scope: "Gemini Enterprise, Workflow Builder (Agent Designer), CX Agent Studio, state-based flows, prompt templates, Agent Search, data stores, and multimodal inputs.",
+          color: "var(--m1)",
+          soft: "var(--m1-soft)",
+          text: "var(--m1-text)"
+        },
+        {
+          id: "2",
+          anchor: "mod-2",
+          num: "02",
+          title: "Using coding agents for application development",
+          weight: "~17% of exam",
+          scope: "Antigravity, Agents CLI, Gemini CLI, MCP servers, custom skills/plugins/hooks/rules/subagents, and secure code-execution sandboxes.",
+          color: "var(--m2)",
+          soft: "var(--m2-soft)",
+          text: "var(--m2-text)"
+        },
+        {
+          id: "3",
+          anchor: "mod-3",
+          num: "03",
+          title: "Developing custom agents",
+          weight: "~33% of exam",
+          scope: "Model Garden selection, ADK, Managed Agents API, sessions & Memory Bank, RAG pipelines, Agent Identity, tools, MCP, A2A, and multi-agent orchestration.",
+          color: "var(--m3)",
+          soft: "var(--m3-soft)",
+          text: "var(--m3-text)"
+        },
+        {
+          id: "4",
+          anchor: "mod-4",
+          num: "04",
+          title: "Evaluating and deploying agentic workflows",
+          weight: "~22% of exam",
+          scope: "Golden datasets, ADK evalsets, Gen AI evaluation service, hill climbing, AgentOps, cost optimization, Agent Runtime, Cloud Run, and GKE.",
+          color: "var(--m4)",
+          soft: "var(--m4-soft)",
+          text: "var(--m4-text)"
+        },
+        {
+          id: "5",
+          anchor: "mod-5",
+          num: "05",
+          title: "Securing and governing agentic workflows",
+          weight: "~15% of exam",
+          scope: "Agent Gateway, Agent Registry, PAB & Agent Identity, OAuth 2.0 delegated auth, Model Armor, RAG security, threat modeling, HITL, and enterprise governance.",
+          color: "var(--m5)",
+          soft: "var(--m5-soft)",
+          text: "var(--m5-text)"
+        }
+      ];
+
+      // Complete verified catalog of all 64 directories in 03_html5_courses/
+      const COURSES = [
+        // 0 · Cross-domain Exam Prep (1)
+        {
+          dir: "T-AAPREP-B",
+          entry: "index.html",
+          mod: "0",
+          title: "Build a Certification Study Guide: PAA Exam Prep",
+          desc: "Walks through organizing the official exam blueprint, study sources, prompts, and review modes with Gemini Notebook (NotebookLM).",
+          format: "Rise",
+          words: 2778,
+          updated: "2026-11-12",
+          tags: ["Cross-domain", "NotebookLM"]
+        },
+
+        // 1 · Building agents using low-code tools (18)
+        {
+          dir: "C-AGTSPI-B",
+          entry: "index.html",
+          mod: "1",
+          title: "Introduction to Gemini Enterprise v2.0",
+          desc: "Core architecture of the Gemini Enterprise app, including AI agents, enterprise search, and connected data sources.",
+          format: "Rise",
+          words: 8760,
+          updated: "2026-09-01",
+          tags: ["Gemini Enterprise"]
+        },
+        {
+          dir: "P-AFLRSD-A",
+          entry: "index.html",
+          mod: "1",
+          title: "A First Look at Gemini Agent",
+          desc: "Deep 18-lesson review covering agent runtime, platform components, task lifecycle, SaaS onboarding, user identities, connectors, and skills.",
+          format: "HTML",
+          pages: 18,
+          words: 42675,
+          updated: "2026-12-20",
+          tags: ["Deep dive", "Also M3"]
+        },
+        {
+          dir: "T-GEAPLAB-B",
+          entry: "index.html",
+          mod: "1",
+          title: "Create Your First Gemini Enterprise Application",
+          desc: "Hands-on interactive simulation connecting Google Drive, Calendar, and Cloud Storage to a Gemini Enterprise app and pre-built agents.",
+          format: "Evolve",
+          words: 178,
+          kind: "Simulation",
+          updated: "2026-08-23",
+          tags: ["Simulation"]
+        },
+        {
+          dir: "C-ORCHMA-B",
+          entry: "index.html",
+          mod: "1",
+          title: "Orchestrate Multi-Agent Workflows with Gemini Enterprise",
+          desc: "GEAR module exploring how multi-agent workflows scale inside Gemini Enterprise for day-to-day enterprise operations.",
+          format: "Evolve",
+          words: 550,
+          kind: "Video module",
+          updated: "2026-04-14",
+          tags: ["GEAR", "Workflows"]
+        },
+        {
+          dir: "C-AAIBW-B",
+          entry: "index.html",
+          mod: "1",
+          title: "Apply AI Agents in Business Workflows",
+          desc: "Capstone course in Power Skills for AI Adoption covering foundational grounding, tool selection, and end-to-end business workflow integration.",
+          format: "Evolve",
+          words: 9275,
+          updated: "2026-12-18",
+          tags: ["Workflows"]
+        },
+        {
+          dir: "P-CEOO-I",
+          entry: "index.html",
+          mod: "1",
+          title: "Introduction to Gemini for Customer Experience",
+          desc: "Overview of Gemini for Customer Experience products including CX Agent Studio, Agent Assist, and CX Insights.",
+          format: "Rise",
+          words: 157,
+          kind: "Course intro",
+          updated: "2026-10-27",
+          tags: ["CX", "Intro"]
+        },
+        {
+          dir: "T-CXAGSF-I",
+          entry: "index.html",
+          mod: "1",
+          title: "Customer Experience Agent Studio: Fundamentals",
+          desc: "Core concepts, agent configuration, tools, and workflow building blocks in CX Agent Studio.",
+          format: "Rise",
+          words: 13863,
+          updated: "2026-06-02",
+          tags: ["CX Agent Studio"]
+        },
+        {
+          dir: "T-CXASDT-A",
+          entry: "index.html",
+          mod: "1",
+          title: "Customer Experience Agent Studio: Design and Test Solutions",
+          desc: "End-to-end design, structured testing, and solution refinement patterns for production CX Agent Studio deployments.",
+          format: "Rise",
+          words: 16536,
+          updated: "2026-10-02",
+          tags: ["CX Agent Studio", "Also M4"]
+        },
+        {
+          dir: "P-ECXAT-A",
+          entry: "P-ECXAT-A_course_introduction.html",
+          customEntry: true,
+          mod: "1",
+          title: "Extend CX Agents with Tools, Agents, and MCPs",
+          desc: "Enterprise retail case study, tool schemas, Python controllers, SCRAPI testing, data stores, OpenAPI connectors, and multi-agent MCP/A2A protocols.",
+          format: "HTML",
+          pages: 9,
+          words: 22669,
+          updated: "2026-12-18",
+          tags: ["CX Agent Studio", "Also M3/M4"]
+        },
+        {
+          dir: "T-BDFCX-I",
+          entry: "index.html",
+          mod: "1",
+          title: "Create Conversational Agents with Stateful Flows",
+          desc: "Building deterministic state-based conversational workflows using pages, transition routes, parameters, and event handlers.",
+          format: "Rise",
+          words: 15909,
+          updated: "2025-10-17",
+          tags: ["Stateful flows"]
+        },
+        {
+          dir: "T-GNPLAY-A",
+          entry: "index.html",
+          mod: "1",
+          title: "Create Agents with Generative Playbooks",
+          desc: "Authoring goal-driven generative playbooks, natural-language instructions, and dynamic agent behavior alongside stateful flows.",
+          format: "Rise",
+          words: 9199,
+          updated: "2026-05-19",
+          tags: ["Playbooks"]
+        },
+        {
+          dir: "P-ISOO-I",
+          entry: "index.html",
+          mod: "1",
+          title: "Create Data Stores for Gen AI Applications",
+          desc: "Connect unstructured and structured enterprise content to search, recommendation, and Gemini platform applications via data stores.",
+          format: "Rise",
+          words: 147,
+          kind: "Course intro",
+          updated: "2026-10-23",
+          tags: ["Agent Search", "Intro"]
+        },
+        {
+          dir: "P-ISAEAD-A",
+          entry: "index.html",
+          mod: "1",
+          title: "Improve Agent Search Results on Agent Platform",
+          desc: "Introduction to tuning relevance, ranking, and retrieval quality for enterprise Agent Search experiences.",
+          format: "Rise",
+          words: 440,
+          kind: "Course intro",
+          updated: "2026-06-12",
+          tags: ["Agent Search", "Intro"]
+        },
+        {
+          dir: "P-ISASAD-A",
+          entry: "index.html",
+          mod: "1",
+          title: "Agent Search Analytics on Agent Platform",
+          desc: "Introduction to tracking query metrics, engagement signals, and search quality analytics on Agent Platform.",
+          format: "Rise",
+          words: 434,
+          kind: "Course intro",
+          updated: "2026-05-21",
+          tags: ["Agent Search", "Intro"]
+        },
+        {
+          dir: "P-ISASRD-A",
+          entry: "index.html",
+          mod: "1",
+          title: "Agent Search UI Configurations on Agent Platform",
+          desc: "Introduction to configuring widgets, layouts, and enterprise search user interfaces on Agent Platform.",
+          format: "Rise",
+          words: 453,
+          kind: "Course intro",
+          updated: "2026-05-21",
+          tags: ["Agent Search", "Intro"]
+        },
+        {
+          dir: "P-GENREC-I",
+          entry: "index.html",
+          mod: "1",
+          title: "Recommendations with Agent Search",
+          desc: "Introduction to building personalized content and catalog recommendation engines powered by Agent Search.",
+          format: "Rise",
+          words: 324,
+          kind: "Course intro",
+          updated: "2026-05-21",
+          tags: ["Agent Search", "Intro"]
+        },
+        {
+          dir: "P-VAEIMD-I",
+          entry: "index.html",
+          mod: "1",
+          title: "Understand and Respond to Media",
+          desc: "Introduction to ingesting and reasoning over multimodal inputs such as images, audio, and video in generative workflows.",
+          format: "Rise",
+          words: 464,
+          kind: "Course intro",
+          updated: "2026-07-08",
+          tags: ["Multimodal", "Intro"]
+        },
+        {
+          dir: "P-VAOO-I",
+          entry: "index.html",
+          mod: "1",
+          title: "Engineer Effective Prompts for Generative Models",
+          desc: "Introduction to structured prompting techniques including system instructions, few-shot examples, and chain-of-thought templates.",
+          format: "Rise",
+          words: 223,
+          kind: "Course intro",
+          updated: "2026-10-23",
+          tags: ["Prompting", "Intro"]
+        },
+
+        // 2 · Using coding agents for application development (6)
+        {
+          dir: "P-AACLID-I",
+          entry: "index.html",
+          mod: "2",
+          title: "Accelerate Agent Development with Antigravity and Agents CLI",
+          desc: "Augmenting Antigravity with Agents CLI, custom skills, MCP servers, and enterprise automation to build, scale, and govern agents.",
+          format: "Rise",
+          words: 6010,
+          updated: "2026-10-14",
+          tags: ["Antigravity", "Agents CLI"]
+        },
+        {
+          dir: "T-LWGA-B",
+          entry: "index.html",
+          mod: "2",
+          title: "Liftoff with Google Antigravity: Build a Video Game with AI",
+          desc: "Hands-on v3.0 workshop using Antigravity workflows, planning, rules, and iterative coding-agent loops to ship a working game.",
+          format: "Rise",
+          words: 15758,
+          updated: "2026-11-25",
+          tags: ["Antigravity", "Lab"]
+        },
+        {
+          dir: "T-GEMCLI-B",
+          entry: "index.html",
+          mod: "2",
+          title: "Accelerate App Development with Gemini CLI",
+          desc: "Using terminal-based coding agents for refactoring, debugging, test authoring, and workflow automation.",
+          format: "Rise",
+          words: 10600,
+          updated: "2026-05-06",
+          tags: ["Gemini CLI"]
+        },
+        {
+          dir: "P-ACLIED-I",
+          entry: "index.html",
+          mod: "2",
+          title: "Administer Gemini CLI for Enterprise Solutions",
+          desc: "Enterprise configuration, policy administration, access controls, and operational rollout of Gemini CLI across engineering teams.",
+          format: "Rise",
+          words: 2315,
+          updated: "2026-10-23",
+          tags: ["Gemini CLI", "Also M5"]
+        },
+        {
+          dir: "P-LDSBXD-A",
+          entry: "index.html",
+          mod: "2",
+          title: "Build Enterprise Agents with Code Execution on Gemini Platform",
+          desc: "Enabling AI agents to write and run code safely inside isolated, secure sandboxed execution environments.",
+          format: "Rise",
+          words: 3523,
+          updated: "2026-10-15",
+          tags: ["Sandboxes"]
+        },
+        {
+          dir: "P-GCAEB-A",
+          entry: "index.html",
+          mod: "2",
+          title: "Gemini Code Assist Enterprise Boosts Developer Productivity with AI",
+          desc: "Codebase customization, IDE integrations, and AI-assisted development workflows across Google Cloud services.",
+          format: "Rise",
+          words: 1806,
+          updated: "2025-12-12",
+          tags: ["Code Assist"]
+        },
+
+        // 3 · Developing custom agents (18)
+        {
+          dir: "P-LDATSD-A",
+          entry: "index.html",
+          mod: "3",
+          title: "Build Agents with the Agent Development Kit",
+          desc: "Core ADK architecture for developing custom code-first agents, tools, state management, and multi-agent orchestration.",
+          format: "Rise",
+          words: 8861,
+          updated: "2026-10-14",
+          tags: ["ADK"]
+        },
+        {
+          dir: "P-BDMGFD-A",
+          entry: "index.html",
+          mod: "3",
+          title: "Build with the Managed Agents API on Gemini Platform",
+          desc: "Designing and integrating custom agentic applications using the Managed Agents API and hosted runtime primitives.",
+          format: "Rise",
+          words: 6165,
+          updated: "2026-10-14",
+          tags: ["Managed Agents API"]
+        },
+        {
+          dir: "T-GCAGNT-B",
+          entry: "index.html",
+          mod: "3",
+          title: "Understand Google Cloud Agents v1.2",
+          desc: "Comprehensive guide to designing, building, and deploying LLM-powered agents across Google Cloud services.",
+          format: "Rise",
+          words: 22912,
+          updated: "2026-10-30",
+          tags: ["Architecture", "Deep dive"]
+        },
+        {
+          dir: "T-GEAR01A-B",
+          entry: "index.html",
+          mod: "3",
+          title: "GEAR 2.0 LP1: Introduction to Agents and Google's Agent Ecosystem",
+          desc: "Welcome and wrap-up module framing Learning Path 1 of the Gemini Enterprise Agent Ready (GEAR) program.",
+          format: "Evolve",
+          words: 680,
+          kind: "Welcome & Wrap-Up",
+          updated: "2026-09-04",
+          tags: ["GEAR LP1"]
+        },
+        {
+          dir: "T-DEVFUN-I",
+          entry: "index.html",
+          mod: "3",
+          title: "Agent Fundamentals",
+          desc: "Foundations of reasoning loops, model capabilities, tools, and architectural building blocks for enterprise agents.",
+          format: "Evolve",
+          words: 5290,
+          updated: "2026-06-30",
+          tags: ["GEAR LP1 · C1a"]
+        },
+        {
+          dir: "T-EAGNTS-B",
+          entry: "index.html",
+          mod: "3",
+          title: "Enterprise Agents and Use Cases",
+          desc: "Evaluating high-impact enterprise agent patterns, workflows, and real-world automation use cases.",
+          format: "Evolve",
+          words: 3237,
+          updated: "2026-07-16",
+          tags: ["GEAR LP1 · C1b"]
+        },
+        {
+          dir: "T-GEAR02A-B",
+          entry: "index.html",
+          mod: "3",
+          title: "GEAR 2.0 LP2: Develop Agents with Agent Development Kit (ADK)",
+          desc: "Welcome and wrap-up module guiding learners through ADK development courses in Learning Path 2.",
+          format: "Evolve",
+          words: 942,
+          kind: "Welcome & Wrap-Up",
+          updated: "2026-09-04",
+          tags: ["GEAR LP2"]
+        },
+        {
+          dir: "T-DEVAGENT-I",
+          entry: "index.html",
+          mod: "3",
+          title: "Build Your First Agent with Agent Development Kit (ADK)",
+          desc: "Hands-on introduction to structuring, configuring, and running custom Python agents using ADK.",
+          format: "Evolve",
+          words: 7887,
+          updated: "2026-10-23",
+          tags: ["GEAR LP2 · C2", "ADK"]
+        },
+        {
+          dir: "T-DEVAGENTOPT-I",
+          entry: "index.html",
+          mod: "3",
+          title: "Optimize Agent Behavior",
+          desc: "Tuning instructions, model parameters, reasoning strategies, and control flows for reliable ADK agent behavior.",
+          format: "Evolve",
+          words: 9597,
+          updated: "2026-10-23",
+          tags: ["GEAR LP2 · C4", "ADK"]
+        },
+        {
+          dir: "T-DEVAGENTMEM-B",
+          entry: "index.html",
+          mod: "3",
+          title: "Manage Agent Memory and State",
+          desc: "Working with managed sessions, scoped state keys, artifacts, and cross-session Memory Bank persistence in ADK.",
+          format: "Evolve",
+          words: 7838,
+          updated: "2026-10-23",
+          tags: ["GEAR LP2 · C5", "Memory"]
+        },
+        {
+          dir: "T-DEVAGENTTOOL-B",
+          entry: "index.html",
+          mod: "3",
+          title: "Add Agent Capabilities with Tools",
+          desc: "Deep guide to function tools, built-in tools, OpenAPI integrations, and MCP servers for extending ADK agents.",
+          format: "Evolve",
+          words: 17227,
+          updated: "2026-10-23",
+          tags: ["GEAR LP2 · C6", "Tools & MCP"]
+        },
+        {
+          dir: "T-GEAR05A-B",
+          entry: "index.html",
+          mod: "3",
+          title: "GEAR 2.0 LP5: Build High-Performance Multi-Agent Systems",
+          desc: "Welcome and wrap-up module framing multi-agent orchestration and performance patterns in Learning Path 5.",
+          format: "Evolve",
+          words: 692,
+          kind: "Welcome & Wrap-Up",
+          updated: "2026-09-04",
+          tags: ["GEAR LP5"]
+        },
+        {
+          dir: "P-VAFEDMG-A",
+          entry: "index.html",
+          mod: "3",
+          title: "Find, Explore and Deploy Model Garden Models",
+          desc: "Introduction to comparing foundation models, SLMs, and open-weight models in Model Garden based on cost, capability, and deployment fit.",
+          format: "Rise",
+          words: 507,
+          kind: "Course intro",
+          updated: "2026-05-19",
+          tags: ["Model Garden", "Intro"]
+        },
+        {
+          dir: "P-VADFSD-A",
+          entry: "index.html",
+          mod: "3",
+          title: "Implement RAG with Agent Platform",
+          desc: "Introduction to designing retrieval-augmented generation pipelines with embeddings, vector search, and grounding.",
+          format: "Rise",
+          words: 496,
+          kind: "Course intro",
+          updated: "2026-05-27",
+          tags: ["RAG", "Intro"]
+        },
+        {
+          dir: "P-EAFCAG-I",
+          entry: "index.html",
+          mod: "3",
+          title: "Empower Gen AI Apps with Tool Use v1.2",
+          desc: "Function calling, structured tool schemas, grounding with external APIs, and reliable execution patterns.",
+          format: "Rise",
+          words: 4312,
+          updated: "2026-10-28",
+          tags: ["Tool use"]
+        },
+        {
+          dir: "P-TAGSOC-A",
+          entry: "index.html",
+          mod: "3",
+          title: "Transition to Agentic Security Operations with Gemini and MCP",
+          desc: "Applying Gemini and MCP servers to automate alert triage, threat intelligence, and proactive SecOps investigations.",
+          format: "Rise",
+          words: 8142,
+          updated: "2026-10-23",
+          tags: ["MCP", "Also M5"]
+        },
+        {
+          dir: "P-ODPLDD-A",
+          entry: "index.html",
+          mod: "3",
+          title: "Orchestrate Data Pipelines with Data Agents",
+          desc: "Moving from manual scripts to resilient, autonomous data preparation, quality, and transformation pipelines.",
+          format: "Rise",
+          words: 6746,
+          updated: "2026-04-15",
+          tags: ["Data agents"]
+        },
+        {
+          dir: "P-ORIWAD-A",
+          entry: "index.html",
+          mod: "3",
+          title: "Build Custom Data Agents and Agentic Workflows for DataOps",
+          desc: "Architecting and deploying custom agentic DataOps workflows across enterprise data platforms.",
+          format: "Rise",
+          words: 10506,
+          updated: "2026-04-15",
+          tags: ["DataOps"]
+        },
+
+        // 4 · Evaluating and deploying agentic workflows (11)
+        {
+          dir: "P-EVUMOD-A",
+          entry: "index.html",
+          mod: "4",
+          title: "Evaluate Generative and Agentic Systems",
+          desc: "Designing golden datasets, evaluation metrics, trajectory checks, autoraters, and continuous quality pipelines.",
+          format: "Rise",
+          words: 16715,
+          updated: "2026-10-14",
+          tags: ["Evaluation"]
+        },
+        {
+          dir: "P-VEEPTD-A",
+          entry: "index.html",
+          mod: "4",
+          title: "Evaluate Agents on Gemini Platform",
+          desc: "Applying the Gen AI evaluation service and ADK evalsets to measure tool execution, retrieval quality, and final responses.",
+          format: "Rise",
+          words: 11714,
+          updated: "2026-10-15",
+          tags: ["Evaluation", "ADK evalset"]
+        },
+        {
+          dir: "P-UMHHZD-A",
+          entry: "index.html",
+          mod: "4",
+          title: "Hill Climb Generative and Agentic Systems",
+          desc: "Systematic trajectory diagnostics and iterative optimization across prompts, models, tools, skills, latency, cost, and redesign.",
+          format: "Rise",
+          words: 15115,
+          updated: "2026-09-11",
+          tags: ["Optimization", "Troubleshooting"]
+        },
+        {
+          dir: "P-MDEVLD-A",
+          entry: "index.html",
+          mod: "4",
+          title: "Model Evaluation on Vertex AI",
+          desc: "Introduction to evaluating foundation model outputs, benchmarks, and task-specific metrics on Vertex AI.",
+          format: "Rise",
+          words: 400,
+          kind: "Course intro",
+          updated: "2025-07-23",
+          tags: ["Evaluation", "Intro"]
+        },
+        {
+          dir: "T-AGTOPS-I",
+          entry: "index.html",
+          mod: "4",
+          title: "AgentOps: Operationalize AI Agents on Google Cloud",
+          desc: "CI/CD pipelines, observability, tracing, QA loops, governance touchpoints, and FinOps practices for production agents.",
+          format: "Rise",
+          words: 10421,
+          updated: "2026-07-01",
+          tags: ["AgentOps", "Also M5"]
+        },
+        {
+          dir: "P-TSCCMD-A",
+          entry: "index.html",
+          mod: "4",
+          title: "Cost Estimation and Optimization for Agentic Solutions",
+          desc: "Modeling tokenomics, context-caching savings, model tiering, and runtime cost efficiency across agent architectures.",
+          format: "Rise",
+          words: 14110,
+          updated: "2026-10-15",
+          tags: ["FinOps & Cost"]
+        },
+        {
+          dir: "T-GEAR03A-B",
+          entry: "index.html",
+          mod: "4",
+          title: "GEAR 2.0 LP3: Deploy Production-Ready Agents",
+          desc: "Welcome and wrap-up module framing deployment runtimes and production readiness in GEAR Learning Path 3.",
+          format: "Evolve",
+          words: 796,
+          kind: "Welcome & Wrap-Up",
+          updated: "2026-09-04",
+          tags: ["GEAR LP3"]
+        },
+        {
+          dir: "T-DEVAGENTDEPLOY-A",
+          entry: "index.html",
+          mod: "4",
+          title: "Deploy Your First Agent",
+          desc: "Taking ADK agents from localhost to Vertex AI Agent Engine (Agent Runtime) and Cloud Run with optional Memory Bank.",
+          format: "Evolve",
+          words: 6483,
+          updated: "2026-10-23",
+          tags: ["GEAR LP3 · C3", "Agent Runtime"]
+        },
+        {
+          dir: "T-AICRUN-B",
+          entry: "index.html",
+          mod: "4",
+          title: "Deploy and Scale AI Models with Cloud Run",
+          desc: "Serving, autoscaling, GPU/CPU tuning, and production operations for AI workloads running on Cloud Run.",
+          format: "Rise",
+          words: 5190,
+          updated: "2026-07-30",
+          tags: ["Cloud Run"]
+        },
+        {
+          dir: "T-GEAR04A-B",
+          entry: "index.html",
+          mod: "4",
+          title: "GEAR 2.0 LP4: Scale Agents Across the Enterprise",
+          desc: "Welcome and wrap-up module framing enterprise-wide scaling patterns in GEAR Learning Path 4.",
+          format: "Evolve",
+          words: 748,
+          kind: "Welcome & Wrap-Up",
+          updated: "2026-09-04",
+          tags: ["GEAR LP4"]
+        },
+        {
+          dir: "T-AIDES-I",
+          entry: "index.html",
+          mod: "4",
+          title: "AI Infrastructure: Orchestration and Automation",
+          desc: "Production-grade AI workload orchestration and automated scaling fundamentals on Google Kubernetes Engine (GKE).",
+          format: "Evolve",
+          words: 6213,
+          updated: "2026-09-04",
+          tags: ["GKE"]
+        },
+
+        // 5 · Securing and governing agentic workflows (10)
+        {
+          dir: "P-GRAWYD-A",
+          entry: "index.html",
+          mod: "5",
+          title: "Govern Agents with Agent Gateway, Registry, and Policies",
+          desc: "Centralized agent governance, enterprise networking, IAM/IAP access control, content guardrails, discovery, and monitoring.",
+          format: "Rise",
+          words: 7069,
+          updated: "2026-10-29",
+          tags: ["Agent Gateway", "Registry"]
+        },
+        {
+          dir: "P-AGAGID-A",
+          entry: "course_2_index.html",
+          customEntry: true,
+          mod: "5",
+          title: "Agentic Governance Infrastructure, Policy Enforcement, and Observability",
+          desc: "Ingress/egress Agent Gateway with PSC, REQUEST_AUTHZ & CONTENT_AUTHZ policies, agent traces, CSCC, Terraform, and an interactive packet inspector game.",
+          format: "HTML",
+          pages: 8,
+          words: 15788,
+          updated: "2026-10-05",
+          tags: ["Agent Gateway", "Terraform"]
+        },
+        {
+          dir: "P-SERCUD-A",
+          entry: "index.html",
+          mod: "5",
+          title: "Secure Your Agents with Gemini Platform",
+          desc: "Agent threat landscape, security boundaries, Agent Identity vs. service accounts, delegated multi-legged OAuth, network isolation, and guardrails.",
+          format: "Rise",
+          words: 9262,
+          updated: "2026-10-29",
+          tags: ["Agent Identity", "OAuth 2.0"]
+        },
+        {
+          dir: "P-MRKGGD-A",
+          entry: "P-MRKGGD-A_index.html",
+          customEntry: true,
+          mod: "5",
+          title: "Understand the Risks of Agentic Systems",
+          desc: "SAIF-aligned course exploring prompt injection, threat landscapes, agent authority and blast radius, and hybrid defense-in-depth.",
+          format: "HTML",
+          pages: 8,
+          words: 24952,
+          updated: "2026-12-17",
+          tags: ["SAIF", "Deep dive"]
+        },
+        {
+          dir: "T-MODARM-B",
+          entry: "index.html",
+          mod: "5",
+          title: "Model Armor: Securing AI Deployments",
+          desc: "Configuring Model Armor templates, prompt/response sanitization, sensitive data screening, and runtime safety guardrails.",
+          format: "Rise",
+          words: 7327,
+          updated: "2025-07-11",
+          tags: ["Model Armor"]
+        },
+        {
+          dir: "T-CUSTOMGENAISEC-I",
+          entry: "index.html",
+          mod: "5",
+          title: "Securing Retrieval-Augmented Generation (RAG) Systems",
+          desc: "Module 8 deep dive into RAG attack vectors, source grounding security, access-control enforcement, and data protection.",
+          format: "Rise",
+          words: 2165,
+          updated: "2025-03-05",
+          tags: ["RAG security"]
+        },
+        {
+          dir: "T-GEAR06A-B",
+          entry: "index.html",
+          mod: "5",
+          title: "GEAR 2.0 LP6: Govern and Secure Enterprise Agents",
+          desc: "Welcome and wrap-up module framing governance, policy, and security courses in GEAR Learning Path 6.",
+          format: "Evolve",
+          words: 694,
+          kind: "Welcome & Wrap-Up",
+          updated: "2026-09-04",
+          tags: ["GEAR LP6"]
+        },
+        {
+          dir: "P-DSGGE-I",
+          entry: "index.html",
+          mod: "5",
+          title: "Deliver, Scale, and Govern Gemini Enterprise Solutions",
+          desc: "Customer Engineer path spanning enterprise rollout, ADK/MCP/A2A agent delivery, and governing and securing the agent ecosystem.",
+          format: "Rise",
+          words: 2010,
+          updated: "2026-04-09",
+          tags: ["Governance", "Also M1/M3"]
+        },
+        {
+          dir: "P-DLGITD-I",
+          entry: "index.html",
+          mod: "5",
+          title: "Deploy Gemini to Transform Enterprises",
+          desc: "Architecture, provisioning, networking, user IAM, data stores, Model Armor integration, and governance & observability.",
+          format: "Rise",
+          words: 6491,
+          updated: "2026-12-02",
+          tags: ["IAM & Networking", "Also M4"]
+        },
+        {
+          dir: "C-GAIBCC-B",
+          entry: "index.html",
+          mod: "5",
+          title: "Govern AI for Safety, Compliance, and Cost",
+          desc: "Proactive AI governance foundations covering risk identification, regulatory compliance guardrails, safety controls, and cost accountability.",
+          format: "Evolve",
+          words: 5656,
+          updated: "2026-11-09",
+          tags: ["Compliance", "Cost"]
+        }
+      ];
+
+      const STORAGE_DONE = "paa_html5_done_v1";
+      const STORAGE_THEME = "paa_html5_theme_v1";
+      const STORAGE_VIEW = "paa_html5_view_v1";
+
+      const state = {
+        search: "",
+        mod: "all",
+        format: "all",
+        status: "all",
+        view: "grid",
+        done: new Set()
+      };
+
+      // Load saved preferences safely
+      try {
+        const rawDone = localStorage.getItem(STORAGE_DONE);
+        if (rawDone) JSON.parse(rawDone).forEach(d => state.done.add(d));
+        const savedView = localStorage.getItem(STORAGE_VIEW);
+        if (savedView === "grid" || savedView === "compact") state.view = savedView;
+      } catch (_) {}
+
+      const initTheme = () => {
+        let theme = null;
+        try { theme = localStorage.getItem(STORAGE_THEME); } catch (_) {}
+        if (!theme) {
+          theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        applyTheme(theme, false);
+      };
+
+      const applyTheme = (theme, save = true) => {
+        document.documentElement.setAttribute("data-theme", theme);
+        const label = document.getElementById("themeLabel");
+        const icon = document.getElementById("themeIcon");
+        if (theme === "dark") {
+          label.textContent = "Light mode";
+          icon.innerHTML = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>';
+        } else {
+          label.textContent = "Dark mode";
+          icon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+        }
+        if (save) {
+          try { localStorage.setItem(STORAGE_THEME, theme); } catch (_) {}
+        }
+      };
+
+      const saveDone = () => {
+        try { localStorage.setItem(STORAGE_DONE, JSON.stringify([...state.done])); } catch (_) {}
+      };
+
+      const formatWords = (w) => {
+        if (w >= 1000) return `${(w / 1000).toFixed(1)}k words`;
+        return `${w} words`;
+      };
+
+      const formatDate = (iso) => {
+        if (!iso) return "";
+        const [y, m] = iso.split("-");
+        const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+        return `${months[Number(m) - 1]} ${y}`;
+      };
+
+      const formatLabel = (c) => {
+        if (c.format === "HTML") return `HTML · ${c.pages} pages`;
+        if (c.format === "Rise") return "Articulate Rise";
+        return "Evolve";
+      };
+
+      const fmtClass = (f) => f === "Rise" ? "fmt-rise" : (f === "Evolve" ? "fmt-evolve" : "fmt-html");
+
+      const checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+      const arrowSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+
+      const el = (tag, attrs = {}, children = []) => {
+        const node = document.createElement(tag);
+        for (const [k, v] of Object.entries(attrs)) {
+          if (k === "class") node.className = v;
+          else if (k === "html") node.innerHTML = v;
+          else if (k === "style") node.setAttribute("style", v);
+          else if (v !== null && v !== undefined && v !== false) node.setAttribute(k, v === true ? "" : String(v));
+        }
+        for (const ch of (Array.isArray(children) ? children : [children])) {
+          if (ch === null || ch === undefined || ch === false) continue;
+          node.appendChild(typeof ch === "string" ? document.createTextNode(ch) : ch);
+        }
+        return node;
+      };
+
+      const courseHref = (c) => `./${encodeURIComponent(c.dir)}/${encodeURIComponent(c.entry)}`;
+
+      const makeDoneBtn = (c, extraClass = "") => {
+        const isDone = state.done.has(c.dir);
+        const btn = el("button", {
+          type: "button",
+          class: `done-btn ${extraClass}`.trim(),
+          "aria-pressed": String(isDone),
+          "aria-label": isDone ? `Mark ${c.title} as not completed` : `Mark ${c.title} as completed`,
+          "data-done-dir": c.dir,
+          html: `${checkSvg}<span>${isDone ? "Done" : "Mark done"}</span>`
+        });
+        return btn;
+      };
+
+      const renderCatalog = () => {
+        const root = document.getElementById("catalogRoot");
+        root.innerHTML = "";
+
+        for (const mod of MODULES) {
+          const modCourses = COURSES.filter(c => c.mod === mod.id);
+          const totalWords = modCourses.reduce((s, c) => s + c.words, 0);
+
+          const sec = el("section", {
+            class: "module-section",
+            id: mod.anchor,
+            "data-mod-section": mod.id,
+            style: `--mod-color:${mod.color};--mod-soft:${mod.soft};--mod-text:${mod.text}`
+          });
+
+          if (mod.id === "0") {
+            const c = modCourses[0];
+            const spotlight = el("div", {
+              class: `prep-spotlight course-card-wrap${state.done.has(c.dir) ? " is-done" : ""}`,
+              "data-course-dir": c.dir
+            }, [
+              el("div", {}, [
+                el("div", { class: "prep-badge" }, ["★ Official Study Guide · All 5 Modules"]),
+                el("h2", {}, [
+                  el("a", { href: courseHref(c) }, [c.title])
+                ]),
+                el("p", { class: "prep-desc" }, [c.desc]),
+                el("div", { class: "card-badges" }, [
+                  el("span", { class: "code-pill" }, [c.dir]),
+                  el("span", { class: "tag-pill neutral" }, [formatLabel(c)]),
+                  el("span", { class: "tag-pill neutral" }, [formatWords(c.words)]),
+                  el("span", { class: "tag-pill neutral" }, [`Updated ${formatDate(c.updated)}`])
+                ])
+              ]),
+              el("div", { class: "prep-actions" }, [
+                el("a", { class: "btn-primary", href: courseHref(c), html: `Open study guide ${arrowSvg}` }),
+                makeDoneBtn(c)
+              ])
+            ]);
+            sec.appendChild(spotlight);
+            root.appendChild(sec);
+            continue;
+          }
+
+          const header = el("div", { class: "module-header" }, [
+            el("div", { class: "module-head-left" }, [
+              el("div", { class: "module-num", "aria-hidden": "true" }, [mod.num]),
+              el("div", {}, [
+                el("div", { class: "module-title-row" }, [
+                  el("h2", {}, [mod.title]),
+                  el("span", { class: "weight-badge" }, [mod.weight])
+                ]),
+                el("p", { class: "module-scope" }, [mod.scope])
+              ])
+            ]),
+            el("div", { class: "module-stats" }, [
+              el("span", { class: "module-stat-text", "data-mod-stat": mod.id }, [
+                `${modCourses.length} courses · ${(totalWords / 1000).toFixed(1)}k words`
+              ]),
+              el("div", { class: "module-mini-bar", "aria-hidden": "true" }, [
+                el("div", { class: "module-mini-fill", "data-mod-bar": mod.id })
+              ])
+            ])
+          ]);
+
+          const grid = el("div", { class: `course-grid${state.view === "compact" ? " compact" : ""}` });
+
+          for (const c of modCourses) {
+            const isDone = state.done.has(c.dir);
+            const badges = el("div", { class: "card-badges" }, [
+              el("span", { class: "code-pill", title: `Directory: ${c.dir}` }, [c.dir]),
+              ...(c.tags || []).map(t => el("span", { class: "tag-pill" }, [t])),
+              c.customEntry ? el("span", { class: "tag-pill entry", title: "Directory uses a custom HTML entry file instead of index.html" }, [c.entry]) : null
+            ]);
+
+            const cardTop = el("div", { class: "card-top" }, [badges, makeDoneBtn(c)]);
+
+            const body = el("div", { class: "compact-body" }, [
+              el("h3", { class: "card-title" }, [
+                el("a", { href: courseHref(c) }, [c.title])
+              ]),
+              el("p", { class: "card-desc" }, [c.desc])
+            ]);
+
+            const metaItems = [
+              el("span", { class: "fmt-badge" }, [
+                el("span", { class: `fmt-dot ${fmtClass(c.format)}`, "aria-hidden": "true" }),
+                formatLabel(c)
+              ]),
+              el("span", {}, ["·"]),
+              el("span", {}, [c.kind ? c.kind : formatWords(c.words)])
+            ];
+
+            if (c.updated) {
+              metaItems.push(el("span", {}, ["·"]), el("span", {}, [formatDate(c.updated)]));
+            }
+
+            const foot = el("div", { class: "card-foot" }, [
+              el("div", { class: "card-meta" }, metaItems),
+              makeDoneBtn(c, "done-btn-compact"),
+              el("a", { class: "open-link", href: courseHref(c), "aria-label": `Open ${c.title}`, html: `Open ${arrowSvg}` })
+            ]);
+
+            const card = el("article", {
+              class: `course-card${isDone ? " is-done" : ""}`,
+              "data-course-dir": c.dir
+            }, [cardTop, body, foot]);
+
+            grid.appendChild(card);
+          }
+
+          sec.appendChild(header);
+          sec.appendChild(grid);
+          root.appendChild(sec);
+        }
+      };
+
+      const matchesFilter = (c) => {
+        if (state.mod !== "all" && c.mod !== state.mod) return false;
+        if (state.format !== "all" && c.format !== state.format) return false;
+        const isDone = state.done.has(c.dir);
+        if (state.status === "done" && !isDone) return false;
+        if (state.status === "todo" && isDone) return false;
+        const q = state.search.trim().toLowerCase();
+        if (q) {
+          const modObj = MODULES.find(m => m.id === c.mod);
+          const hay = [
+            c.dir,
+            c.title,
+            c.desc,
+            c.format,
+            c.kind || "",
+            c.entry,
+            ...(c.tags || []),
+            modObj ? modObj.title : ""
+          ].join(" ").toLowerCase();
+          return q.split(/\s+/).every(tok => hay.includes(tok));
+        }
+        return true;
+      };
+
+      const updateUI = () => {
+        let visibleTotal = 0;
+
+        for (const mod of MODULES) {
+          const modCourses = COURSES.filter(c => c.mod === mod.id);
+          let modVisible = 0;
+          let modDone = 0;
+          for (const c of modCourses) {
+            if (state.done.has(c.dir)) modDone++;
+            const show = matchesFilter(c);
+            const node = document.querySelector(`[data-course-dir="${c.dir}"]`);
+            if (node) {
+              node.hidden = !show;
+              node.classList.toggle("is-done", state.done.has(c.dir));
+            }
+            if (show) {
+              modVisible++;
+              visibleTotal++;
+            }
+          }
+
+          const sec = document.querySelector(`[data-mod-section="${mod.id}"]`);
+          if (sec) sec.hidden = modVisible === 0;
+
+          const statEl = document.querySelector(`[data-mod-stat="${mod.id}"]`);
+          if (statEl) {
+            const words = modCourses.reduce((s, c) => s + c.words, 0);
+            const suffix = modDone > 0 ? ` · ${modDone}/${modCourses.length} done` : ` · ${(words / 1000).toFixed(1)}k words`;
+            statEl.textContent = `${modVisible === modCourses.length ? modCourses.length : `${modVisible}/${modCourses.length}`} courses${suffix}`;
+          }
+
+          const barEl = document.querySelector(`[data-mod-bar="${mod.id}"]`);
+          if (barEl) {
+            barEl.style.width = `${modCourses.length ? Math.round((modDone / modCourses.length) * 100) : 0}%`;
+          }
+        }
+
+        // Sync done buttons
+        document.querySelectorAll("[data-done-dir]").forEach(btn => {
+          const d = btn.getAttribute("data-done-dir");
+          const c = COURSES.find(x => x.dir === d);
+          const isDone = state.done.has(d);
+          btn.setAttribute("aria-pressed", String(isDone));
+          if (c) {
+            btn.setAttribute("aria-label", isDone ? `Mark ${c.title} as not completed` : `Mark ${c.title} as completed`);
+          }
+          const span = btn.querySelector("span");
+          if (span) span.textContent = isDone ? "Done" : "Mark done";
+        });
+
+        // Overall progress
+        const totalDone = state.done.size;
+        document.getElementById("progressStat").textContent = `${totalDone} / ${COURSES.length}`;
+        document.getElementById("overallProgressBar").style.width = `${Math.round((totalDone / COURSES.length) * 100)}%`;
+
+        // Results meta & empty state
+        document.getElementById("resultsMeta").textContent = `Showing ${visibleTotal} of ${COURSES.length}`;
+        document.getElementById("emptyState").classList.toggle("show", visibleTotal === 0);
+
+        // Search clear / kbd indicator
+        const hasQ = state.search.length > 0;
+        document.getElementById("searchClear").classList.toggle("visible", hasQ);
+        document.getElementById("searchKbd").style.display = hasQ ? "none" : "inline-block";
+
+        // View toggle state
+        document.querySelectorAll(".course-grid").forEach(g => g.classList.toggle("compact", state.view === "compact"));
+        document.getElementById("viewGrid").classList.toggle("active", state.view === "grid");
+        document.getElementById("viewGrid").setAttribute("aria-pressed", String(state.view === "grid"));
+        document.getElementById("viewList").classList.toggle("active", state.view === "compact");
+        document.getElementById("viewList").setAttribute("aria-pressed", String(state.view === "compact"));
+
+        // Module pills active state
+        document.querySelectorAll("#modulePills .pill").forEach(p => {
+          const active = p.getAttribute("data-mod") === state.mod;
+          p.classList.toggle("active", active);
+          p.setAttribute("aria-selected", String(active));
+        });
+      };
+
+      const resetFilters = () => {
+        state.search = "";
+        state.mod = "all";
+        state.format = "all";
+        state.status = "all";
+        document.getElementById("searchInput").value = "";
+        document.getElementById("formatFilter").value = "all";
+        document.getElementById("statusFilter").value = "all";
+        updateUI();
+      };
+
+      // Initialize
+      initTheme();
+      renderCatalog();
+      updateUI();
+
+      // Detect file:// protocol and show helpful server tip
+      if (window.location.protocol === "file:") {
+        document.getElementById("fileWarning").classList.add("show");
+      }
+
+      document.getElementById("warnClose").addEventListener("click", () => {
+        document.getElementById("fileWarning").classList.remove("show");
+      });
+
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        const current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        applyTheme(current === "dark" ? "light" : "dark", true);
+      });
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        state.search = e.target.value;
+        updateUI();
+      });
+
+      document.getElementById("searchClear").addEventListener("click", () => {
+        state.search = "";
+        const inp = document.getElementById("searchInput");
+        inp.value = "";
+        inp.focus();
+        updateUI();
+      });
+
+      document.getElementById("formatFilter").addEventListener("change", (e) => {
+        state.format = e.target.value;
+        updateUI();
+      });
+
+      document.getElementById("statusFilter").addEventListener("change", (e) => {
+        state.status = e.target.value;
+        updateUI();
+      });
+
+      document.getElementById("viewGrid").addEventListener("click", () => {
+        state.view = "grid";
+        try { localStorage.setItem(STORAGE_VIEW, "grid"); } catch (_) {}
+        updateUI();
+      });
+
+      document.getElementById("viewList").addEventListener("click", () => {
+        state.view = "compact";
+        try { localStorage.setItem(STORAGE_VIEW, "compact"); } catch (_) {}
+        updateUI();
+      });
+
+      document.getElementById("modulePills").addEventListener("click", (e) => {
+        const pill = e.target.closest(".pill");
+        if (!pill) return;
+        state.mod = pill.getAttribute("data-mod");
+        updateUI();
+      });
+
+      document.getElementById("clearFiltersBtn").addEventListener("click", resetFilters);
+
+      // Blueprint bar jump buttons
+      document.querySelectorAll("[data-jump]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-jump");
+          const modId = targetId.replace("mod-", "");
+          if (state.mod !== "all" && state.mod !== modId) {
+            state.mod = "all";
+            updateUI();
+          }
+          const target = document.getElementById(targetId);
+          if (target) {
+            if (target.hidden) resetFilters();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Delegated completion checkbox toggle
+      document.getElementById("catalogRoot").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-done-dir]");
+        if (!btn) return;
+        const dir = btn.getAttribute("data-done-dir");
+        if (state.done.has(dir)) state.done.delete(dir);
+        else state.done.add(dir);
+        saveDone();
+        updateUI();
+      });
+
+      // Reset progress (two-step inline confirmation)
+      let resetTimer = null;
+      const resetBtn = document.getElementById("resetProgressBtn");
+      resetBtn.addEventListener("click", () => {
+        if (!resetBtn.classList.contains("confirming")) {
+          resetBtn.classList.add("confirming");
+          resetBtn.textContent = "Click again to clear all progress";
+          resetTimer = setTimeout(() => {
+            resetBtn.classList.remove("confirming");
+            resetBtn.textContent = "Reset progress";
+          }, 4000);
+          return;
+        }
+        clearTimeout(resetTimer);
+        state.done.clear();
+        saveDone();
+        resetBtn.classList.remove("confirming");
+        resetBtn.textContent = "Reset progress";
+        updateUI();
+      });
+
+      // Keyboard shortcuts: "/" focuses search, "Escape" clears search
+      document.addEventListener("keydown", (e) => {
+        const tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
+        if (e.key === "/" && tag !== "input" && tag !== "textarea" && tag !== "select") {
+          e.preventDefault();
+          document.getElementById("searchInput").focus();
+        } else if (e.key === "Escape" && document.activeElement === document.getElementById("searchInput")) {
+          if (state.search) {
+            state.search = "";
+            document.getElementById("searchInput").value = "";
+            updateUI();
+          } else {
+            document.activeElement.blur();
+          }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+﻿WEBVTT
+
+00:00:00.600 --> 00:00:03.937
+Now that you know how to build your intents and entities,
+
+00:00:03.937 --> 00:00:10.076
+let’s explore some best practices for their optimization.
+
+00:00:10.076 --> 00:00:12.979
+Training phrases should follow the basic conversational
+
+00:00:12.979 --> 00:00:17.149
+design principles previously covered
+in the Conversation Design fundamentals
+
+00:00:17.149 --> 00:00:23.922
+course in the ‘Foundations for building
+Conversational Agents’ learning path.
+
+00:00:23.922 --> 00:00:25.724
+These should be the sorts of phrases
+
+00:00:25.725 --> 00:00:30.730
+you expect users to say in production.
+
+00:00:30.730 --> 00:00:32.565
+As mentioned previously,
+
+00:00:32.565 --> 00:00:36.168
+if at all possible, using real human to human production
+
+00:00:36.168 --> 00:00:39.605
+utterances is a great way to configure a solid repository
+
+00:00:39.606 --> 00:00:44.444
+of training phrases for an intent.
+
+00:00:44.444 --> 00:00:47.013
+If you have plenty of utterances to choose from,
+
+00:00:47.013 --> 00:00:53.219
+always aim for utterances that are more commonly said by users.
+
+00:00:53.219 --> 00:00:58.425
+To accurately cover linguistic variety,
+try to always include representative
+
+00:00:58.425 --> 00:01:04.831
+examples, ones that differ in terms of grammar and word use.
+
+00:01:04.831 --> 00:01:06.566
+For instance, it’s best to
+
+00:01:06.566 --> 00:01:10.503
+include some shorter phrases like “pay my bill”,
+
+00:01:10.503 --> 00:01:15.408
+as well as longer phrases and sentences
+like “I just got something in the mail
+
+00:01:15.408 --> 00:01:20.712
+that says I need to pay my statement balance”.
+
+00:01:20.712 --> 00:01:24.283
+There is no recommended
+proportion of short to long phrases.
+
+00:01:24.284 --> 00:01:28.221
+Instead, you should base this on actual end-user inputs
+
+00:01:28.221 --> 00:01:32.559
+sent to your agent in production.
+
+00:01:32.559 --> 00:01:35.295
+However, you don’t need to include examples
+
+00:01:35.295 --> 00:01:37.597
+that only differ in capitalization,
+
+00:01:37.597 --> 00:01:42.669
+punctuation, or filler words.
+
+00:01:42.669 --> 00:01:43.303
+Finally,
+
+00:01:43.303 --> 00:01:47.740
+avoid adding every possible utterance
+you find: This can lead to overfitting
+
+00:01:47.740 --> 00:01:54.114
+the model, which is proven to be counter
+productive in terms of performance.
+
+00:01:54.114 --> 00:01:58.551
+Variety isn’t the only consideration
+you need to pay attention to.
+
+00:01:58.551 --> 00:02:02.155
+When one or more intents have significantly more training phrases
+
+00:02:02.155 --> 00:02:06.059
+than other intents, it causes the NLU model to bias
+
+00:02:06.059 --> 00:02:12.298
+in favor of the larger intents due to imbalanced data.
+
+00:02:12.298 --> 00:02:13.833
+For this reason you also need
+
+00:02:13.833 --> 00:02:18.705
+to take note of the number of training phrases.
+
+00:02:18.705 --> 00:02:21.407
+This intent bias can happen when the quantity
+
+00:02:21.407 --> 00:02:25.745
+of training phrases differs by an order of magnitude or more.
+
+00:02:25.745 --> 00:02:29.782
+In some cases, this is desired behavior
+because they correspond
+
+00:02:29.782 --> 00:02:34.520
+to end-user inputs more frequently
+observed in live traffic.
+
+00:02:34.520 --> 00:02:39.391
+So you might define some intents that
+should be matched more often than others.
+
+00:02:39.392 --> 00:02:42.729
+In other cases, this behavior may be undesirable
+
+00:02:42.729 --> 00:02:46.733
+because you don’t want a bias
+in favor of these larger intents.
+
+00:02:46.733 --> 00:02:50.836
+If this is the case, reduce the number
+of training phrases for these larger
+
+00:02:50.836 --> 00:02:57.843
+intents to be of the same order
+of magnitude as other intents.
+
+00:02:57.844 --> 00:03:01.481
+When annotating training phrases,
+you should annotate the intent’s
+
+00:03:01.481 --> 00:03:07.086
+entity types appropriately and consistently.
+
+00:03:07.086 --> 00:03:08.354
+The span of selected
+
+00:03:08.354 --> 00:03:12.292
+text for an annotation should include all the text
+
+00:03:12.292 --> 00:03:18.865
+that is necessary to match an entity,
+but no more than is necessary.
+
+00:03:18.865 --> 00:03:23.102
+Ensure that highlighted annotations
+are pointing to the correct entities
+
+00:03:23.102 --> 00:03:27.373
+and match the parameter name.
+
+00:03:27.373 --> 00:03:29.242
+Try to have at least three times
+
+00:03:29.242 --> 00:03:34.113
+as many training phrases as parameters.
+
+00:03:34.113 --> 00:03:36.382
+And, each parameter should be used
+
+00:03:36.382 --> 00:03:40.920
+in at least five training phrases.
+
+00:03:40.920 --> 00:03:44.424
+Consistent annotation is of paramount importance.
+
+00:03:44.424 --> 00:03:47.727
+Don’t annotate different examples with different patterns.
+
+00:03:47.727 --> 00:03:52.465
+That will confuse the training process.
+
+00:03:52.465 --> 00:03:56.603
+In this example the consistent annotations capture times simply
+
+00:03:56.603 --> 00:04:02.275
+as numbers, or including AM or PM,
+whereas the inconsistent annotations
+
+00:04:02.275 --> 00:04:08.281
+sometimes include extra words,
+such as “at”, “for” and “tomorrow”,
+
+00:04:08.281 --> 00:04:13.086
+which can cause problems for the model.
+
+00:04:13.086 --> 00:04:15.888
+Another key aspect of intent management,
+
+00:04:15.888 --> 00:04:19.959
+is to use different intents for different sorts of user requests.
+
+00:04:19.959 --> 00:04:22.228
+For instance, you could have a large number
+
+00:04:22.228 --> 00:04:25.298
+of different types of requests regarding hotspot.
+
+00:04:25.298 --> 00:04:28.801
+And each request might require its own treatment.
+
+00:04:28.801 --> 00:04:31.337
+In this instance, you should have a large number
+
+00:04:31.337 --> 00:04:35.942
+of different hotspot related intents.
+
+00:04:35.942 --> 00:04:40.580
+You should also design for reuse.
+
+00:04:40.580 --> 00:04:41.848
+In this example,
+
+00:04:41.848 --> 00:04:45.785
+a user is being asked if they’re ready
+to submit a promise to pay.
+
+00:04:45.785 --> 00:04:51.958
+In this case, “cancel”
+means the same thing as “no”.
+
+00:04:51.958 --> 00:04:53.660
+But it is worth emphasizing
+
+00:04:53.660 --> 00:04:57.297
+that “cancel” does not always mean
+the same thing as “no”.
+
+00:04:57.297 --> 00:05:01.134
+For a question like “You have an existing promise to pay.
+
+00:05:01.134 --> 00:05:02.702
+Do you know what you would like to do
+
+00:05:02.702 --> 00:05:06.572
+with it?”, “cancel” and “no” do not mean the same thing.
+
+00:05:06.572 --> 00:05:07.807
+In this case,
+
+00:05:07.807 --> 00:05:12.278
+it would be a good idea to have “cancel”
+and “no” in separate intents.
+
+00:05:12.278 --> 00:05:16.048
+This way, you can use your “no” intent even in cases
+
+00:05:16.048 --> 00:05:21.320
+where no does not mean the same thing as “cancel”.
+
+00:05:21.321 --> 00:05:25.825
+Another example relates to vague or ambiguous intents.
+
+00:05:25.825 --> 00:05:29.062
+Let’s illustrate this concept with a Telco example,
+
+00:05:29.062 --> 00:05:35.101
+in which you’re dealing with a company based in the United States.
+
+00:05:35.101 --> 00:05:39.806
+Some users may need plans for traveling
+from the United States to another country,
+
+00:05:39.806 --> 00:05:43.910
+and making calls from there.
+
+00:05:43.910 --> 00:05:48.081
+Others need plans for calling from the
+United States to another country.
+
+00:05:48.081 --> 00:05:51.017
+Some utterances clearly distinguish the two,
+
+00:05:51.017 --> 00:05:55.488
+whereas others are ambiguous.
+
+00:05:55.488 --> 00:05:56.589
+In this example,
+
+00:05:56.589 --> 00:06:01.327
+notice the vague international requests
+in the middle of the diagram.
+
+00:06:01.327 --> 00:06:04.297
+These requests can have multiple meanings.
+
+00:06:04.297 --> 00:06:07.567
+This is where you can use a disambiguation intent
+
+00:06:07.567 --> 00:06:12.105
+to narrow down the user’s request.
+
+00:06:12.105 --> 00:06:14.974
+To handle this disambiguation case properly,
+
+00:06:14.974 --> 00:06:19.946
+you would need three distinct intents:
+one for traveling from the United States,
+
+00:06:19.946 --> 00:06:26.986
+one for calling from the United States,
+and one for ambiguous utterances.
+
+00:06:26.986 --> 00:06:28.855
+Another tip for intent management
+
+00:06:28.855 --> 00:06:34.127
+is to use entity tagging to reduce
+similar training phrases in a template.
+
+00:06:34.127 --> 00:06:36.596
+For example, suppose you were considering
+
+00:06:36.596 --> 00:06:39.932
+adding the phrases shown in the right hand box.
+
+00:06:39.932 --> 00:06:42.402
+First, identify common templates,
+
+00:06:42.402 --> 00:06:49.375
+such as “I want to travel to X” and “I want to take a trip to X”
+
+00:06:49.375 --> 00:06:52.845
+Next, identify an appropriate entity type.
+
+00:06:52.845 --> 00:06:55.314
+You may be able to find an existing one,
+
+00:06:55.314 --> 00:06:59.519
+or you may need to create one.
+
+00:06:59.519 --> 00:07:04.123
+Templatize the training phrases and notice
+the improvements on the right.
+
+00:07:04.123 --> 00:07:08.161
+You have reduced six training phrases to two, by using entity
+
+00:07:08.161 --> 00:07:13.199
+tagging in the recurring slot to tag the country.
+
+00:07:13.199 --> 00:07:14.634
+Because entity tagging
+
+00:07:14.634 --> 00:07:18.905
+can simplify the training phrases,
+you do not use multiple templates.
+
+00:07:18.905 --> 00:07:22.300
+You only need each template once.

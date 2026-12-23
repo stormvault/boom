@@ -1,0 +1,242 @@
+﻿WEBVTT
+
+00:00:00.567 --> 00:00:03.636
+Now, let’s
+explore how to add intents to your agent.
+
+00:00:05.772 --> 00:00:08.641
+To create an intent
+in the Conversational Agents
+
+00:00:08.641 --> 00:00:11.644
+user interface, or UI,
+
+00:00:12.579 --> 00:00:15.582
+go to the manage tab and select “Intents”.
+
+00:00:17.617 --> 00:00:18.718
+Here, you’ll notice
+
+00:00:18.718 --> 00:00:21.721
+a list of your current intents.
+
+00:00:22.355 --> 00:00:23.390
+You can click the item
+
+00:00:23.390 --> 00:00:26.393
+that says “Create” to add a new one.
+
+00:00:27.660 --> 00:00:29.229
+Let’s go through the various steps
+
+00:00:29.229 --> 00:00:32.232
+you take as you add an intent.
+
+00:00:33.099 --> 00:00:35.068
+First, give it a name.
+
+00:00:35.068 --> 00:00:38.004
+In this example,
+the intent is called “head
+
+00:00:38.004 --> 00:00:41.007
+intent dot grocery item”.
+
+00:00:41.908 --> 00:00:42.842
+Next, add
+
+00:00:42.842 --> 00:00:45.845
+a label to describe
+what sort of intent it is.
+
+00:00:45.945 --> 00:00:49.282
+Here “contextual” has been selected
+because it is likely
+
+00:00:49.282 --> 00:00:52.619
+that this intent would be triggered
+in the middle of a conversation.
+
+00:00:54.654 --> 00:00:57.991
+Next, provide a brief description
+of the purpose of your intent.
+
+00:00:57.991 --> 00:01:01.861
+In this example,
+the intent’s purpose is to capture
+
+00:01:01.861 --> 00:01:05.999
+requests for particular grocery items,
+such as the number of carrots.
+
+00:01:08.168 --> 00:01:08.568
+The next
+
+00:01:08.568 --> 00:01:11.571
+section is the training phrases section.
+
+00:01:12.672 --> 00:01:13.873
+You may notice colorful
+
+00:01:13.873 --> 00:01:17.143
+highlighting for entities associated
+with these training phrases.
+
+00:01:17.143 --> 00:01:21.147
+In particular,
+the custom “produce” entity you defined
+
+00:01:21.147 --> 00:01:24.184
+earlier, has been included,
+along with a system
+
+00:01:24.184 --> 00:01:27.187
+entity called “number”.
+
+00:01:27.720 --> 00:01:30.723
+To tag part of a training phrase,
+
+00:01:31.825 --> 00:01:34.027
+select the relevant section.
+
+00:01:34.027 --> 00:01:37.030
+In this case “scallions”.
+
+00:01:37.764 --> 00:01:40.567
+And a window will pop up
+that lets you select
+
+00:01:40.567 --> 00:01:43.570
+which entity type you wish to use.
+
+00:01:44.737 --> 00:01:48.641
+At the bottom is the list of all
+the entities you have used for tagging.
+
+00:01:48.641 --> 00:01:54.214
+There is also an associated label
+for each entity called “Parameter id”.
+
+00:01:54.214 --> 00:01:58.251
+You’ll learn about parameters
+in more detail later in the course.
+
+00:02:00.386 --> 00:02:02.222
+Please note that when you create a new
+
+00:02:02.222 --> 00:02:06.025
+Conversational Agent
+in Conversational Agents, it contains
+
+00:02:06.025 --> 00:02:10.163
+two default intents, so training
+phrases can be added as appropriate.
+
+00:02:12.265 --> 00:02:12.999
+First, the
+
+00:02:12.999 --> 00:02:16.936
+Default Welcome Intent is used to greet
+the user, usually before
+
+00:02:16.936 --> 00:02:22.041
+the Conversational Agent may have received
+any specific requests.
+By default,
+
+00:02:22.308 --> 00:02:25.645
+it has simple training
+phrases like “Hi” or “Hello”
+
+00:02:25.979 --> 00:02:29.883
+because those are customary ways
+to begin a conversation.
+And,
+
+00:02:30.049 --> 00:02:33.052
+it responds
+back to the user with similar phrases.
+
+00:02:35.188 --> 00:02:38.191
+Next, let’s
+discuss the Default negative intent.
+
+00:02:38.725 --> 00:02:41.094
+The default negative intent
+is meant to tell
+
+00:02:41.094 --> 00:02:45.398
+Conversational Agents about phrases
+you anticipate that users may utter.
+
+00:02:45.398 --> 00:02:48.568
+These phrases should not be matched
+to similar
+
+00:02:48.568 --> 00:02:51.704
+training phrases
+that you want matched to something else.
+
+00:02:51.704 --> 00:02:55.241
+You need to come up with phrases
+that suit your use case.
+
+00:02:55.742 --> 00:02:59.579
+For instance, if your Conversational Agent
+was a room booking agent,
+
+00:02:59.846 --> 00:03:03.149
+you may have a training phrase
+such as “I'd like to book a room.”
+
+00:03:03.983 --> 00:03:07.887
+You wouldn’t expect a user to say “I'd
+like to buy a book about rooms”
+
+00:03:08.121 --> 00:03:11.591
+if they wanted to book a room.
+So this could be added
+
+00:03:11.591 --> 00:03:15.395
+as a phrase in the negative intent
+to avoid matching incorrectly.
+
+00:03:17.964 --> 00:03:21.134
+The process that
+the Conversational Agent uses to train
+
+00:03:21.134 --> 00:03:25.505
+the Natural Language Understanding
+(or NLU) model underpinning
+
+00:03:25.505 --> 00:03:30.210
+Conversational Agents, is referred
+to as “training the agent.” To do this,
+
+00:03:30.210 --> 00:03:35.014
+you configure common phrases or utterances
+which can be associated with an intent.
+
+00:03:35.515 --> 00:03:39.085
+These can
+then be used by the NLU model to recognize
+
+00:03:39.085 --> 00:03:42.956
+and match an utterance
+with the specific intent.
+By default,
+
+00:03:43.289 --> 00:03:46.726
+whenever you save your Conversational
+Agent, the training begins
+
+00:03:47.126 --> 00:03:50.964
+and the NLU engine processes
+all of the training phrases you added.
+
+00:03:51.831 --> 00:03:55.101
+This is configurable in the Machine
+Learning or ML Settings
+
+00:03:55.101 --> 00:03:56.936
+tab of your Conversational Agent.

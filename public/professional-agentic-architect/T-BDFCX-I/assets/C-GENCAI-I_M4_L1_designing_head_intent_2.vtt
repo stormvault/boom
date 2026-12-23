@@ -1,0 +1,118 @@
+﻿WEBVTT
+
+00:00:01.366 --> 00:00:05.523
+You’re now ready to start
+building a steering flow example.
+Let’s
+
+00:00:05.524 --> 00:00:09.595
+assume you do not want to use the Start
+Page of the Default Start Flow
+
+00:00:09.595 --> 00:00:11.162
+for your head intent collection.
+
+00:00:11.163 --> 00:00:15.134
+This means you need to create
+single flows and pages
+
+00:00:15.134 --> 00:00:18.938
+needed for the agent.
+Let’s
+also assume you need to add routing
+
+00:00:18.938 --> 00:00:21.907
+to get the user
+to the appropriate place in the agent.
+
+00:00:21.908 --> 00:00:24.977
+These routes should include
+whatever is required
+
+00:00:24.977 --> 00:00:26.512
+before collecting the head intent.
+
+00:00:26.512 --> 00:00:31.751
+For example, if you need
+some parameters to be preset to values,
+
+00:00:31.751 --> 00:00:35.787
+then these need to be configured
+along the way.
+But how do you actually
+
+00:00:35.788 --> 00:00:40.426
+initiate the routing, to ensure
+that the user starts at the right point?
+
+00:00:40.426 --> 00:00:42.094
+Typically systems will trigger
+
+00:00:42.094 --> 00:00:45.898
+a special intent, called the Default
+Welcome Intent.
+
+00:00:45.898 --> 00:00:49.435
+This is triggered on the very first
+turn of the conversation,
+
+00:00:49.435 --> 00:00:50.603
+before the user responds.
+
+00:00:50.603 --> 00:00:54.507
+This way,
+the first step in the conversation
+
+00:00:54.507 --> 00:00:58.511
+involves the agent asking the user
+what they wish to talk about.
+
+00:00:58.511 --> 00:01:01.881
+This is typically how
+a Conversational Agent initiates any
+
+00:01:01.881 --> 00:01:05.383
+conversation with a user.
+
+00:01:05.384 --> 00:01:08.654
+In this scenario,
+three things need to be added to the page
+
+00:01:08.654 --> 00:01:13.092
+where the head intent is collected:
+The first is a welcome message.
+
+00:01:13.092 --> 00:01:16.061
+For instance, “Hello,
+what are you calling about
+
+00:01:16.062 --> 00:01:19.098
+today?”
+Next, is Error handling.
+
+00:01:19.098 --> 00:01:22.902
+In case the user no-matches or no-inputs.
+
+00:01:22.902 --> 00:01:26.172
+Finally, add routes or route groups
+for each intent.
+
+00:01:26.172 --> 00:01:30.343
+In this example,
+there is one way of adding these things
+
+00:01:30.343 --> 00:01:34.246
+in, although there are many choices
+of how to do so.
+
+00:01:34.246 --> 00:01:38.451
+A brief note about routes:
+It is often considered best practice,
+
+00:01:38.451 --> 00:01:42.621
+to save the name of the head intent
+you matched as a parameter value.
+
+00:01:42.621 --> 00:01:47.099
+This will let you continue to route
+using that parameter.

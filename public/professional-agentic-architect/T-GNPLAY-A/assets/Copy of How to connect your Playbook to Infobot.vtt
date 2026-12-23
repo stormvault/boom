@@ -1,0 +1,331 @@
+WEBVTT
+
+00:00:01.375 --> 00:00:03.375
+Hi. I'm going to show you how to connect
+
+00:00:03.375 --> 00:00:06.375
+your generative playbook to Infobot.
+
+00:00:06.416 --> 00:00:09.291
+So here I have, freshly created agent.
+
+00:00:09.291 --> 00:00:12.500
+The first thing I'm going to do
+is go to tools and create.
+
+00:00:13.500 --> 00:00:15.583
+I'm going to choose open API.
+
+00:00:15.583 --> 00:00:18.583
+The pull down
+and switch it to data store.
+
+00:00:18.625 --> 00:00:22.166
+And here,
+since I'm doing this for the first time,
+
+00:00:22.166 --> 00:00:25.166
+I'm going to have to click this link
+
+00:00:25.291 --> 00:00:28.291
+and I will share this tab
+so that you can see what I'm doing.
+
+00:00:28.958 --> 00:00:33.666
+You end up, here where you have to kind
+of configure the agent.
+
+00:00:33.666 --> 00:00:37.041
+So, I'm going to give this
+the name of this opens
+
+00:00:37.625 --> 00:00:40.541
+a dog search
+
+00:00:40.541 --> 00:00:42.416
+and hit continue.
+
+00:00:42.416 --> 00:00:45.791
+Again,
+I already have a data store called AKC.
+
+00:00:46.166 --> 00:00:48.166
+It's a website,
+so I'm just going to connect that.
+
+00:00:53.750 --> 00:00:56.750
+And so we can take a look at it here.
+
+00:00:57.041 --> 00:00:59.000
+Everything looks good.
+
+00:00:59.000 --> 00:01:02.000
+So now we're going to head back
+
+00:01:03.250 --> 00:01:05.875
+to our,
+
+00:01:05.875 --> 00:01:08.000
+agent that we created over here.
+
+00:01:08.000 --> 00:01:11.000
+And this is,
+
+00:01:11.666 --> 00:01:13.625
+you just have to refresh your page
+
+00:01:13.625 --> 00:01:16.625
+to sort of
+see the changes that you just made.
+
+00:01:18.125 --> 00:01:20.250
+So now,
+
+00:01:20.250 --> 00:01:23.000
+when you go to tools and you go to create,
+
+00:01:23.000 --> 00:01:27.291
+when you choose data store,
+you will now see, your choices here.
+
+00:01:27.333 --> 00:01:30.750
+So under website
+I'm just going to select AKC,
+
+00:01:31.833 --> 00:01:34.041
+and give it a
+and you have to give it a tool name.
+
+00:01:34.041 --> 00:01:36.958
+So we're just going to say dog.
+
+00:01:36.958 --> 00:01:39.958
+Let's just say dog search.
+
+00:01:42.000 --> 00:01:45.000
+Search dog.
+
+00:01:45.500 --> 00:01:48.416
+Breed info.
+
+00:01:48.416 --> 00:01:50.958
+And hit save.
+
+00:01:50.958 --> 00:01:52.666
+So now we have our tool here.
+
+00:01:52.666 --> 00:01:54.458
+It's called dog search.
+
+00:01:54.458 --> 00:01:58.291
+Under playbooks
+we have our default table.
+
+00:01:58.708 --> 00:02:00.750
+We'll just make use of that for now.
+
+00:02:00.750 --> 00:02:06.500
+We'll create a goal here, to
+
+00:02:07.708 --> 00:02:11.291
+supply dog breed information.
+
+00:02:11.750 --> 00:02:17.208
+And steps We'll just kind of paste, and
+then you don't have to see me type them.
+
+00:02:17.666 --> 00:02:22.166
+But basically it's greeting user
+using the tool that we added
+
+00:02:22.625 --> 00:02:25.458
+dog search to find information.
+
+00:02:25.458 --> 00:02:27.500
+If there's an answer,
+return it to the user.
+
+00:02:27.500 --> 00:02:28.625
+If there's no answer response
+
+00:02:28.625 --> 00:02:31.708
+that you don't have an answer and ask
+if you can help with anything else.
+
+00:02:32.791 --> 00:02:34.625
+So we'll save that.
+
+00:02:34.625 --> 00:02:39.375
+Now the very important part is adding
+examples.
+
+00:02:39.875 --> 00:02:42.958
+It's going to create a new one here.
+
+00:02:42.958 --> 00:02:45.958
+And we'll call this one just greeting.
+
+00:02:46.625 --> 00:02:50.333
+Add a user utterance such as hi,
+
+00:02:51.541 --> 00:02:55.416
+an event utterance.
+
+00:02:58.250 --> 00:02:58.583
+Hello.
+
+00:02:58.583 --> 00:03:01.583
+I'm here to answer your question is
+how can I help?
+
+00:03:02.041 --> 00:03:03.041
+So we'll save that.
+
+00:03:03.041 --> 00:03:07.541
+That's just kind of a,
+generic greeting or add another example.
+
+00:03:09.375 --> 00:03:10.250
+That,
+
+00:03:10.250 --> 00:03:14.708
+is an example of a user
+asking a question,
+
+00:03:14.708 --> 00:03:17.791
+about dogs. So,
+
+00:03:20.000 --> 00:03:22.916
+Let's call it something like that.
+
+00:03:22.916 --> 00:03:27.125
+And a user utterance,
+
+00:03:30.125 --> 00:03:33.125
+Where is the Lakeland Terrier from?
+
+00:03:34.166 --> 00:03:36.916
+And in this case we will add tool,
+
+00:03:36.916 --> 00:03:40.208
+use a tool, use invocation example here.
+
+00:03:40.791 --> 00:03:45.375
+The tools of course dog search
+actually just the same thing,
+
+00:03:46.125 --> 00:03:51.500
+for input parameters, this is the query.
+
+00:03:51.750 --> 00:03:55.750
+So we'll put it in, in this format
+like this, a little bit of Json.
+
+00:03:55.750 --> 00:03:58.583
+There.
+
+00:03:58.583 --> 00:04:02.625
+And Oh, sorry.
+
+00:04:03.333 --> 00:04:05.958
+We'll call this, input
+
+00:04:05.958 --> 00:04:08.958
+or really request
+
+00:04:09.125 --> 00:04:12.625
+and under here on the under output,
+
+00:04:12.625 --> 00:04:15.625
+we'll call this response and.
+
+00:04:17.666 --> 00:04:20.666
+The, it's will be the answer
+
+00:04:20.875 --> 00:04:23.666
+that we get back.
+
+00:04:23.666 --> 00:04:25.458
+And that looks like this.
+
+00:04:28.791 --> 00:04:32.166
+That actually has a comma there. Save
+
+00:04:33.458 --> 00:04:34.583
+save again.
+
+00:04:34.583 --> 00:04:38.625
+And, so now we'll add an agent utterance
+
+00:04:39.291 --> 00:04:43.541
+that basically just gives you the answer
+to that question, right.
+
+00:04:44.541 --> 00:04:47.000
+We will hit save
+
+00:04:47.000 --> 00:04:49.166
+and that should be it.
+
+00:04:49.166 --> 00:04:52.250
+So now we can if we launch the test agent,
+
+00:04:52.833 --> 00:04:55.583
+just make sure everything here is
+correct.
+
+00:04:55.583 --> 00:04:58.958
+Playbook default playbook
+and start it off by saying hi.
+
+00:05:01.333 --> 00:05:03.208
+And then we will ask,
+
+00:05:03.208 --> 00:05:06.208
+where is the Lakeland
+
+00:05:06.500 --> 00:05:09.500
+Terrier from?
+
+00:05:15.125 --> 00:05:15.833
+There you go.
+
+00:05:15.833 --> 00:05:19.291
+And so just to give you another example,
+let's ask something like,
+
+00:05:20.041 --> 00:05:23.041
+you know, what is,
+
+00:05:24.250 --> 00:05:27.250
+And, and, German Shepherd.
+
+00:05:34.166 --> 00:05:35.083
+There we go.
+
+00:05:35.083 --> 00:05:37.916
+Loyal,
+confident, courageous and steady dog.
+
+00:05:37.916 --> 00:05:40.916
+So if we look, under the,
+
+00:05:41.375 --> 00:05:45.041
+the original response, you can see here
+
+00:05:46.250 --> 00:05:48.458
+that the action,
+
+00:05:48.458 --> 00:05:53.708
+tool use dog search was
+what's called here, just to verify
+
+00:05:53.708 --> 00:05:57.791
+that we are, in fact,
+getting, answers back from info that,
+
+00:05:58.708 --> 00:06:01.708
+that is it.
+
+00:06:01.791 --> 00:06:02.291
+Thanks a lot.

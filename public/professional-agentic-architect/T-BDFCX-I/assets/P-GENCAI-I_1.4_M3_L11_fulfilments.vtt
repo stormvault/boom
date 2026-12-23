@@ -1,0 +1,138 @@
+﻿WEBVTT
+
+00:00:00.567 --> 00:00:02.469
+Now let’s explore fulfillments.
+
+00:00:05.171 --> 00:00:08.541
+As a reminder, every time you add an entry fulfillment,
+
+00:00:08.775 --> 00:00:12.979
+page parameter, or state handler
+it comes along with a fulfillment.
+
+00:00:13.847 --> 00:00:16.950
+This is where you can do things like provide text
+
+00:00:17.283 --> 00:00:19.986
+that the agent will say and run webhooks.
+
+00:00:20.420 --> 00:00:23.590
+In fact, there are six different things
+you can set.
+
+00:00:23.990 --> 00:00:25.625
+Let’s go through each of them.
+
+00:00:28.228 --> 00:00:28.728
+First,
+
+00:00:28.728 --> 00:00:33.299
+you can set parameters to values,
+in the parameter presets section.
+
+00:00:35.735 --> 00:00:38.071
+Second, you can add Generators.
+
+00:00:38.772 --> 00:00:43.443
+Generators are a generative
+AI feature that lets you call an LLM,
+
+00:00:43.777 --> 00:00:45.945
+and retrieve a generated response.
+
+00:00:48.481 --> 00:00:51.251
+Third, you can have the agent provide a response.
+
+00:00:51.651 --> 00:00:54.821
+There are various options for what sort of response to provide,
+
+00:00:55.155 --> 00:00:58.825
+including text, audio, custom payloads, and so on.
+
+00:01:01.694 --> 00:01:03.463
+Fourth, you can run a webhook.
+
+00:01:06.433 --> 00:01:07.133
+Finally,
+
+00:01:07.367 --> 00:01:10.904
+there are two different settings you can add: Advanced settings
+
+00:01:11.137 --> 00:01:14.507
+and Call companion settings
+(which aren’t covered in this training).
+
+00:01:16.943 --> 00:01:21.548
+Parameter presets allow you to add or modify the value of parameters.
+
+00:01:22.315 --> 00:01:26.786
+From that tile, you can specify the
+parameter you want to add or modify,
+
+00:01:27.287 --> 00:01:30.457
+along with the values you want it to have through functions.
+
+00:01:30.857 --> 00:01:34.360
+This is a powerful tool to enhance your conversation flows.
+
+00:01:36.496 --> 00:01:37.964
+Perhaps the most powerful
+
+00:01:37.964 --> 00:01:41.434
+and important part of fulfillments is “Agent responses”.
+
+00:01:42.102 --> 00:01:45.905
+This functionality lets you specify a variety of responses,
+
+00:01:46.172 --> 00:01:49.342
+including text, audio, and custom payload.
+
+00:01:50.043 --> 00:01:53.413
+You can specify multiple such responses in a fulfillment.
+
+00:01:54.314 --> 00:01:57.650
+Click on the “Add dialogue option” section of the Fulfillment
+
+00:01:57.650 --> 00:01:59.319
+tile to view more details.
+
+00:02:01.721 --> 00:02:05.525
+In the “Add dialogue option” menu, you’ll notice that there are
+
+00:02:05.525 --> 00:02:08.094
+9 different types of responses you can provide.
+
+00:02:08.595 --> 00:02:10.897
+You won’t explore all of them here.
+
+00:02:10.897 --> 00:02:15.034
+Instead, let’s focus on the most crucial one, namely Text.
+
+00:02:15.635 --> 00:02:19.639
+Text is used for providing content,
+that will be played to the user.
+
+00:02:20.206 --> 00:02:22.976
+For instance, suppose in your parameter prompt,
+
+00:02:23.143 --> 00:02:26.980
+you want the agent to say, “What date
+will you be leaving for your trip?”.
+
+00:02:27.247 --> 00:02:29.015
+You can add this fulfillment here.
+
+00:02:31.484 --> 00:02:32.085
+Note that you
+
+00:02:32.085 --> 00:02:35.088
+can use session parameters within your text prompt
+
+00:02:35.255 --> 00:02:38.691
+and Conversational Agents will automatically fill in their values.
+
+00:02:39.492 --> 00:02:43.062
+For instance, in this case, this functionality will allow you
+
+00:02:43.062 --> 00:02:44.430
+to greet the user by name.

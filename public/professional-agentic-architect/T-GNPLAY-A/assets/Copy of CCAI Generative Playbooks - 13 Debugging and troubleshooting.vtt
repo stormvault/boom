@@ -1,0 +1,243 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.760
+Now let’s go over some ways
+
+00:00:01.760 --> 00:00:05.280
+to debug your Playbooks
+when things don’t quite work as expected.
+
+00:00:06.040 --> 00:00:10.080
+There are a variety of resources available
+to help you get to the bottom of issues
+
+00:00:10.080 --> 00:00:14.320
+you may experience during the bot building
+process with Generative Playbooks.
+
+00:00:14.760 --> 00:00:20.800
+It’s good to familiarize yourself on where
+all of these tools are in DFCX and GCP.
+
+00:00:20.800 --> 00:00:23.000
+Let’s go over each one now.
+
+00:00:23.000 --> 00:00:25.200
+The execution trace can be reached
+
+00:00:25.200 --> 00:00:28.320
+by clicking the little bug icon
+inside the simulator.
+
+00:00:29.040 --> 00:00:33.080
+The execution trace provides
+turn by turn information that allows you
+
+00:00:33.080 --> 00:00:37.800
+to understand what actions the LLM
+is performing and how it is responding.
+
+00:00:38.480 --> 00:00:42.160
+It’s a good place to look to find out
+whether the actions you defined
+
+00:00:42.160 --> 00:00:47.240
+were invoked, whether it be a Playbook
+action, Flow action, or Tool action.
+
+00:00:47.800 --> 00:00:51.280
+These types of actions are prefixed
+with pb^ (playbook),
+
+00:00:51.600 --> 00:00:56.040
+flow^, and tool^,
+respectively, see the second Screenshot.
+
+00:00:57.080 --> 00:01:00.520
+The original response can be reached
+by clicking on the little clipboard
+
+00:01:00.520 --> 00:01:03.760
+icon next to the bug
+icon inside the simulator.
+
+00:01:04.360 --> 00:01:07.200
+The original response is great
+for inspecting the raw
+
+00:01:07.200 --> 00:01:09.840
+input/output of each request.
+
+00:01:09.840 --> 00:01:13.760
+For example, if you are calling a Tool
+that retrieves a payload
+
+00:01:13.920 --> 00:01:18.720
+from a cloud function, the raw JSON
+that was returned from the cloud function
+
+00:01:18.840 --> 00:01:22.760
+can be seen in the original response
+as shown in the third screenshot.
+
+00:01:23.280 --> 00:01:27.000
+It’s important to note that
+in order to enable Conversation History,
+
+00:01:27.240 --> 00:01:30.400
+you must first go to your Agent Settings
+menu and click
+
+00:01:30.400 --> 00:01:34.240
+the “Enable interaction
+logging” checkbox and hit Save.
+
+00:01:34.320 --> 00:01:38.280
+Conversation
+History in DFCX is a useful tool
+
+00:01:38.280 --> 00:01:42.040
+for seeing a detailed summary
+of a past conversation with the agent.
+
+00:01:42.680 --> 00:01:46.200
+As you can see from the screenshot,
+the conversation history page
+
+00:01:46.200 --> 00:01:50.040
+shows a list of all past conversations
+by conversation ID,
+
+00:01:50.640 --> 00:01:53.160
+and clicking on
+any of them will take you to
+
+00:01:53.160 --> 00:01:56.400
+a detailed recreation of the conversation
+between the user
+
+00:01:56.520 --> 00:02:00.720
+and agent with Utterances,
+Actions, and Playbook columns.
+
+00:02:01.840 --> 00:02:03.120
+The Actions column is
+
+00:02:03.120 --> 00:02:07.560
+particularly useful for debugging
+to be able to see when Tools, Flows,
+
+00:02:07.560 --> 00:02:12.840
+and Playbooks were invoked and if so, what
+input and output parameters were used.
+
+00:02:13.240 --> 00:02:16.040
+The Playbook column helps
+you figure out whether
+
+00:02:16.040 --> 00:02:19.040
+the correct Playbook
+was used for a given utterance.
+
+00:02:19.240 --> 00:02:22.640
+It’s important to note
+that in order to enable Cloud Logging,
+
+00:02:22.800 --> 00:02:26.160
+you must first go to your Agent Settings
+menu and click
+
+00:02:26.160 --> 00:02:29.400
+the “Enable Cloud
+Logging” checkbox and hit Save.
+
+00:02:30.240 --> 00:02:34.680
+In the Logs Explorer, you can search
+by either the timeframe, for example:
+
+00:02:34.880 --> 00:02:39.760
+show me activity from the last 5 minutes,
+1 hour, 24 hours,
+
+00:02:40.080 --> 00:02:44.840
+or by conversation ID in order to refine
+the scope of the logs being shown.
+
+00:02:45.480 --> 00:02:49.920
+If you are calling out to a Cloud Function
+within your agent, the Cloud Functions
+
+00:02:49.920 --> 00:02:53.880
+and Cloud Run logs are a great place
+to go to diagnose issues.
+
+00:02:54.320 --> 00:02:57.600
+It’s very helpful to add
+logging statements in your cloud function
+
+00:02:57.600 --> 00:03:00.640
+— the more logging you have in your code,
+the faster
+
+00:03:00.640 --> 00:03:03.640
+you will be able to discern
+where the problem is happening.
+
+00:03:03.800 --> 00:03:07.680
+For example if you have a Python
+cloud function using Flask,
+
+00:03:07.920 --> 00:03:11.560
+you can use app.logger
+to dump the contents of a variable
+
+00:03:11.560 --> 00:03:12.680
+into the logs
+
+00:03:12.680 --> 00:03:17.040
+(for example, you could use the app.logger.warning method)
+
+00:03:17.040 --> 00:03:19.840
+The Developer Tools built into the Chrome
+browser
+
+00:03:19.840 --> 00:03:22.840
+can be very helpful
+for troubleshooting your agent.
+
+00:03:22.840 --> 00:03:27.240
+You can get to the Developer Tools
+Network tab by using the 3-dot menu
+
+00:03:27.240 --> 00:03:33.400
+=> More tools => Developer tools =>
+Network, or by simply using the keyboard
+
+00:03:33.400 --> 00:03:38.120
+shortcut Option + ⌘ + I on Mac, or Shift
+
+00:03:38.120 --> 00:03:41.120
++ CTRL + I on PC.
+
+00:03:41.120 --> 00:03:45.320
+Once the developer tools panel opens up
+and you are on the Network tab,
+
+00:03:45.520 --> 00:03:46.320
+you can click on
+
+00:03:46.320 --> 00:03:50.400
+any of the requests in the list
+to be able to drill down into that request
+
+00:03:50.600 --> 00:03:54.720
+and see things like the headers, payload,
+and response that were sent.
+
+00:03:55.480 --> 00:03:59.040
+As you can see from the screenshot,
+you are able to see the contents
+
+00:03:59.040 --> 00:04:02.520
+of the payload that was returned from
+the cloud function query.

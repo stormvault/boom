@@ -1,0 +1,233 @@
+﻿WEBVTT
+
+00:00:00.567 --> 00:00:03.436
+Now that
+you know how to create an agent, it’s
+
+00:00:03.436 --> 00:00:06.439
+time to build the key
+components of your taxonomy:
+
+00:00:06.573 --> 00:00:09.576
+intents and entities.
+
+00:00:10.410 --> 00:00:12.245
+Let’s start with entities.
+
+00:00:12.245 --> 00:00:15.448
+First, define
+some terms related to entities
+
+00:00:15.715 --> 00:00:19.919
+and then create them in
+Conversational Agents.
+As a reminder,
+
+00:00:19.919 --> 00:00:24.457
+entities are pieces of information
+that you extract from a conversation,
+
+00:00:25.191 --> 00:00:29.229
+such as the date a user wants to pay
+a bill or the amount they want to pay.
+
+00:00:29.229 --> 00:00:33.400
+Suppose, for example,
+the user is describing a recipe
+
+00:00:33.400 --> 00:00:36.669
+and you are trying to extract information
+about vegetables.
+
+00:00:37.170 --> 00:00:40.173
+Here are three definitions.
+
+00:00:40.940 --> 00:00:41.875
+First, entity
+
+00:00:41.875 --> 00:00:45.345
+type is a name given
+to the general category of your entity.
+
+00:00:45.645 --> 00:00:48.581
+In this case,
+the entity type is vegetable.
+
+00:00:48.581 --> 00:00:51.284
+Other examples include color, date,
+
+00:00:51.284 --> 00:00:54.287
+and currency amount.
+
+00:00:54.654 --> 00:00:55.555
+For each entity
+
+00:00:55.555 --> 00:01:00.060
+type, there are multiple entity
+entries.
+These are a set of words
+
+00:01:00.060 --> 00:01:04.130
+or phrases that are considered equivalent
+as far as your entity is concerned.
+
+00:01:04.130 --> 00:01:07.233
+In this example,
+these will be different
+
+00:01:07.233 --> 00:01:12.605
+sorts of vegetables, such as green onions,
+carrots, beets, and bell peppers.
+
+00:01:14.808 --> 00:01:15.909
+Finally, for each
+
+00:01:15.909 --> 00:01:19.012
+entity entry,
+there can be multiple entity synonyms.
+
+00:01:19.012 --> 00:01:22.782
+These are words or phrases
+that are considered equivalent,
+
+00:01:23.049 --> 00:01:28.154
+as far as your entity is concerned.
+For example, for green onions
+
+00:01:28.154 --> 00:01:31.224
+there are multiple synonyms,
+including “spring onions”
+
+00:01:31.224 --> 00:01:34.227
+and “scallions.”
+
+00:01:34.394 --> 00:01:37.397
+There are some key distinctions
+when it comes to entities.
+
+00:01:37.664 --> 00:01:40.867
+One of these is the distinction
+between system entities
+
+00:01:40.867 --> 00:01:43.870
+and custom entities.
+
+00:01:44.304 --> 00:01:46.039
+Conversational Agents provides
+
+00:01:46.039 --> 00:01:50.577
+many system entities to extract
+common types from end-user expressions.
+
+00:01:50.577 --> 00:01:55.215
+For instance, these include color,
+date, and number.
+
+00:01:55.715 --> 00:01:59.285
+These are already pre-built
+and you can add them as you choose.
+
+00:01:59.285 --> 00:02:04.357
+Their name will always be in the form
+“dollar sign, sys, period,
+
+00:02:04.357 --> 00:02:05.925
+and then their name”.
+
+00:02:05.925 --> 00:02:10.563
+Note that there are some restrictions for
+system entities by languages and regions.
+
+00:02:12.732 --> 00:02:15.335
+The other option is custom entities.
+
+00:02:15.335 --> 00:02:19.439
+These let you create a new entity
+type for your own special business needs.
+
+00:02:19.439 --> 00:02:22.942
+For instance, you might need one
+for the types of products
+
+00:02:22.942 --> 00:02:25.945
+that your customer will be using.
+
+00:02:26.613 --> 00:02:29.249
+To add a custom entity, go to the manage
+
+00:02:29.249 --> 00:02:32.252
+tab in Conversational Agents,
+
+00:02:33.286 --> 00:02:36.289
+and click the Create button.
+
+00:02:36.656 --> 00:02:38.191
+This will take you to a screen
+
+00:02:38.191 --> 00:02:42.028
+where you can specify
+a display name, entity entries,
+
+00:02:42.262 --> 00:02:46.199
+and synonyms as demonstrated
+by the vegetable example on the screen.
+
+00:02:48.234 --> 00:02:51.471
+There are also some checkboxes
+for “Entities only
+
+00:02:51.471 --> 00:02:54.908
+(no synonyms)” and “regular expression
+entities”.
+
+00:02:55.275 --> 00:02:58.044
+These options
+let you define custom entities
+
+00:02:58.044 --> 00:03:01.047
+in slightly different ways.
+
+00:03:01.748 --> 00:03:05.251
+A composite entity
+is a special kind of custom entity,
+
+00:03:05.485 --> 00:03:08.488
+which contains other entities.
+
+00:03:09.355 --> 00:03:10.657
+Selecting “entities
+
+00:03:10.657 --> 00:03:13.726
+only” allows you
+to build a composite entity.
+
+00:03:15.762 --> 00:03:16.162
+In this
+
+00:03:16.162 --> 00:03:19.399
+example, an entity named “produce”
+has been built,
+
+00:03:19.699 --> 00:03:22.835
+using two other entities, fruit
+and vegetable.
+
+00:03:24.938 --> 00:03:27.607
+Selecting “regular expression entities”
+
+00:03:27.607 --> 00:03:30.543
+allows you to specify a composite entity
+
+00:03:30.543 --> 00:03:33.513
+using regular expressions.
+
+00:03:34.347 --> 00:03:35.481
+For example,
+
+00:03:35.481 --> 00:03:39.852
+here is an entity called “four-digit-pin”
+that uses a regular expression
+
+00:03:39.852 --> 00:03:43.489
+to specify
+that the entity must contain four numbers.

@@ -1,0 +1,107 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:03.680
+Now that we have reviewed
+the overall playbook creation workflow,
+
+00:00:04.000 --> 00:00:07.680
+let’s start with the first step,
+creating the playbook itself.
+
+00:00:08.080 --> 00:00:10.960
+Now, let us run through the steps
+in more detail.
+
+00:00:10.960 --> 00:00:13.960
+We will start
+with creating your first playbook.
+
+00:00:14.000 --> 00:00:16.520
+You can do so in two different places,
+
+00:00:16.520 --> 00:00:19.840
+either in the DFCX UI or
+
+00:00:21.160 --> 00:00:24.160
+in the Vertex Search and Conversation UI.
+
+00:00:24.160 --> 00:00:26.120
+Let us start with the latter.
+
+00:00:26.120 --> 00:00:29.600
+To create a playbook in the Vertex
+Search and Conversation UI
+
+00:00:29.800 --> 00:00:33.960
+by selecting “Create App”
+and then selecting “Generative agent”.
+
+00:00:34.880 --> 00:00:37.880
+Your playbook is now ready
+to be configured.
+
+00:00:38.280 --> 00:00:40.240
+Now let us talk about how to create
+
+00:00:40.240 --> 00:00:43.240
+a playbook in the DFCX UI.
+
+00:00:43.680 --> 00:00:47.240
+To do so, navigate to the Dialogflow
+CX console
+
+00:00:47.320 --> 00:00:50.920
+and choose a project that’s allowlisted
+for Generative Playbooks.
+
+00:00:51.480 --> 00:00:54.880
+Click on “Create agent” and choose “Build
+your own”.
+
+00:00:55.560 --> 00:00:58.120
+Make sure to choose
+the “Generative” option
+
+00:00:58.120 --> 00:01:01.720
+in the “Agent type”
+menu and “Global” in the “Location” menu.
+
+00:01:02.400 --> 00:01:05.000
+Note that you can access the Dialogflow
+
+00:01:05.000 --> 00:01:08.160
+CX console resource
+in the Additional resources document.
+
+00:01:08.760 --> 00:01:11.880
+When it comes to creating an agent,
+you can select either
+
+00:01:11.880 --> 00:01:15.560
+an auto-generated data store
+agent or a build your own.
+
+00:01:16.080 --> 00:01:18.640
+Data store agents are a separate topic,
+
+00:01:18.640 --> 00:01:21.640
+so for now just select “Build your own”.
+
+00:01:21.840 --> 00:01:23.800
+Add a name for your agent.
+
+00:01:23.800 --> 00:01:27.760
+Make sure to choose the correct region,
+you won’t be able to change it later.
+
+00:01:28.240 --> 00:01:31.840
+Generally, we recommend
+choosing “Generative” as the agent type.
+
+00:01:32.480 --> 00:01:37.280
+Choose the icon for Generative Playbook
+on the left and click on create new
+
+00:01:37.320 --> 00:01:40.280
+in the middle of the screen
+to start building a new playbook.

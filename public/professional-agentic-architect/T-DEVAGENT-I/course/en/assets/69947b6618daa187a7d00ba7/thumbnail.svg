@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="graphics" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3584 180">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #f8f9fa;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="-32.29" y="-83.6" width="3648.58" height="265.2"/>
+  <circle class="cls-2" cx="358.31" cy="181.34" r="119.36"/>
+  <circle class="cls-2" cx="836.21" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="1314.1" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="1075.16" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="597.26" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="119.36" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="1553.05" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="1792" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="2030.95" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="2269.9" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="2508.84" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="2747.79" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="2986.74" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="3225.69" cy="179.4" r="119.36"/>
+  <circle class="cls-2" cx="3464.64" cy="179.4" r="119.36"/>
+</svg>

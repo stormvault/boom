@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1440">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #3c4043;
+        font-family: GoogleSans-Medium, 'Google Sans';
+        font-size: 60px;
+        font-weight: 500;
+      }
+
+      .cls-1, .cls-2 {
+        isolation: isolate;
+      }
+
+      .cls-3 {
+        fill: #f8f9fa;
+      }
+    </style>
+  </defs>
+  <rect class="cls-3" width="1440" height="1440"/>
+  <g class="cls-2">
+    <text class="cls-1" transform="translate(80 122.96)"><tspan x="0" y="0">1440x1440 | 1:1</tspan></text>
+  </g>
+</svg>

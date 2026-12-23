@@ -1,0 +1,87 @@
+﻿WEBVTT
+
+00:00:00.567 --> 00:00:02.869
+Next, let’s move on to Transitions.
+
+00:00:05.171 --> 00:00:09.676
+Transitions let you transition, or move, to a new flow or page.
+
+00:00:10.276 --> 00:00:14.080
+As a reminder, transitions are associated with state handlers,
+
+00:00:14.214 --> 00:00:16.950
+such as routes, route groups, and events.
+
+00:00:17.417 --> 00:00:21.354
+In this example, the transition allows you to direct the conversation
+
+00:00:21.354 --> 00:00:22.389
+to the Billing flow.
+
+00:00:25.258 --> 00:00:29.195
+It’s worth calling out that if you select to transition to a page,
+
+00:00:29.362 --> 00:00:32.966
+there are several built-in options with important functionalities.
+
+00:00:33.166 --> 00:00:35.301
+Let’s review a few of these options.
+
+00:00:37.737 --> 00:00:38.271
+First,
+
+00:00:38.371 --> 00:00:42.442
+as you transition from one flow to another, Conversational Agents
+
+00:00:42.442 --> 00:00:46.212
+will keep track of the list of flows that are still considered open.
+
+00:00:46.613 --> 00:00:49.215
+For instance, suppose in the Billing flow
+
+00:00:49.215 --> 00:00:52.752
+you follow a route that transitions you to the International flow.
+
+00:00:53.153 --> 00:00:54.054
+In this case,
+
+00:00:54.220 --> 00:00:58.058
+Conversational Agents will remember that the Billing flow is still open.
+
+00:00:58.525 --> 00:01:01.227
+If in some page within the International Flow,
+
+00:01:01.561 --> 00:01:05.231
+you transition to “End Flow”, Conversational Agents
+
+00:01:05.231 --> 00:01:09.469
+will take you back to the most recent
+unended flow, in this case Billing.
+
+00:01:10.103 --> 00:01:13.406
+It will drop you exactly where you were
+before you transitioned away.
+
+00:01:15.642 --> 00:01:19.245
+End Session will end the Conversational Agents session you are in,
+
+00:01:19.245 --> 00:01:22.282
+which means it will end the chat session or call.
+
+00:01:24.984 --> 00:01:26.486
+The Previous page option
+
+00:01:26.486 --> 00:01:29.122
+will take you to the previous page you were in.
+
+00:01:29.622 --> 00:01:32.992
+As with end flow, it will take you to exactly
+
+00:01:32.992 --> 00:01:34.794
+where you were in the page.
+
+00:01:36.996 --> 00:01:38.064
+And lastly,
+
+00:01:38.064 --> 00:01:41.334
+current page will bring you to the entry fulfillment of the page.
